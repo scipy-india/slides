@@ -36,6 +36,7 @@ jobs:
         run: node scripts/build-all.js
         env:
           BASE_PATH: /${{ github.event.repository.name }}/
+          PLAYWRIGHT_SKIP_BROWSER_DOWNLOAD: 1
 
       - uses: actions/configure-pages@45bfe0192ca1faeb007ade9deae92b16b8254a0d # v6
 
