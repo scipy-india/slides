@@ -164,21 +164,39 @@ SciPy India: people who do research with code, and people who build the tools it
 
 # Who's in the room
 
-<div class="chart-slot mt-7">
-  <span class="i-material-symbols-bar-chart-rounded"></span>
-  <p class="todo">Attendee chart: roles and affiliations, from the registration data</p>
+<div class="grid grid-cols-2 gap-10 mt-6">
+  <div>
+    <p class="kicker">Roles</p>
+    <div class="bars">
+      <span>Students</span><span class="bar" style="--w:100%">79</span>
+      <span>Engineers and developers</span><span class="bar" style="--w:61%">48</span>
+      <span>PhD and MS scholars</span><span class="bar" style="--w:39%">31</span>
+      <span>Researchers and scientists</span><span class="bar" style="--w:24%">19</span>
+      <span>Founders and leads</span><span class="bar" style="--w:22%">17</span>
+      <span>Faculty and educators</span><span class="bar" style="--w:10%">8</span>
+      <span>Open source maintainers</span><span class="bar" style="--w:8%">6</span>
+      <span>Other</span><span class="bar" style="--w:8%">6</span>
+    </div>
+  </div>
+  <div>
+    <p class="kicker">Affiliations</p>
+    <div class="bars">
+      <span>IIT Madras</span><span class="bar" style="--w:100%">68</span>
+      <span>Other colleges</span><span class="bar" style="--w:90%">61</span>
+      <span>Companies</span><span class="bar" style="--w:71%">48</span>
+      <span>Open source orgs</span><span class="bar" style="--w:25%">17</span>
+      <span>Research labs</span><span class="bar" style="--w:16%">11</span>
+      <span>Independent</span><span class="bar" style="--w:13%">9</span>
+    </div>
+  </div>
 </div>
 
-<!--
-TODO(audience chart): replace .chart-slot with two horizontal bar charts side by side,
-sorted by count, one hue (#005994), count at the end of each bar.
-Expected data, from the registration export:
-  roles:        [{ label: 'Student', count: 0 }, { label: 'Researcher', count: 0 }, ...]
-  affiliations: [{ label: 'Academia', count: 0 }, { label: 'Industry', count: 0 }, ...]
--->
+<p class="bars-note">214 people registered. Counts from the registration form, grouped by role and organisation.</p>
 
 <!--
-Who registered, by role and affiliation. Call out one or two things that stand out.
+214 people registered. About a third are students, and another 31 are PhD and MS scholars.
+
+68 from IIT Madras, 61 from other colleges, 48 from companies.
 -->
 
 ---
@@ -296,7 +314,7 @@ layout: center
   <div class="num"><CountUp :to="5" :delay="200" /><span>workshops, in three rooms</span></div>
   <div class="num"><CountUp :to="3" :delay="300" /><span>keynotes</span></div>
   <div class="num"><CountUp :to="7" :delay="400" /><span>posters</span></div>
-  <div class="num"><span class="todo !text-[1.1rem]">add count</span><span>registrations</span></div>
+  <div class="num"><CountUp :to="214" :delay="500" /><span>people registered</span></div>
 </div>
 
 
