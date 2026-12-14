@@ -164,41 +164,75 @@ SciPy India: people who do research with code, and people who build the tools it
 
 # Who's in the room
 
-<div class="grid grid-cols-2 gap-10 mt-6">
+<Stagger class="who mt-8">
   <div>
-    <p class="kicker">Roles</p>
-    <div class="bars">
-      <span>Students</span><span class="bar" style="--w:100%">79</span>
-      <span>Engineers and developers</span><span class="bar" style="--w:61%">48</span>
-      <span>PhD and MS scholars</span><span class="bar" style="--w:39%">31</span>
-      <span>Researchers and scientists</span><span class="bar" style="--w:24%">19</span>
-      <span>Founders and leads</span><span class="bar" style="--w:22%">17</span>
-      <span>Faculty and educators</span><span class="bar" style="--w:10%">8</span>
-      <span>Open source maintainers</span><span class="bar" style="--w:8%">6</span>
-      <span>Other</span><span class="bar" style="--w:8%">6</span>
+    <div class="who-big st" style="--i:0"><CountUp :to="214" /></div>
+    <div class="kicker st" style="--i:1">people registered</div>
+    <div class="who-legend">
+      <div class="lg st" style="--i:2"><i style="background:#005994"></i><span>Students</span><b>79</b></div>
+      <div class="lg st" style="--i:3"><i style="background:#f0a020"></i><span>Engineers and developers</span><b>48</b></div>
+      <div class="lg st" style="--i:4"><i style="background:#5aa9e6"></i><span>PhD and MS scholars</span><b>31</b></div>
+      <div class="lg st" style="--i:5"><i style="background:#0f9d8a"></i><span>Researchers and faculty</span><b>27</b></div>
+      <div class="lg st" style="--i:6"><i style="background:#d9534f"></i><span>Founders, leads, maintainers</span><b>23</b></div>
+      <div class="lg st" style="--i:7"><i style="background:#cbd5e1"></i><span>Other</span><b>6</b></div>
     </div>
   </div>
-  <div>
-    <p class="kicker">Affiliations</p>
-    <div class="bars">
-      <span>IIT Madras</span><span class="bar" style="--w:100%">68</span>
-      <span>Other colleges</span><span class="bar" style="--w:90%">61</span>
-      <span>Companies</span><span class="bar" style="--w:71%">48</span>
-      <span>Open source orgs</span><span class="bar" style="--w:25%">17</span>
-      <span>Research labs</span><span class="bar" style="--w:16%">11</span>
-      <span>Independent</span><span class="bar" style="--w:13%">9</span>
+  <Waffle :groups="[{ label: 'Students', count: 79, color: '#005994' }, { label: 'Engineers and developers', count: 48, color: '#f0a020' }, { label: 'PhD and MS scholars', count: 31, color: '#5aa9e6' }, { label: 'Researchers and faculty', count: 27, color: '#0f9d8a' }, { label: 'Founders, leads, maintainers', count: 23, color: '#d9534f' }, { label: 'Other', count: 6, color: '#cbd5e1' }]" />
+</Stagger>
+
+<!--
+214 people. 79 students, 48 engineers and developers, 31 PhD and MS scholars.
+
+Each icon is one person.
+-->
+
+---
+
+# Where everyone's from
+
+<div class="seg mt-9">
+    <span style="flex:68;background:#005994">68</span>
+    <span style="flex:61;background:#5aa9e6">61</span>
+    <span style="flex:48;background:#f0a020">48</span>
+    <span style="flex:17;background:#d9534f">17</span>
+    <span style="flex:11;background:#0f9d8a">11</span>
+    <span style="flex:9;background:#cbd5e1;color:#0f172a">9</span>
+</div>
+<div class="seg-legend">
+    <div class="lg"><i style="background:#005994"></i><span>IIT Madras</span></div>
+    <div class="lg"><i style="background:#5aa9e6"></i><span>Other colleges</span></div>
+    <div class="lg"><i style="background:#f0a020"></i><span>Companies</span></div>
+    <div class="lg"><i style="background:#d9534f"></i><span>Open source orgs</span></div>
+    <div class="lg"><i style="background:#0f9d8a"></i><span>Research labs</span></div>
+    <div class="lg"><i style="background:#cbd5e1"></i><span>Independent</span></div>
+</div>
+
+<div class="grid grid-cols-2 gap-5 mt-9">
+  <div class="card">
+    <p class="kicker">About 100 organisations</p>
+    <p class="!mt-1">Including a few from further away:</p>
+    <div class="chips">
+      <span>CERN</span><span>Osaka Metropolitan</span><span>University of Galway</span>
+      <span>Radboud University</span><span>Tribhuvan University</span><span>Blekinge Tech</span>
     </div>
+  </div>
+  <div class="card">
+    <p class="kicker">Here for both days</p>
+    <p class="days-big"><b>153</b> of 214</p>
+    <div class="seg seg-sm">
+      <span style="flex:153;background:#005994">Both</span>
+      <span style="flex:37;background:#5aa9e6">Sun</span>
+      <span style="flex:24;background:#cbd5e1;color:#0f172a">Sat</span>
+    </div>
+    <p class="!mt-2 !text-[0.95rem]">37 came for Sunday only, 24 for Saturday's workshops only.</p>
   </div>
 </div>
 
-<p class="bars-note">214 people registered. Counts from the registration form, grouped by role and organisation.</p>
-
 <!--
-214 people registered. About a third are students, and another 31 are PhD and MS scholars.
+A third from IIT Madras, nearly as many from other colleges, and 48 from companies.
 
-68 from IIT Madras, 61 from other colleges, 48 from companies.
+About 100 organisations in all. 153 people signed up for both days.
 -->
-
 ---
 
 # Around campus
