@@ -160,20 +160,20 @@ SciPy India is our corner of that. We think of it as a community of practice: pe
 
 ---
 
-# Look around: you're in good company
+# Who's in the room
 
-<Stagger>
-<div class="grid grid-cols-3 gap-3.5 mt-6">
-  <div class="card st" style="--i:0"><div class="icon i-material-symbols-science"></div><h3>Researchers and scientists</h3><p>From academia, industry, and government labs</p></div>
-  <div class="card st" style="--i:1"><div class="icon i-material-symbols-code"></div><h3>Library builders</h3><p>The people who write and maintain the tools the rest of us import</p></div>
-  <div class="card st" style="--i:2"><div class="icon i-material-symbols-co-present"></div><h3>Educators and faculty</h3><p>Teaching computational work and FOSS in science and engineering</p></div>
-  <div class="card st" style="--i:3"><div class="icon i-material-symbols-dns"></div><h3>HPC specialists and sysadmins</h3><p>Keeping the clusters and computing facilities running</p></div>
-  <div class="card st" style="--i:4"><div class="icon i-material-symbols-school"></div><h3>Students</h3><p>At every stage, from first course to final thesis</p></div>
-  <div class="card st" style="--i:5"><div class="icon i-material-symbols-analytics"></div><h3>Data scientists and ML practitioners</h3><p>Building models and pulling insight out of messy data</p></div>
+<div class="chart-slot mt-7">
+  <span class="i-material-symbols-bar-chart-rounded"></span>
+  <p class="todo">Attendee chart: roles and affiliations, from the registration data</p>
 </div>
-</Stagger>
 
-<p class="text-center brand font-bold text-[1.05rem] !mt-6" v-click>Someone next to you has probably already solved the thing you're stuck on.</p>
+<!--
+TODO(audience chart): replace .chart-slot with two horizontal bar charts side by side,
+sorted by count, one hue (#005994), count at the end of each bar.
+Expected data, from the registration export:
+  roles:        [{ label: 'Student', count: 0 }, { label: 'Researcher', count: 0 }, ...]
+  affiliations: [{ label: 'Academia', count: 0 }, { label: 'Industry', count: 0 }, ...]
+-->
 
 <!--
 Take a second and look around the room. (Pause.)
@@ -185,32 +185,30 @@ You've got researchers, people who build the libraries we all import, teachers, 
 
 ---
 
-# Two days, two buildings
+# Around campus
 
-<p class="lede">Both on the IIT Madras campus, about 400 metres apart.</p>
-
-<div class="grid grid-cols-[1fr_auto_1fr] items-center gap-4 mt-6">
+<div class="grid grid-cols-2 gap-5 mt-6">
   <div class="card !p-0 overflow-hidden">
-    <img src="/venue/physics.jpg" alt="Department of Physics, IIT Madras" class="w-full h-[11.5rem] object-cover" />
-    <div class="px-4 py-3">
+    <img src="/venue/physics.jpg" alt="Department of Physics, IIT Madras" class="w-full h-[9.6rem] object-cover" />
+    <div class="px-5 py-3.5">
       <p class="kicker">Saturday 19 December</p>
-      <h3 class="!mt-1">Workshops</h3>
-      <p>Seminar halls, Department of Physics</p>
+      <h3 class="!mt-1">Department of Physics</h3>
+      <p>Workshops in classrooms HSB 210, 226 and 310</p>
     </div>
   </div>
-  <div class="flex flex-col items-center gap-1 brand" v-click>
-    <span class="i-material-symbols-directions-walk text-3xl"></span>
-    <span class="font-bold text-sm whitespace-nowrap">~400 m</span>
-    <span class="i-material-symbols-arrow-right-alt text-3xl"></span>
-  </div>
-  <div class="card !p-0 overflow-hidden" v-after>
-    <img src="/venue/icsr.jpg" alt="IC&SR Building, IIT Madras" class="w-full h-[11.5rem] object-cover" />
-    <div class="px-4 py-3">
-      <p class="kicker">Sunday 20 December</p>
-      <h3 class="!mt-1">Conference</h3>
-      <p>IC&SR Building: T.T. Jagannathan and A.M.M. Arunachalam auditoriums</p>
+  <div class="card !p-0 overflow-hidden">
+    <img src="/venue/icsr.jpg" alt="IC&SR Building, IIT Madras" class="w-full h-[9.6rem] object-cover" />
+    <div class="px-5 py-3.5">
+      <p class="kicker">Today, Sunday 20 December</p>
+      <h3 class="!mt-1">IC&SR Building</h3>
+      <p>T.T. Jagannathan and A.M.M. Arunachalam auditoriums</p>
     </div>
   </div>
+</div>
+
+<div class="bus mt-5">
+  <span class="i-material-symbols-directions-bus"></span>
+  <p>Campus buses run from the main gate every 15 to 20 minutes. It's a long walk, so take the bus.</p>
 </div>
 
 <!--
@@ -223,24 +221,25 @@ They're about 400 metres apart, so a five minute walk. If you're lost, ask any v
 
 ---
 
-# Saturday: five hands-on workshops
+# Saturday's workshops
 
-<p class="lede">Three hours each, so bring a laptop.</p>
-
-<Stagger>
-<div class="card strong mt-5 !py-3.5 st" style="--i:0">
-  <p class="kicker">Invited workshop, with the Alaska Satellite Facility</p>
-  <h3 class="!mt-1.5">Microwave Image Processing: Exploring realms of Earth through the lens of SAR Images, from Sentinel-1 to NISAR</h3>
-  <p class="!mt-1.5">Shubham Sharma, Julia White, Alex Lewandowski</p>
+<div class="card strong mt-4 !py-3 !px-5 grid grid-cols-[1fr_auto] gap-6 items-center">
+  <div>
+    <p class="kicker">Invited workshop, with the Alaska Satellite Facility</p>
+    <h3 class="!mt-1 !text-[1.12rem] !leading-snug">Microwave Image Processing: Exploring realms of Earth through the lens of SAR Images, from Sentinel-1 to NISAR</h3>
+    <p class="!mt-1.5">Shubham Sharma, Julia White, Alex Lewandowski</p>
+  </div>
+  <div class="ws-room-strong">Room 210<span>09:00 and 13:00, in two parts</span></div>
 </div>
 
-<div class="grid grid-cols-2 gap-3 mt-3">
-  <div class="card !py-3 st" style="--i:1"><h3>From Sliders to Custom Widgets: Interactive Science in Jupyter</h3><p>Darshan Kumar Paudyal, Anuj Kumar Singh</p></div>
-  <div class="card !py-3 st" style="--i:2"><h3>Using LoRA-Tuned Teachers to Create Training Data for Edge-Ready Models</h3><p>Vivek Mittal</p></div>
-  <div class="card !py-3 st" style="--i:3"><h3>Asking "What If?": Hands-on Causal Analysis with pgmpy</h3><p>Ankur Ankan</p></div>
-  <div class="card !py-3 st" style="--i:4"><h3>Build, Automate & Secure: IoT with CircuitPython</h3><p>Gajendra Deshpande, Prakash Karekar</p></div>
+<div class="ws-grid mt-3">
+  <span class="ws-room">Room 310</span>
+  <div class="ws"><h3><span class="time">09:00</span>Asking "What If?": Hands-on Causal Analysis with pgmpy</h3><p>Ankur Ankan</p></div>
+  <div class="ws"><h3><span class="time">13:00</span>From Sliders to Custom Widgets: Interactive Science in Jupyter</h3><p>Darshan Kumar Paudyal, Anuj Kumar Singh</p></div>
+  <span class="ws-room">Room 226</span>
+  <div class="ws"><h3><span class="time">09:30</span>Using LoRA-Tuned Teachers to Create Training Data for Edge-Ready Models</h3><p>Vivek Mittal, Karan Singh</p></div>
+  <div class="ws"><h3><span class="time">13:30</span>Build, Automate & Secure: IoT with CircuitPython</h3><p>Gajendra Deshpande, Prakash Karekar</p></div>
 </div>
-</Stagger>
 
 <!--
 Saturday is workshop day. Five of them, three hours each, all hands-on.
@@ -252,10 +251,10 @@ Then four from the call for proposals: interactive widgets in Jupyter, LoRA-tune
 
 ---
 
-# Three keynotes on Sunday
+# Today's keynotes, all in this hall
 
 <Stagger>
-<div class="grid grid-cols-3 gap-4 mt-7">
+<div class="grid grid-cols-3 gap-4 mt-6">
   <div class="card keynote st" style="--i:0">
     <p class="time">09:15</p>
     <img src="/keynotes/dharhas-pothina.jpg" alt="Dharhas Pothina" />
@@ -275,7 +274,7 @@ Then four from the call for proposals: interactive widgets in Jupyter, LoRA-tune
     <img src="/keynotes/venkatesh-raghavan.jpg" alt="Venkatesh Raghavan" />
     <h3>Venkatesh Raghavan</h3>
     <p class="role">Professor Emeritus, Osaka Metropolitan University</p>
-    <p class="talk">Towards Predictive Geoinformatics: SciPy and FOSS4G Synergies</p>
+    <p class="talk">Towards Predictive Geoinformatics: SciPy-FOSS4G Synergies</p>
   </div>
 </div>
 </Stagger>
@@ -297,11 +296,13 @@ layout: center
 
 <h1 class="text-center">The weekend in numbers</h1>
 
-<div class="grid grid-cols-4 gap-5 mt-10 w-[48rem]">
-  <div class="num"><CountUp :to="5" /><span>workshops</span></div>
-  <div class="num"><CountUp :to="3" :delay="120" /><span>keynotes</span></div>
-  <div class="num"><CountUp :to="16" :delay="240" /><span>talks</span></div>
-  <div class="num"><CountUp :to="7" :delay="360" /><span>posters</span></div>
+<div class="grid grid-cols-3 gap-4 mt-8 w-[52rem]">
+  <div class="num strong"><CountUp :to="34" /><span>speakers and instructors</span></div>
+  <div class="num"><CountUp :to="16" :delay="100" /><span>talks, in two tracks</span></div>
+  <div class="num"><CountUp :to="5" :delay="200" /><span>workshops, in three rooms</span></div>
+  <div class="num"><CountUp :to="3" :delay="300" /><span>keynotes</span></div>
+  <div class="num"><CountUp :to="7" :delay="400" /><span>posters</span></div>
+  <div class="num"><span class="todo !text-[1.1rem]">add count</span><span>registrations</span></div>
 </div>
 
 
@@ -312,32 +313,52 @@ That's a lot to fit into two days, and every one of those came from someone in t
 -->
 
 ---
+class: talks-slide
+---
 
-# Sixteen talks, a lot of range
+# Talks this morning
 
-<p class="lede">From molecules to WebGPU, all on Sunday.</p>
-
-<Stagger>
-<div class="flex flex-wrap gap-2.5 mt-6">
-  <span class="chip st" style="--i:0">Molecular structure search with PyAR</span>
-  <span class="chip st" style="--i:1">Registries and scoped caches for feature pipelines</span>
-  <span class="chip st" style="--i:2">wgblas: a BLAS library on WebGPU</span>
-  <span class="chip st" style="--i:3">What neural networks learn about fluid flow</span>
-  <span class="chip st" style="--i:4">Convex regularisation for image deblurring</span>
-  <span class="chip st" style="--i:5">India's survey data on a laptop</span>
-  <span class="chip st" style="--i:6">LLM safety checks with torch.compile</span>
-  <span class="chip st" style="--i:7">eSim: open-source EDA with Python and SciPy</span>
-  <span class="chip st" style="--i:8">Inside NumPy's np.bitwise_count</span>
-  <span class="chip st" style="--i:9">100 million cells with CyteArc</span>
-  <span class="chip st" style="--i:10">Inside LLM text watermarking</span>
-  <span class="chip st" style="--i:11">PyTorch, JAX and ML compilers in the browser</span>
-  <span class="chip st" style="--i:12">NumPy-QuadDType: 128-bit floats for NumPy</span>
-  <span class="chip st" style="--i:13">Democratising access to Indian research</span>
-  <span class="chip st" style="--i:14">cppjit: accelerating Python using C++</span>
-  <span class="chip st" style="--i:15">SciPy's voyage to WebAssembly</span>
+<div class="talks mt-6">
+  <span></span><span class="talks-head">T.T. Jagannathan Auditorium</span><span class="talks-head">A.M.M. Arunachalam Auditorium</span>
+  <span class="talks-time">10:10</span>
+  <div class="tk"><b>Bridging Variational Priors and Deep Networks</b><span>G Pavithra</span></div>
+  <div class="tk"><b>cppjit: Accelerating Python using C++</b><span>Vipul Cariappa, Aaron Jomy</span></div>
+  <span class="talks-time">10:45</span>
+  <div class="tk"><b>Inside NumPy's np.bitwise_count</b><span>Ganesh Kathiresan</span></div>
+  <div class="tk"><b>Train in Your Tab</b><span>Anutosh Bhat</span></div>
+  <span class="talks-time">11:20</span>
+  <div class="tk"><b>Research behind the walls</b><span>Dr. Lakshmanan Nataraj, Sahas Vivek</span></div>
+  <div class="tk"><b>What Do Neural Networks Learn About Fluid Flow?</b><span>Abel George Abraham</span></div>
 </div>
-</Stagger>
 
+<!--
+Three talks in each hall before Usha's keynote. This hall is TTJ, the other one is AMM, next door.
+-->
+
+---
+class: talks-slide
+---
+
+# Talks this afternoon
+
+<div class="talks mt-2">
+  <span></span><span class="talks-head">T.T. Jagannathan Auditorium</span><span class="talks-head">A.M.M. Arunachalam Auditorium</span>
+  <span class="talks-time">14:20</span>
+  <div class="tk"><b>National surveys of India for one and all</b><span>Saket Choudhary</span></div>
+  <div class="tk"><b>wgblas: A BLAS library on WebGPU</b><span>Manit Roy</span></div>
+  <span class="talks-time">14:55</span>
+  <div class="tk"><b>Mirror, Mirror on the Wall, Who Wrote This Text After All</b><span>Stuti Jain, Palak Jain</span></div>
+  <div class="tk"><b>Lazy Is Fast</b><span>Sharat Gujamagadi</span></div>
+  <span class="talks-time">15:30</span>
+  <div class="tk"><b>Beyond the First Minimum</b><span>Anoop Ayyappan</span></div>
+  <div class="tk"><b>eSim: Open-Source Electronic Design Automation with Python and SciPy</b><span>Sumanto Kar, Varadharam R S</span></div>
+  <span class="talks-time">16:10</span>
+  <div class="tk"><b>Compiling Guardrails</b><span>Aheli Poddar, Arkadip Maitra</span></div>
+  <div class="tk"><b>Aboard the Ship of Theseus</b><span>Agriya Khetarpal</span></div>
+  <span class="talks-time">16:45</span>
+  <div class="tk"><b>NumPy-QuadDType: A cross-platform 128-bit floating point data-type for NumPy</b><span>Swayam Singh</span></div>
+  <div class="tk"><b>Rethinking Scientific Computing with Python at Scale</b><span>Gautam Ahuja</span></div>
+</div>
 
 <!--
 Here's what the sixteen talks cover. I'm not going to read all of these out.
@@ -349,9 +370,9 @@ Full titles and speakers are on the programme page.
 
 ---
 
-# Seven posters worth stopping for
+# Posters
 
-<p class="lede">The posters are up all day on Sunday. Meet the authors at the poster session, 17:30 to 18:15.</p>
+<p class="lede">Up all day in the poster area. The authors are at their posters from 17:30 to 18:15.</p>
 
 <Stagger>
 <div class="grid grid-cols-2 gap-x-4 gap-y-2.5 mt-5">

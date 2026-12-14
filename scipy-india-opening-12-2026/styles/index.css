@@ -116,9 +116,6 @@ a, .slidev-layout a {
   *, *::before, *::after { animation: none !important; transition: none !important; }
 }
 
-.num { display: flex; flex-direction: column; align-items: center; padding: 1.4rem 0 1.2rem; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 10px; }
-.num > span:first-child { font-size: 4.6rem; font-weight: 900; color: #005994; line-height: 1; }
-.num > span:last-child { margin-top: 0.6rem; color: #475569; font-size: 1.05rem; font-weight: 700; }
 .soc { display: grid; grid-template-columns: 1.4rem 6rem 1fr; align-items: center; gap: 0.6rem; padding: 0.62rem 1rem; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 10px; font-size: 0.92rem; }
 .soc > span:first-child { color: #0066cc; font-size: 1.2rem; }
 .soc b { color: #0f172a; }
@@ -138,15 +135,8 @@ a, .slidev-layout a {
 .year { color: #005994 !important; font-weight: 900; font-size: 1.6rem !important; margin: 0 0 0.35rem !important; line-height: 1.1 !important; }
 .year-on-brand { color: #fff !important; }
 .note { margin-top: 0.7rem !important; padding: 0.4rem 0.5rem; border: 1px solid #bfdbfe; background: #eff6ff; border-radius: 6px; color: #005994 !important; font-size: 0.72rem !important; }
-.keynote { display: flex; flex-direction: column; align-items: center; text-align: center; padding: 1.2rem 1rem 1.1rem; }
-.keynote .time { color: #005994 !important; font-weight: 900; font-size: 0.85rem !important; margin: 0 0 0.6rem !important; letter-spacing: 0.04em; }
-.keynote img { width: 92px; height: 92px; border-radius: 999px; object-fit: cover; border: 3px solid #fff; box-shadow: 0 0 0 2px #005994; margin-bottom: 0.75rem; }
-.keynote .role { font-size: 0.74rem !important; color: #64748b !important; min-height: 2.1em; margin-top: 0.15rem !important; }
-.keynote .talk { color: #005994 !important; font-weight: 700; font-size: 0.86rem !important; margin-top: 0.6rem !important; }
 .chip { display: inline-flex; align-items: center; gap: 0.5rem; padding: 0.5rem 0.95rem; border-radius: 999px; background: #f8fafc; border: 1px solid #e2e8f0; color: #0f172a; font-size: 0.92rem; font-weight: 700; }
 .chip::before { content: ''; width: 7px; height: 7px; border-radius: 999px; background: #005994; }
-.poster { display: flex; align-items: center; gap: 0.9rem; padding: 0.7rem 1rem; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 10px; font-weight: 700; font-size: 0.9rem; line-height: 1.3; color: #0f172a; min-height: 3.7rem; }
-.poster span { color: #005994; font-weight: 900; font-size: 1.15rem; }
 .tier { display: flex; align-items: center; gap: 1.4rem; padding: 0.7rem 1.2rem; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 10px; min-height: 4.3rem; }
 .tier .label { width: 7.6rem; flex: none; color: #005994; font-weight: 900; font-size: 0.78rem; letter-spacing: 0.08em; text-transform: uppercase; }
 .tier .logos { display: flex; align-items: center; gap: 2.4rem; }
@@ -175,3 +165,35 @@ a, .slidev-layout a {
 .sib b { color: #0f172a; font-size: 1.4rem; }
 .sib span:last-child { margin-left: auto; color: #475569; font-size: 1.05rem; }
 .sib-quiet { margin: 0.4rem 0 0 !important; padding-left: 1.2rem; color: #64748b; font-size: 1.05rem; }
+.chart-slot { height: 19rem; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 1rem; border: 2px dashed #cbd5e1; border-radius: 12px; color: #94a3b8; font-size: 4rem; }
+.chart-slot .todo { font-size: 1.1rem; }
+.bus { display: flex; align-items: center; gap: 0.9rem; padding: 0.85rem 1.2rem; background: var(--brand-soft); border-radius: 10px; color: var(--brand); font-size: 1.8rem; }
+.bus p { margin: 0 !important; color: var(--ink); font-size: 1.12rem; font-weight: 700; }
+.ws-room-strong { font-size: 1.35rem; font-weight: 900; color: #fff; text-align: right; }
+.ws-room-strong span { display: block; font-size: 0.9rem; font-weight: 400; color: var(--brand-soft); margin-top: 0.2rem; }
+.ws-grid { display: grid; grid-template-columns: 5.6rem 1fr 1fr; gap: 0.6rem 0.75rem; align-items: stretch; }
+.ws-room { align-self: center; font-weight: 900; color: var(--ink); font-size: 1.05rem; }
+.ws { background: var(--card); border: 1px solid var(--card-line); border-radius: 10px; padding: 0.6rem 0.9rem; }
+.ws .time { color: var(--brand); font-weight: 900; margin-right: 0.5rem; }
+.ws h3 { margin: 0; font-size: 1.05rem; line-height: 1.25; color: var(--ink); }
+.ws p:last-child { margin: 0.25rem 0 0 !important; color: var(--muted); font-size: 0.92rem; }
+.keynote { display: flex; flex-direction: column; align-items: center; text-align: center; padding: 1rem 0.9rem 1.1rem; }
+.keynote .time { color: #005994 !important; font-weight: 900; font-size: 1.05rem !important; margin: 0 0 0.5rem !important; letter-spacing: 0.04em; }
+.keynote img { width: 112px; height: 112px; border-radius: 999px; object-fit: cover; border: 3px solid #fff; box-shadow: 0 0 0 2px #005994; margin-bottom: 0.6rem; }
+.keynote h3 { font-size: 1.4rem !important; }
+.keynote .role { font-size: 0.88rem !important; color: #64748b !important; min-height: 2.6em; margin-top: 0.2rem !important; }
+.keynote .talk { color: #005994 !important; font-weight: 700; font-size: 1.08rem !important; line-height: 1.3 !important; margin-top: 0.5rem !important; }
+.num { display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; min-height: 9.2rem; padding: 1rem; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 12px; }
+.num > span:first-child { font-size: 4.4rem; font-weight: 900; color: #005994; line-height: 1; }
+.num > span:last-child { margin-top: 0.5rem; color: #334155; font-size: 1.15rem; font-weight: 700; }
+.num.strong { background: var(--brand); border-color: var(--brand); }
+.num.strong > span { color: #fff !important; }
+.talks { display: grid; grid-template-columns: 2.9rem 1fr 1fr; gap: 0.4rem 0.6rem; }
+.talks-head { color: var(--brand); font-size: 0.85rem; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; }
+.talks-time { color: var(--brand); font-weight: 900; font-size: 1.05rem; padding-top: 0.5rem; }
+.tk { display: flex; flex-direction: column; gap: 0.1rem; background: var(--card); border: 1px solid var(--card-line); border-radius: 10px; padding: 0.32rem 0.75rem; }
+.tk b { color: var(--ink); font-size: 1rem; line-height: 1.25; }
+.tk span { color: var(--muted); font-size: 0.9rem; }
+.poster { display: flex; align-items: center; gap: 0.9rem; padding: 0.75rem 1.1rem; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 10px; font-weight: 700; font-size: 1.08rem; line-height: 1.3; color: #0f172a; min-height: 4.2rem; }
+.poster span { color: #005994; font-weight: 900; font-size: 1.3rem; }
+.slidev-layout.talks-slide h1 { font-size: 2.1rem; }
