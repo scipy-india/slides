@@ -20,23 +20,22 @@ logo: false
 class: cover-slide
 ---
 
-<div class="absolute inset-0 grid grid-cols-[1.15fr_1fr] items-center px-14">
+<div class="absolute inset-0 grid grid-cols-[1.15fr_1fr] items-center px-14 pb-6">
   <div>
-    <h1 class="!text-[3.1rem] !leading-[1.05]">Welcome to<br>SciPy India 2026</h1>
-    <p class="brand text-[1.55rem] !mt-3 !mb-7">Our fourteenth edition</p>
-    <p class="font-bold text-[1.1rem] !my-0 text-[#0f172a]">19 and 20 December 2026</p>
-    <p class="font-bold text-[1rem] !my-1 muted">Indian Institute of Technology Madras<br>Chennai, India</p>
-    <p class="text-[1.3rem] font-bold !mt-6"><a href="https://scipy.in/2026">scipy.in/2026</a></p>
+    <h1 class="!text-[3.4rem] !leading-[1.05]">Welcome to<br>SciPy India 2026</h1>
+    <p class="font-bold text-[1.4rem] !mt-7 !mb-0 text-[#0f172a]">19 and 20 December 2026</p>
+    <p class="font-bold text-[1.2rem] !mt-1 !mb-0 muted">IIT Madras, Chennai</p>
+    <p class="text-[1.4rem] font-bold !mt-4 !mb-0"><a href="https://scipy.in/2026">scipy.in/2026</a></p>
+    <div class="waiting">
+      <span class="pulse"></span>
+      <p>We'll start in a few minutes. Grab a seat (the front rows are friendlier than they look) and say hi on <b>zulip.scipy.in</b> while you wait.</p>
+    </div>
   </div>
   <div class="relative w-[330px] h-[330px] justify-self-center">
     <Orbit />
     <img src="/logos/scipy-india-mark.png" alt="SciPy India logo" class="absolute inset-[42px] w-[246px] h-[246px]" />
+    <div class="edition"><div><b>14th</b><span>edition</span></div></div>
   </div>
-</div>
-
-<div class="absolute left-14 right-14 bottom-7 flex items-center gap-3 text-[0.85rem] muted">
-  <span class="pulse"></span>
-  <span>We'll start in a few minutes. Find a seat, say hello to the person next to you, and join us on <a href="https://zulip.scipy.in">zulip.scipy.in</a>.</span>
 </div>
 
 
@@ -52,24 +51,18 @@ logo: false
 transition: fade
 ---
 
-<div class="absolute inset-0 grid grid-cols-4 gap-1 opacity-[0.16] pointer-events-none">
-  <img src="/past/past-1.jpg" class="w-full h-full object-cover" alt="" />
-  <img src="/past/past-2.jpg" class="w-full h-full object-cover" alt="" />
-  <img src="/past/past-3.jpg" class="w-full h-full object-cover" alt="" />
-  <img src="/past/past-4.jpg" class="w-full h-full object-cover" alt="" />
-  <img src="/past/past-5.jpg" class="w-full h-full object-cover" alt="" />
-  <img src="/past/past-6.jpg" class="w-full h-full object-cover" alt="" />
-  <img src="/past/past-7.jpg" class="w-full h-full object-cover" alt="" />
-  <img src="/past/past-2.jpg" class="w-full h-full object-cover" alt="" />
+<div class="past-strip">
+  <img src="/past/past-1.jpg" alt="" />
+  <img src="/past/past-2.jpg" alt="" />
+  <img src="/past/past-4.jpg" alt="" />
+  <img src="/past/past-5.jpg" alt="" />
+  <img src="/past/past-7.jpg" alt="" />
 </div>
-<div class="absolute inset-0 bg-[#005994]/60 pointer-events-none"></div>
 
-<div class="relative">
-  <p class="kicker !text-white/80 !mb-3">SciPy India, 2009 to 2026</p>
-  <h1 class="!text-[4rem] !leading-none">It's been a while.</h1>
-  <p class="text-[1.35rem] text-[#e6f0f8] !mt-6 max-w-[48rem] leading-snug" v-click>
-    This is the first SciPy India since 2021, and our first time at IIT Madras.
-  </p>
+<div class="absolute left-[2.6rem] right-[2.6rem] top-[52%]">
+  <h1 class="!text-[3.4rem] !leading-none">It's been a while.</h1>
+  <p class="text-[1.45rem] text-white !mt-5 !mb-0 leading-snug">This is our first SciPy India since 2021,<br>and we're starting it back up here at IIT Madras.</p>
+  <p class="text-[1.1rem] text-[#e6f0f8] !mt-3 !mb-0">Earlier editions ran at IIT Bombay and a few other places. The archive is at <b class="text-white">scipy.in/past-editions</b>.</p>
 </div>
 
 <!--
@@ -84,48 +77,46 @@ The last edition was in 2021, so it really has been a while. Some of you might h
 
 # How we got here
 
-<div class="relative mt-14">
+<div class="relative mt-16">
   <div class="absolute left-[9%] right-[9%] top-[6px] border-t-2 border-dotted border-[#cbd5e1]"></div>
-  <div class="grid grid-cols-5 gap-3">
+  <div class="grid grid-cols-[1.3fr_0.9fr_1.25fr_1.15fr_1fr] gap-3">
     <div class="tl">
       <span class="dot"></span>
-      <div class="card h-[13.2rem]">
+      <div class="card">
         <p class="year">2009</p>
-        <h3>Kerala SPACE Park</h3>
-        <p>Thiruvananthapuram. The very first SciPy India.</p>
+        <h3>Thiruvananthapuram</h3>
+        <p>The first SciPy India</p>
       </div>
     </div>
     <div class="tl" v-click>
       <span class="dot"></span>
-      <div class="card h-[13.2rem]">
+      <div class="card">
         <p class="year">2010</p>
-        <h3>ISB Hyderabad</h3>
-        <p>Indian School of Business.</p>
+        <h3>Hyderabad</h3>
+        <p>At ISB</p>
       </div>
     </div>
     <div class="tl" v-click>
       <span class="dot"></span>
-      <div class="card h-[13.2rem]">
+      <div class="card">
         <p class="year">2011 to 2021</p>
         <h3>IIT Bombay</h3>
-        <p>Home for a decade of conferences.</p>
-        <p class="note">2020: online, during the pandemic</p>
+        <p>Online in 2020</p>
       </div>
     </div>
     <div class="tl" v-click>
       <span class="dot"></span>
-      <div class="card h-[13.2rem]">
+      <div class="card">
         <p class="year">2025</p>
-        <h3>The revival</h3>
-        <p>Four community calls, and a FOSS in Science devroom at IndiaFOSS 2025.</p>
+        <h3>Starting again</h3>
+        <p>Community calls and an IndiaFOSS devroom</p>
       </div>
     </div>
     <div class="tl" v-click>
       <span class="dot"></span>
-      <div class="card strong h-[13.2rem]">
+      <div class="card strong">
         <p class="year year-on-brand">2026</p>
-        <h3>IIT Madras</h3>
-        <p>You are here.</p>
+        <h3>IIT Madras, Chennai</h3>
       </div>
     </div>
   </div>
@@ -144,24 +135,21 @@ SciPy India started in 2009 at the Kerala SPACE Park in Thiruvananthapuram. [cli
 
 # Part of a global SciPy family
 
-<p class="lede">Scientific Python conferences run all over the world, and we're the one in India.</p>
-
-<Stagger>
-<div class="grid grid-cols-[1fr_1.05fr] gap-6 mt-7">
-  <div class="card strong !p-6 flex flex-col justify-center st" style="--i:0">
+<div class="grid grid-cols-[1fr_1.05fr] gap-6 mt-9">
+  <div class="card strong !p-7 flex flex-col justify-center">
     <p class="kicker">SciPy India</p>
-    <h3 class="!text-[1.45rem] !mt-2">A community of practice for scientific computing in India</h3>
-    <p class="!text-[0.98rem] !mt-3 !leading-relaxed">Built around free and open source software and open science, for people who write code to do research, and people who write the code that research depends on.</p>
+    <h3 class="!text-[1.65rem] !mt-2 !leading-tight">Scientific computing with open source, in India</h3>
+    <p class="!text-[1.15rem] !mt-4 !leading-relaxed">For people who do research with code, and people who build the tools research runs on.</p>
   </div>
-  <div class="flex flex-col gap-2.5">
-    <div class="sib st" style="--i:1"><span class="i-material-symbols-public text-xl"></span><b>SciPy</b><span>United States</span></div>
-    <div class="sib st" style="--i:2"><span class="i-material-symbols-public text-xl"></span><b>EuroSciPy</b><span>Europe</span></div>
-    <div class="sib st" style="--i:3"><span class="i-material-symbols-public text-xl"></span><b>SciPy Japan</b><span>Japan</span></div>
-    <div class="sib st" style="--i:4"><span class="i-material-symbols-public text-xl"></span><b>SciPy Latam</b><span>Latin America</span></div>
-    <div class="sib st" style="--i:5"><span class="i-material-symbols-public text-xl"></span><b>PyData</b><span>Events in cities worldwide</span></div>
+  <Stagger>
+  <div class="flex flex-col gap-3">
+    <div class="sib st" style="--i:0"><span class="i-material-symbols-public"></span><b>SciPy</b><span>United States</span></div>
+    <div class="sib st" style="--i:1"><span class="i-material-symbols-public"></span><b>EuroSciPy</b><span>Europe</span></div>
+    <div class="sib st" style="--i:2"><span class="i-material-symbols-public"></span><b>PyData</b><span>Cities worldwide</span></div>
+    <p class="sib-quiet st" style="--i:3">Also SciPy Japan and SciPy Latam</p>
   </div>
+  </Stagger>
 </div>
-</Stagger>
 
 
 <!--
