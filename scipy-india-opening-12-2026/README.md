@@ -15,10 +15,13 @@ The slides open at `http://localhost:3030`. Press `p` for presenter mode with no
 
 ## Before the event
 
-1. Fill in the Wi-Fi, food, help desk, and washroom details on "The practical bits" slide.
-2. Add the raffle details to the speaker notes on the "Community partners" slide.
+1. On the "Help and Wi-Fi" slide, add the Wi-Fi network name.
+2. On the "Feedback, and where to find us" slide, add the feedback form QR code and link. Put the QR image in `public/qr/`.
+3. On the "Who's in the room" slide, add the attendee chart. The comment on that slide gives the chart type and the data it needs.
+4. On "The weekend in numbers" slide, add the final registration count.
+5. In the speaker notes of the sponsors slide, add when and how the JetBrains raffle happens.
 
-This repo and the hosted slides are public, so leave the Wi-Fi password off the slides.
+This repo and the hosted slides are public. Do not put the Wi-Fi password on the slides. Volunteers give it out at the venue.
 
 ## Export a PDF
 
