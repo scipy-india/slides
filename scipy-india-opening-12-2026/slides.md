@@ -395,26 +395,19 @@ Reservoir computing, weather prediction with graph neural networks, child speech
 
 ---
 
-# The practical bits
+# Help and Wi-Fi
 
-<p class="lede">Anything else, find someone with a volunteer badge.</p>
-
-<div class="grid grid-cols-2 gap-4 mt-6">
-  <div class="card flex gap-4 !p-5">
-    <div class="icon i-material-symbols-wifi !text-[2rem] !mb-0"></div>
-    <div><h3>Wi-Fi</h3><p>Network: <span class="todo">add network name</span></p><p>Password: <span class="todo">add password</span></p></div>
+<div class="grid grid-cols-[1.25fr_1fr] gap-5 mt-9">
+  <div class="card strong !p-7 flex flex-col justify-center">
+    <div class="i-material-symbols-person-pin-circle text-[2.6rem] mb-3"></div>
+    <h3 class="!text-[1.7rem] !leading-tight">Nearly everything today is in this building.</h3>
+    <p class="!text-[1.2rem] !mt-3">Can't find something? Ask any volunteer.</p>
   </div>
-  <div class="card flex gap-4 !p-5">
-    <div class="icon i-material-symbols-local-cafe !text-[2rem] !mb-0"></div>
-    <div><h3>Food and tea</h3><p>Where: <span class="todo">add location</span></p><p>When: <span class="todo">add break times</span></p></div>
-  </div>
-  <div class="card flex gap-4 !p-5">
-    <div class="icon i-material-symbols-support-agent !text-[2rem] !mb-0"></div>
-    <div><h3>Help desk</h3><p>Where: <span class="todo">add help desk location</span></p></div>
-  </div>
-  <div class="card flex gap-4 !p-5">
-    <div class="icon i-material-symbols-wc !text-[2rem] !mb-0"></div>
-    <div><h3>Washrooms</h3><p>Where: <span class="todo">add directions</span></p></div>
+  <div class="card !p-7">
+    <div class="icon i-material-symbols-wifi !text-[2.4rem]"></div>
+    <h3 class="!text-[1.5rem]">Wi-Fi</h3>
+    <p class="!text-[1.15rem] !mt-3">Network: <span class="todo">add network name</span></p>
+    <p class="!text-[1.15rem] !mt-2">Password: ask any volunteer</p>
   </div>
 </div>
 
@@ -427,18 +420,15 @@ If you need anything at all, look for a volunteer badge.
 -->
 
 ---
-layout: brand
-logo: false
+class: coc-slide
 transition: fade
 ---
 
-<p class="kicker !text-white/80 !mb-3">Code of conduct</p>
-<h1 class="!text-[4rem] !leading-none">Be kind.</h1>
-
-<div class="mt-8 max-w-[44rem] text-[1.25rem] leading-relaxed text-[#e6f0f8]">
-  <p class="!my-0">Our code of conduct covers everyone here this weekend, including us.</p>
-  <p class="!mt-2 font-bold text-white">scipy.in/2026/coc.html</p>
-  <p class="!mt-6" v-click>If something isn't right, find any organiser or volunteer, or write to <b class="text-white">info@scipy.in</b>. We'll listen, and we'll act on it.</p>
+<div class="coc">
+  <p class="kicker">Code of conduct</p>
+  <h1>Be kind.</h1>
+  <p>Our code of conduct applies to everyone here, organisers included.<br><b>scipy.in/2026/coc</b></p>
+  <p v-click>Something not right? Talk to any organiser or volunteer, or email <b>info@scipy.in</b>.</p>
 </div>
 
 <!--
@@ -451,28 +441,29 @@ We have a code of conduct, and it applies to everyone here: attendees, speakers,
 
 ---
 
-# Keep the conversation going
+# Feedback, and where to find us
 
-<div class="grid grid-cols-[1fr_1.35fr] gap-5 mt-7">
-  <div class="card strong !p-6 flex flex-col justify-center">
-    <div class="i-simple-icons-zulip text-[2.4rem] mb-3"></div>
-    <p class="kicker">Our chat</p>
-    <h3 class="!text-[1.7rem] !mt-1">zulip.scipy.in</h3>
-    <p class="!text-[0.98rem] !mt-2 !leading-relaxed">Ask questions during the talks, and keep chatting with speakers and each other after the weekend.</p>
+<div class="grid grid-cols-[auto_1fr] gap-8 mt-8 items-center">
+  <div class="qr-slot">
+    <p class="todo">feedback form QR code</p>
   </div>
-  <Stagger>
-  <div class="grid grid-cols-1 gap-2">
-    <div class="soc st" style="--i:0"><span class="i-simple-icons-bluesky"></span><b>Bluesky</b><span>bsky.app/profile/scipy.in</span></div>
-    <div class="soc st" style="--i:1"><span class="i-simple-icons-mastodon"></span><b>Mastodon</b><span>@scipyindia@fosstodon.org</span></div>
-    <div class="soc st" style="--i:2"><span class="i-simple-icons-linkedin"></span><b>LinkedIn</b><span>linkedin.com/company/scipyindia</span></div>
-    <div class="soc st" style="--i:3"><span class="i-simple-icons-youtube"></span><b>YouTube</b><span>youtube.com/@scipy-india</span></div>
-    <div class="soc st" style="--i:4"><span class="i-simple-icons-github"></span><b>GitHub</b><span>github.com/scipy-india</span></div>
+  <div>
+    <p class="kicker">Feedback form</p>
+    <p class="text-[1.5rem] font-bold text-[#0f172a] !mt-1 !mb-0 leading-snug">Scan it now, keep the tab open, and fill it in before you leave.</p>
+    <p class="!mt-2 !mb-0"><span class="todo">add feedback form link</span></p>
+    <div class="zulip mt-6">
+      <span class="i-simple-icons-zulip"></span>
+      <div><b>zulip.scipy.in</b><span>Our chat, during the conference and after it</span></div>
+    </div>
+    <div class="socials mt-4">
+      <span><i class="i-simple-icons-bluesky"></i>scipy.in</span>
+      <span><i class="i-simple-icons-mastodon"></i>@scipyindia@fosstodon.org</span>
+      <span><i class="i-simple-icons-linkedin"></i>scipyindia</span>
+      <span><i class="i-simple-icons-youtube"></i>@scipy-india</span>
+      <span><i class="i-simple-icons-github"></i>scipy-india</span>
+    </div>
   </div>
-  </Stagger>
 </div>
-
-<p class="text-sm muted !mt-3 text-right">Talk recordings go up on YouTube after the event.</p>
-
 
 <!--
 The best place to talk to us, and to each other, is Zulip at zulip.scipy.in. If you have a question during a talk, drop it in there and we'll pass it on to the speaker.
