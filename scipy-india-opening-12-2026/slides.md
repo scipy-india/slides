@@ -40,9 +40,9 @@ class: cover-slide
 
 
 <!--
-This one loops while people walk in, so nothing to say until we start.
+Loops while people walk in.
 
-When the room has filled up: "Good morning, everyone! Welcome to SciPy India 2026. I'm Srihari, this is Agriya, and we're two of the people who put this together. Thanks for being here so early on a Sunday." (Adjust for Saturday if we open on workshop day.)
+Once the room fills up: good morning, and welcome to SciPy India 2026. I'm Srihari, this is Agriya. Thanks for coming in early on a Sunday.
 -->
 
 ---
@@ -66,11 +66,11 @@ transition: fade
 </div>
 
 <!--
-Behind us are photos from earlier SciPy India conferences, most of them from IIT Bombay.
+First SciPy India since 2021. The photos are from earlier editions.
 
-The last edition was in 2021, so it really has been a while. Some of you might have been at those. If you were, wave. (Pause.) Nice.
+We're starting it back up here, our first time at IIT Madras and in Chennai.
 
-[click] And this year is a bunch of firsts for us: first time back after the break, first time at IIT Madras, first time in Chennai.
+Archive of past editions: scipy.in/past-editions.
 -->
 
 ---
@@ -124,11 +124,13 @@ The last edition was in 2021, so it really has been a while. Some of you might h
 
 
 <!--
-Quick history, so you know what you've walked into.
+Started in 2009 in Thiruvananthapuram. [click] 2010 at ISB, Hyderabad.
 
-SciPy India started in 2009 at the Kerala SPACE Park in Thiruvananthapuram. [click] In 2010 it moved to ISB in Hyderabad. [click] Then IIT Bombay hosted it for about a decade, with 2020 going online like everything else that year.
+[click] IIT Bombay after that, until 2021. 2020 was online.
 
-[click] Last year a few of us started it back up: four community calls, and a FOSS in Science devroom at IndiaFOSS 2025. [click] And that brings us here, to IIT Madras.
+[click] Last year: community calls, and a FOSS in Science devroom at IndiaFOSS.
+
+[click] And now, IIT Madras.
 -->
 
 ---
@@ -153,9 +155,9 @@ SciPy India started in 2009 at the Kerala SPACE Park in Thiruvananthapuram. [cli
 
 
 <!--
-We're not doing this on our own. There's a whole family of SciPy conferences: the original SciPy in the US, EuroSciPy, SciPy Japan, SciPy Latam, and PyData events all over the place.
+SciPy in the US, EuroSciPy, PyData events. SciPy Japan and SciPy Latam too.
 
-SciPy India is our corner of that. We think of it as a community of practice: people doing science with code, and people building the open source tools that science runs on. Free software and open science are the glue.
+SciPy India: people who do research with code, and people who build the tools it runs on.
 -->
 
 ---
@@ -176,11 +178,7 @@ Expected data, from the registration export:
 -->
 
 <!--
-Take a second and look around the room. (Pause.)
-
-You've got researchers, people who build the libraries we all import, teachers, the folks who keep HPC clusters alive, a lot of students, and data and ML people.
-
-[click] Which means someone sitting near you has probably already hit the bug you're fighting. So talk to them. Lunch and tea are good for that.
+Who registered, by role and affiliation. Call out one or two things that stand out.
 -->
 
 ---
@@ -212,11 +210,9 @@ You've got researchers, people who build the libraries we all import, teachers, 
 </div>
 
 <!--
-Small bit of logistics. The two days are in two different buildings.
+Workshops were at Physics yesterday. Today everything is here in IC&SR, both auditoriums.
 
-Saturday's workshops are in the seminar halls of the Department of Physics. [click] Sunday, the conference day, is in the IC&SR Building, in the T.T. Jagannathan and A.M.M. Arunachalam auditoriums.
-
-They're about 400 metres apart, so a five minute walk. If you're lost, ask any volunteer.
+Going back to the main gate later? Take the campus bus, every 15 to 20 minutes.
 -->
 
 ---
@@ -242,11 +238,11 @@ They're about 400 metres apart, so a five minute walk. If you're lost, ask any v
 </div>
 
 <!--
-Saturday is workshop day. Five of them, three hours each, all hands-on.
+Five workshops yesterday, in three rooms at Physics.
 
-The invited one is a collaboration with the Alaska Satellite Facility on SAR imagery, from Sentinel-1 all the way to NISAR, the NASA and ISRO mission. Shubham, Julia and Alex are running that.
+The ASF one ran in two parts: SAR imagery from Sentinel-1 to NISAR.
 
-Then four from the call for proposals: interactive widgets in Jupyter, LoRA-tuned teachers for edge models, causal analysis with pgmpy, and IoT with CircuitPython.
+Thank you to all the instructors.
 -->
 
 ---
@@ -281,13 +277,11 @@ Then four from the call for proposals: interactive widgets in Jupyter, LoRA-tune
 
 
 <!--
-Sunday has three keynotes.
+All three keynotes are here in TTJ.
 
-We open at 09:15 with Dharhas Pothina, CTO at OpenTeams, on eighteen years of SciPy and what trust and community mean now that AI is everywhere.
-
-At 11:55 it's Usha Rengaraju, Kaggle Grandmaster and JAX GDE, on using JAX for scientific computing, well beyond deep learning.
-
-And at 13:30, Venkatesh Raghavan, Professor Emeritus at Osaka Metropolitan University, on where SciPy and the FOSS4G geospatial world meet.
+09:15, Dharhas Pothina: 18 years of SciPy.
+11:55, Usha Rengaraju: JAX beyond deep learning.
+13:30, Venkatesh Raghavan: SciPy and FOSS4G for geoinformatics.
 -->
 
 ---
@@ -307,9 +301,9 @@ layout: center
 
 
 <!--
-So, in numbers: five workshops, three keynotes, sixteen talks, and seven posters.
+34 speakers and instructors. 16 talks in two tracks, 5 workshops, 3 keynotes, 7 posters.
 
-That's a lot to fit into two days, and every one of those came from someone in this community who decided to share what they're working on.
+Registrations: read out the final count.
 -->
 
 ---
@@ -332,7 +326,9 @@ class: talks-slide
 </div>
 
 <!--
-Three talks in each hall before Usha's keynote. This hall is TTJ, the other one is AMM, next door.
+Three talks in each hall before Usha's keynote.
+
+This hall is TTJ. AMM is the other auditorium in this building.
 -->
 
 ---
@@ -361,11 +357,9 @@ class: talks-slide
 </div>
 
 <!--
-Here's what the sixteen talks cover. I'm not going to read all of these out.
+Five in each hall after lunch and Venkatesh's keynote.
 
-A few to give you the flavour: molecular structure search, a BLAS library running on WebGPU, 128-bit floats for NumPy, the story behind np.bitwise_count, watermarking LLM text, open-source chip design tools, a hundred million cells, and India's national survey data on a laptop.
-
-Full titles and speakers are on the programme page.
+Abstracts are on the schedule page.
 -->
 
 ---
@@ -388,9 +382,9 @@ Full titles and speakers are on the programme page.
 
 
 <!--
-And seven posters. Please actually go and talk to the poster authors, it's the best way to get a proper conversation going.
+Seven posters, up all day in the poster area.
 
-Reservoir computing, weather prediction with graph neural networks, child speech recognition, climate and health modelling in R, typing napari, what it would cost to put AI data centres in orbit, and single-cell perturbation data.
+The authors are at their posters from 17:30 to 18:15.
 -->
 
 ---
@@ -412,11 +406,9 @@ Reservoir computing, weather prediction with graph neural networks, child speech
 </div>
 
 <!--
-Practical bits before we get going.
+Nearly everything today is in this building. If you can't find something, ask any volunteer.
 
-Wi-Fi: (read out network and password). Food and tea: (where and when). The help desk is (location), and the washrooms are (directions).
-
-If you need anything at all, look for a volunteer badge.
+Wi-Fi: read out the network name and password.
 -->
 
 ---
@@ -432,11 +424,9 @@ transition: fade
 </div>
 
 <!--
-This one's short, and it matters.
+Applies to everyone here, organisers included. scipy.in/2026/coc.
 
-We have a code of conduct, and it applies to everyone here: attendees, speakers, sponsors, volunteers, and us organisers too. It's at scipy.in/2026/coc.html.
-
-[click] If anything makes you uncomfortable, come find any of us or any volunteer, or email info@scipy.in. We'll take it seriously.
+[click] If something isn't right, find any organiser or volunteer, or write to info@scipy.in.
 -->
 
 ---
@@ -466,9 +456,9 @@ We have a code of conduct, and it applies to everyone here: attendees, speakers,
 </div>
 
 <!--
-The best place to talk to us, and to each other, is Zulip at zulip.scipy.in. If you have a question during a talk, drop it in there and we'll pass it on to the speaker.
+Feedback form: scan it now, fill it in at the end of the day.
 
-We're also on Bluesky, Mastodon and LinkedIn. Recordings of the talks will go up on our YouTube channel after the event, and our code lives on GitHub.
+Zulip for questions and chat. We're also on Bluesky, Mastodon, LinkedIn, YouTube, and GitHub.
 -->
 
 ---
@@ -499,11 +489,13 @@ We're also on Bluesky, Mastodon and LinkedIn. Recordings of the talks will go up
 <p class="absolute right-8 bottom-3 text-[0.55rem] text-[#94a3b8] !m-0">JetBrains and the JetBrains logo are trademarks of JetBrains s.r.o.</p>
 
 <!--
-None of this happens without our sponsors, so a proper thank you.
+Gold: Quansight and M37Labs.
 
-IIT Madras, for hosting us on this campus. [click] Our Gold sponsors, Quansight and M37Labs. [click] Our Silver sponsors, Essentia.dev and OpenTeams, and FOSS United for the event grant. [click] pretalx, whose open source software runs our call for proposals and schedule, and Afrost, our institutional sponsor.
+[click] Silver: Essentia.dev and OpenTeams, and FOSS United for the event grant.
 
-If you see anyone from these folks around, say thanks.
+[click] IIT Madras for hosting us. Community partners: FOSS United Foundation, the PSF, RSE Asia Association, and JetBrains. pretalx for tooling, Afrost as institutional sponsor.
+
+JetBrains raffle: add when and how it happens.
 -->
 
 ---
@@ -521,9 +513,9 @@ If you see anyone from these folks around, say thanks.
 <p class="text-[1.3rem] text-[#334155] !mt-9" v-click>Thanks also to our volunteers, reviewers, speakers, instructors, and IIT Madras.</p>
 
 <!--
-Quick word on who's behind this. The organising team is Agriya and me, Rahul, Malayaja, and Shubham.
+Organising team: Agriya and me, Rahul, Malayaja, and Shubham.
 
-[click] But the list of people who made this happen is much longer: the volunteers you'll see all weekend, everyone who reviewed proposals, our speakers and workshop instructors, and IIT Madras. Thank you, all of you.
+[click] And our volunteers, reviewers, speakers, instructors, and IIT Madras. Thank you.
 -->
 
 ---
@@ -550,7 +542,7 @@ transition: fade
 </div>
 
 <!--
-That's it from us. The full schedule is on scipy.in/2026, and Zulip is where the conversation happens.
+Schedule QR on screen, or scipy.in/2026. Zulip for everything else.
 
-Enjoy the weekend, and let's get started! (Hand over to the first session.)
+Hand over to Dharhas.
 -->
