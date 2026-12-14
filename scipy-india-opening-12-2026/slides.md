@@ -473,31 +473,30 @@ We're also on Bluesky, Mastodon and LinkedIn. Recordings of the talks will go up
 
 ---
 
-# Thank you to our sponsors
+# Thank you to our sponsors and partners
 
-<div class="flex flex-col gap-3 mt-6">
-  <div class="tier">
-    <span class="label">Venue host</span>
-    <div class="logos"><img src="/logos/iitm.svg" alt="IIT Madras" class="h-[3.4rem]" /><span class="name">Indian Institute of Technology Madras</span></div>
+<div class="pyr mt-5">
+  <div class="pyr-row">
+    <span class="pyr-label">Gold</span>
+    <div class="pyr-logos gap-14"><img src="/logos/quansight.svg" alt="Quansight" class="h-[4rem]" /><img src="/logos/m37labs.svg" alt="M37Labs" class="h-[2.1rem]" /></div>
   </div>
-  <div class="tier" v-click>
-    <span class="label">Gold</span>
-    <div class="logos"><img src="/logos/quansight.svg" alt="Quansight" class="h-[4rem]" /><img src="/logos/m37labs.svg" alt="M37Labs" class="h-[1.6rem]" /></div>
-  </div>
-  <div class="tier" v-click>
-    <span class="label">Silver</span>
-    <div class="logos">
-      <span class="flex items-center gap-2"><img src="/logos/essentia.png" alt="" class="h-[2.2rem]" /><span class="name">Essentia.dev</span></span>
+  <div class="pyr-row" v-click>
+    <span class="pyr-label">Silver</span>
+    <div class="pyr-logos gap-10">
+      <span class="flex items-center gap-2"><img src="/logos/essentia.png" alt="" class="h-[2.3rem]" /><span class="name">Essentia.dev</span></span>
       <img src="/logos/openteams.svg" alt="OpenTeams" class="h-[1.9rem]" />
       <span class="flex items-center gap-2"><img src="/logos/fossunited-dark.svg" alt="FOSS United" class="h-[1.9rem]" /><span class="tag">Event Grant</span></span>
     </div>
   </div>
-  <div class="grid grid-cols-2 gap-3" v-click>
-    <div class="tier"><span class="label">Tooling</span><div class="logos"><img src="/logos/pretalx.svg" alt="pretalx" class="h-[2rem]" /></div></div>
-    <div class="tier"><span class="label">Institutional</span><div class="logos"><img src="/logos/afrost.svg" alt="Afrost" class="h-[2.8rem]" /></div></div>
+  <div class="pyr-small" v-click>
+    <div><span class="pyr-label">Venue host</span><div class="pyr-logos"><img src="/logos/iitm.svg" alt="IIT Madras" class="h-[2.6rem]" /></div></div>
+    <div><span class="pyr-label">Community partners</span><div class="pyr-logos gap-5"><img src="/logos/fossunited-dark.svg" alt="FOSS United Foundation" class="h-[1.4rem]" /><img src="/logos/psf.svg" alt="Python Software Foundation" class="h-[2rem]" /><img src="/logos/rse-asia.png" alt="RSE Asia Association" class="h-[2.2rem]" /><img src="/logos/jetbrains.svg" alt="JetBrains" class="h-[1.8rem]" /></div><p class="raffle">Raffle: four JetBrains IDE subscriptions for attendees</p></div>
+    <div><span class="pyr-label">Tooling</span><div class="pyr-logos"><img src="/logos/pretalx.svg" alt="pretalx" class="h-[1.5rem]" /></div></div>
+    <div><span class="pyr-label">Institutional</span><div class="pyr-logos"><img src="/logos/afrost.svg" alt="Afrost" class="h-[2.2rem]" /></div></div>
   </div>
 </div>
 
+<p class="absolute right-8 bottom-3 text-[0.55rem] text-[#94a3b8] !m-0">JetBrains and the JetBrains logo are trademarks of JetBrains s.r.o.</p>
 
 <!--
 None of this happens without our sponsors, so a proper thank you.
@@ -509,47 +508,17 @@ If you see anyone from these folks around, say thanks.
 
 ---
 
-# Community partners
-
-<Stagger>
-<div class="grid grid-cols-2 gap-4 mt-7">
-  <div class="card partner st" style="--i:0"><img src="/logos/fossunited-dark.svg" alt="FOSS United Foundation" class="h-[3.4rem]" /><p>Incubates and supports SciPy India</p></div>
-  <div class="card partner st" style="--i:1"><img src="/logos/psf.svg" alt="Python Software Foundation" class="h-[3.8rem]" /><p>SciPy India is an official PSF community partner</p></div>
-  <div class="card partner st" style="--i:2"><span class="flex items-center gap-3"><img src="/logos/rse-asia.png" alt="" class="h-[3.8rem]" /><span class="font-bold text-[1.05rem] text-[#0f172a]">RSE Asia Association</span></span><p>Supporting research software engineers across Asia</p></div>
-  <div class="card partner st" style="--i:3"><img src="/logos/jetbrains.svg" alt="JetBrains" class="h-[3rem]" /><p>Four annual IDE subscriptions, raffled among attendees</p></div>
-</div>
-</Stagger>
-
-
-<!--
-And our community partners.
-
-The FOSS United Foundation, which incubates SciPy India. The Python Software Foundation, we're an official community partner. The RSE Asia Association, who support research software engineers across the region.
-
-And JetBrains, who've given us four annual IDE subscriptions to raffle among you. (Add how and when the raffle happens.)
--->
-
----
-
 # The people behind it
 
-<p class="lede">The organising team for SciPy India 2026.</p>
-
-<Stagger>
 <div class="grid grid-cols-5 gap-3 mt-10">
-  <div class="person st" style="--i:0">Srihari Thyagarajan</div>
-  <div class="person st" style="--i:1">Agriya Khetarpal</div>
-  <div class="person st" style="--i:2">Sai Rahul Poruri</div>
-  <div class="person st" style="--i:3">Malayaja Chutani</div>
-  <div class="person st" style="--i:4">Shubham Sharma</div>
-</div>
-</Stagger>
-
-<div class="card strong mt-8 !p-6" v-click>
-  <p class="kicker">And a big thank you to</p>
-  <p class="!text-[1.12rem] !text-white !mt-2 font-bold">our volunteers, proposal reviewers, speakers, workshop instructors, and IIT Madras.</p>
+  <div class="person">Srihari Thyagarajan</div>
+  <div class="person">Agriya Khetarpal</div>
+  <div class="person">Sai Rahul Poruri</div>
+  <div class="person">Malayaja Chutani</div>
+  <div class="person">Shubham Sharma</div>
 </div>
 
+<p class="text-[1.3rem] text-[#334155] !mt-9" v-click>Thanks also to our volunteers, reviewers, speakers, instructors, and IIT Madras.</p>
 
 <!--
 Quick word on who's behind this. The organising team is Agriya and me, Rahul, Malayaja, and Shubham.
@@ -565,15 +534,18 @@ transition: fade
 
 <div class="flex items-center justify-between gap-10">
   <div>
-    <h1 class="!text-[4.2rem] !leading-none">Let's get started!</h1>
-    <p class="text-[1.5rem] text-[#e6f0f8] !mt-5">Enjoy SciPy India 2026.</p>
-    <div class="flex gap-8 mt-10 text-[1.15rem] font-bold">
+    <h1 class="!text-[4rem] !leading-none">Let's get started!</h1>
+    <p class="text-[1.5rem] text-[#e6f0f8] !mt-5">First up, Dharhas Pothina at 09:15.</p>
+    <div class="flex gap-8 mt-10 text-[1.25rem] font-bold">
       <span class="flex items-center gap-2"><span class="i-material-symbols-language"></span>scipy.in/2026</span>
       <span class="flex items-center gap-2"><span class="i-simple-icons-zulip"></span>zulip.scipy.in</span>
     </div>
   </div>
-  <div class="w-[200px] h-[200px] rounded-full bg-white p-[14px] flex-none">
-    <img src="/logos/scipy-india-mark.png" alt="SciPy India logo" class="w-full h-full" />
+  <div class="flex flex-col items-center gap-2 flex-none">
+    <div class="w-[190px] h-[190px] rounded-xl bg-white p-[10px]">
+      <img src="/qr/schedule.svg" alt="QR code for the schedule at scipy.in/2026/programme" class="w-full h-full" />
+    </div>
+    <span class="text-[1rem] font-bold">Today's schedule</span>
   </div>
 </div>
 

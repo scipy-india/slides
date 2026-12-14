@@ -196,14 +196,15 @@ a, .slidev-layout a {
 .socials { display: flex; flex-wrap: wrap; gap: 0.4rem 1.2rem; color: var(--muted); font-size: 0.85rem; }
 .socials span { display: inline-flex; align-items: center; gap: 0.35rem; }
 .socials i { color: var(--brand-ink); font-size: 1rem; }
-.tier { display: flex; align-items: center; gap: 1.4rem; padding: 0.7rem 1.2rem; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 10px; min-height: 4.3rem; }
-.tier .label { width: 7.6rem; flex: none; color: #005994; font-weight: 900; font-size: 0.78rem; letter-spacing: 0.08em; text-transform: uppercase; }
-.tier .logos { display: flex; align-items: center; gap: 2.4rem; }
-.tier .logos img { width: auto; }
-.tier .name { font-weight: 700; color: #0f172a; }
-.tag { font-size: 0.72rem; font-weight: 700; color: #005994; background: #e6f0f8; border-radius: 999px; padding: 0.15rem 0.55rem; }
-.partner { display: flex; flex-direction: column; justify-content: center; gap: 0.8rem; min-height: 9.6rem; padding: 1.2rem 1.4rem; }
-.partner > img, .partner > span { width: auto; align-self: flex-start; }
-.partner img { width: auto; }
-.partner p { font-size: 0.92rem !important; color: #334155 !important; }
-.person { display: flex; align-items: center; justify-content: center; text-align: center; min-height: 7rem; padding: 0.8rem; background: #f8fafc; border: 1px solid #e2e8f0; border-top: 3px solid #005994; border-radius: 10px; font-weight: 700; font-size: 1rem; color: #0f172a; line-height: 1.25; }
+.pyr { display: flex; flex-direction: column; gap: 0.7rem; }
+.pyr-row { display: flex; flex-direction: column; align-items: center; gap: 0.5rem; padding: 0.7rem 1rem 0.9rem; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 12px; }
+.pyr-label { display: block; color: var(--brand); font-size: 0.8rem; font-weight: 900; letter-spacing: 0.08em; text-transform: uppercase; }
+.pyr-logos { display: flex; align-items: center; justify-content: center; }
+.pyr-logos img { width: auto; }
+.pyr-row .name { font-weight: 700; color: var(--ink); font-size: 1.05rem; }
+.pyr-small { display: grid; grid-template-columns: 1fr 2.2fr 0.8fr 0.9fr; gap: 0.7rem; }
+.pyr-small > div { display: flex; flex-direction: column; align-items: center; gap: 0.5rem; padding: 0.7rem 0.8rem 0.9rem; border: 1px solid #e2e8f0; border-radius: 12px; }
+.pyr-small .pyr-logos { flex: 1; }
+.tag { font-size: 0.8rem; font-weight: 700; color: #005994; background: #e6f0f8; border-radius: 999px; padding: 0.15rem 0.55rem; }
+.raffle { text-align: center; color: var(--muted); font-size: 0.85rem; line-height: 1.3 !important; margin: 0 !important; }
+.person { display: flex; align-items: center; justify-content: center; text-align: center; min-height: 8rem; padding: 0.8rem; background: #f8fafc; border: 1px solid #e2e8f0; border-top: 4px solid #005994; border-radius: 10px; font-weight: 700; font-size: 1.4rem; color: #0f172a; line-height: 1.25; }
