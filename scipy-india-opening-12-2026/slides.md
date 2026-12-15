@@ -80,6 +80,11 @@ Archive of past editions: scipy.in/past-editions.
 <div class="road">
   <div class="road-line"></div>
   <div class="road-next"></div>
+  <div class="walker" :class="{ arrived: $clicks >= 4 }" :style="{ left: [10, 183, 322, 471, 624][Math.min($clicks, 4)] + 'px' }">
+    <b>We're here!</b>
+    <span :key="$clicks" class="i-material-symbols-directions-walk-rounded"></span>
+    <svg viewBox="0 0 24 30" aria-hidden="true"><path d="M12 2 C7 10 17 14 12 26 M6 20 L12 27 L18 20" /></svg>
+  </div>
   <div class="stops">
     <div class="stop">
       <span class="dot"></span>
@@ -106,17 +111,14 @@ Archive of past editions: scipy.in/past-editions.
       <p>Community calls and an IndiaFOSS devroom</p>
     </div>
     <div class="stop here-card" v-click>
-      <div class="here"><b>We're here!</b><span class="i-material-symbols-directions-walk-rounded"></span><svg viewBox="0 0 24 30" aria-hidden="true"><path d="M12 2 C7 10 17 14 12 26 M6 20 L12 27 L18 20" /></svg></div>
       <span class="dot"></span>
       <p class="year">2026</p>
       <h3>IIT Madras</h3>
-      <p>Our first time in Chennai</p>
+      <p>Our first time in Chennai!!</p>
     </div>
     <div class="stop next" v-click>
-      <span class="dot">?</span>
-      <p class="year">Next</p>
-      <h3>Venue undecided</h3>
-      <p>We'd like to move around India, and not stay tied to one city or campus</p>
+      <span class="dot"></span>
+      <p class="year">???</p>
     </div>
   </div>
 </div>
@@ -130,7 +132,7 @@ Started in 2009 in Thiruvananthapuram. [click] 2010 in Hyderabad, at ISB and III
 
 [click] And now, IIT Madras.
 
-[click] Next year's venue is open. We'd like SciPy India to travel. If you'd want to host it in your city, come talk to us.
+[click] Next one: no venue yet. It could be anywhere in India, so if you have a place in mind, find us today.
 -->
 
 ---
@@ -189,46 +191,22 @@ Students are the biggest group, then engineers and developers. Lots of PhD schol
 
 # Where people are joining us from
 
-<div class="seg mt-6">
+<div class="seg mt-4">
   <span style="flex:33;background:#005994">IIT Madras</span>
   <span style="flex:28;background:#2f86c6">Other colleges</span>
   <span style="flex:24;background:#b45309">Companies</span>
-  <span style="flex:15;background:#0b7a6b">Open source<br>and labs</span>
+  <span style="flex:15;background:#0b7a6b">Open source, labs</span>
 </div>
 
-<Stagger>
-<div class="names">
-  <span class="n4 st" style="--i:0.0">IIT Madras</span>
-  <span class="n3 st" style="--i:0.5">IISc</span>
-  <span class="n3 st" style="--i:1.0">CERN</span>
-  <span class="n3 st" style="--i:1.5">IIT Bombay</span>
-  <span class="n1 st" style="--i:2.0">University of Hyderabad</span>
-  <span class="n2 st" style="--i:2.5">IIIT Hyderabad</span>
-  <span class="n1 st" style="--i:3.0">Osaka Metropolitan University</span>
-  <span class="n2 st" style="--i:3.5">VIT</span>
-  <span class="n1 st" style="--i:4.0">National Institute of Ocean Technology</span>
-  <span class="n2 st" style="--i:4.5">University of Madras</span>
-  <span class="n2 st" style="--i:5.0">IIT Kharagpur</span>
-  <span class="n1 st" style="--i:5.5">Radboud University</span>
-  <span class="n2 st" style="--i:6.0">SRM</span>
-  <span class="n1 st" style="--i:6.5">IISER Thiruvananthapuram</span>
-  <span class="n2 st" style="--i:7.0">IIT Palakkad</span>
-  <span class="n1 st" style="--i:7.5">University of Galway</span>
-  <span class="n1 st" style="--i:8.0">Andhra University</span>
-  <span class="n2 st" style="--i:8.5">ISI Bangalore</span>
-  <span class="n1 st" style="--i:9.0">Tribhuvan University</span>
-  <span class="n1 st" style="--i:9.5">Madras Christian College</span>
-  <span class="n2 st" style="--i:10.0">CUSAT</span>
-  <span class="n1 st" style="--i:10.5">IIIT Kottayam</span>
-  <span class="n1 st" style="--i:11.0">Sathyabama</span>
-  <span class="n1 more st" style="--i:12">and many more</span>
-</div>
-</Stagger>
+<WordCloud class="mt-3" />
+<p class="cloud-more">and many more...</p>
 
 <!--
 About a third of us are from IIT Madras, and about as many from other colleges across the country. The rest are from companies, open source projects, and research labs.
 
 A few have come a long way: CERN, Osaka, Galway, Radboud, Tribhuvan.
+
+Colours in the cloud match the bar.
 -->
 
 ---
