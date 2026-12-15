@@ -243,3 +243,18 @@ a, .slidev-layout a {
 @keyframes here-bob { 50% { top: -8.2rem; } }
 .next .dot { background: #fff; color: var(--muted); border: 0; box-shadow: 0 0 0 3px #94a3b8; font-size: 0.85rem; font-weight: 900; }
 .next .year { color: var(--muted); }
+
+/* Where people are joining from */
+.seg { display: flex; gap: 3px; height: 3.6rem; border-radius: 10px; overflow: hidden; }
+.seg span { display: flex; align-items: center; justify-content: center; text-align: center; color: #fff; font-weight: 900; font-size: 1.15rem; line-height: 1.15; }
+.names { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: center; gap: 0.55rem 1.5rem; margin-top: 1.6rem; color: var(--body); font-weight: 700; line-height: 1.2; }
+.names .n1 { font-size: 1.1rem; }
+.names .n2 { font-size: 1.45rem; color: #2f6f9f; }
+.names .n3 { font-size: 1.95rem; color: var(--brand); font-weight: 900; }
+.names .n4 { font-size: 2.6rem; color: var(--brand); font-weight: 900; }
+.names .more { color: var(--faint); font-style: italic; }
+
+/* Numbers: two wide tiles on top, three below */
+.nums { display: grid; grid-template-columns: repeat(6, 1fr); gap: 1rem; }
+.nums .num { grid-column: span 2; }
+.nums .num:nth-child(-n+2) { grid-column: span 3; }

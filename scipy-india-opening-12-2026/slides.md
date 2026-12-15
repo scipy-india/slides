@@ -164,75 +164,73 @@ SciPy India: people who do research with code, and people who build the tools it
 
 # Who's in the room
 
-<Stagger class="who mt-8">
+<Stagger class="who mt-7">
   <div>
-    <div class="who-big st" style="--i:0"><CountUp :to="214" /></div>
-    <div class="kicker st" style="--i:1">people registered</div>
+    <div class="who-big st" style="--i:0"><CountUp :to="250" />+</div>
+    <div class="kicker st" style="--i:1">people this weekend</div>
     <div class="who-legend">
-      <div class="lg st" style="--i:2"><i style="background:#005994"></i><span>Students</span><b>79</b></div>
-      <div class="lg st" style="--i:3"><i style="background:#f0a020"></i><span>Engineers and developers</span><b>48</b></div>
-      <div class="lg st" style="--i:4"><i style="background:#5aa9e6"></i><span>PhD and MS scholars</span><b>31</b></div>
-      <div class="lg st" style="--i:5"><i style="background:#0f9d8a"></i><span>Researchers and faculty</span><b>27</b></div>
-      <div class="lg st" style="--i:6"><i style="background:#d9534f"></i><span>Founders, leads, maintainers</span><b>23</b></div>
-      <div class="lg st" style="--i:7"><i style="background:#cbd5e1"></i><span>Other</span><b>6</b></div>
+      <div class="lg st" style="--i:2"><i style="background:#005994"></i><span>Students</span></div>
+      <div class="lg st" style="--i:3"><i style="background:#f0a020"></i><span>Engineers and developers</span></div>
+      <div class="lg st" style="--i:4"><i style="background:#5aa9e6"></i><span>PhD and MS scholars</span></div>
+      <div class="lg st" style="--i:5"><i style="background:#d9534f"></i><span>Founders and maintainers</span></div>
+      <div class="lg st" style="--i:6"><i style="background:#0f9d8a"></i><span>Researchers and faculty</span></div>
     </div>
   </div>
-  <Waffle :groups="[{ label: 'Students', count: 79, color: '#005994' }, { label: 'Engineers and developers', count: 48, color: '#f0a020' }, { label: 'PhD and MS scholars', count: 31, color: '#5aa9e6' }, { label: 'Researchers and faculty', count: 27, color: '#0f9d8a' }, { label: 'Founders, leads, maintainers', count: 23, color: '#d9534f' }, { label: 'Other', count: 6, color: '#cbd5e1' }]" />
+  <Waffle :cols="15" :groups="[{ label: 'Students', count: 45, color: '#005994' }, { label: 'Engineers and developers', count: 26, color: '#f0a020' }, { label: 'PhD and MS scholars', count: 18, color: '#5aa9e6' }, { label: 'Founders and maintainers', count: 16, color: '#d9534f' }, { label: 'Researchers and faculty', count: 15, color: '#0f9d8a' }]" />
 </Stagger>
 
 <!--
-214 people. 79 students, 48 engineers and developers, 31 PhD and MS scholars.
+We're expecting more than 250 people this weekend.
 
-Each icon is one person.
+Students are the biggest group, then engineers and developers. Lots of PhD scholars and researchers too.
 -->
 
 ---
 
-# Where everyone's from
+# Where people are joining us from
 
-<div class="seg mt-9">
-    <span style="flex:68;background:#005994">68</span>
-    <span style="flex:61;background:#5aa9e6">61</span>
-    <span style="flex:48;background:#f0a020">48</span>
-    <span style="flex:17;background:#d9534f">17</span>
-    <span style="flex:11;background:#0f9d8a">11</span>
-    <span style="flex:9;background:#cbd5e1;color:#0f172a">9</span>
-</div>
-<div class="seg-legend">
-    <div class="lg"><i style="background:#005994"></i><span>IIT Madras</span></div>
-    <div class="lg"><i style="background:#5aa9e6"></i><span>Other colleges</span></div>
-    <div class="lg"><i style="background:#f0a020"></i><span>Companies</span></div>
-    <div class="lg"><i style="background:#d9534f"></i><span>Open source orgs</span></div>
-    <div class="lg"><i style="background:#0f9d8a"></i><span>Research labs</span></div>
-    <div class="lg"><i style="background:#cbd5e1"></i><span>Independent</span></div>
+<div class="seg mt-6">
+  <span style="flex:33;background:#005994">IIT Madras</span>
+  <span style="flex:28;background:#2f86c6">Other colleges</span>
+  <span style="flex:24;background:#b45309">Companies</span>
+  <span style="flex:15;background:#0b7a6b">Open source<br>and labs</span>
 </div>
 
-<div class="grid grid-cols-2 gap-5 mt-9">
-  <div class="card">
-    <p class="kicker">About 100 organisations</p>
-    <p class="!mt-1">Including a few from further away:</p>
-    <div class="chips">
-      <span>CERN</span><span>Osaka Metropolitan</span><span>University of Galway</span>
-      <span>Radboud University</span><span>Tribhuvan University</span><span>Blekinge Tech</span>
-    </div>
-  </div>
-  <div class="card">
-    <p class="kicker">Here for both days</p>
-    <p class="days-big"><b>153</b> of 214</p>
-    <div class="seg seg-sm">
-      <span style="flex:153;background:#005994">Both</span>
-      <span style="flex:37;background:#5aa9e6">Sun</span>
-      <span style="flex:24;background:#cbd5e1;color:#0f172a">Sat</span>
-    </div>
-    <p class="!mt-2 !text-[0.95rem]">37 came for Sunday only, 24 for Saturday's workshops only.</p>
-  </div>
+<Stagger>
+<div class="names">
+  <span class="n4 st" style="--i:0.0">IIT Madras</span>
+  <span class="n3 st" style="--i:0.5">IISc</span>
+  <span class="n3 st" style="--i:1.0">CERN</span>
+  <span class="n3 st" style="--i:1.5">IIT Bombay</span>
+  <span class="n1 st" style="--i:2.0">University of Hyderabad</span>
+  <span class="n2 st" style="--i:2.5">IIIT Hyderabad</span>
+  <span class="n1 st" style="--i:3.0">Osaka Metropolitan University</span>
+  <span class="n2 st" style="--i:3.5">VIT</span>
+  <span class="n1 st" style="--i:4.0">National Institute of Ocean Technology</span>
+  <span class="n2 st" style="--i:4.5">University of Madras</span>
+  <span class="n2 st" style="--i:5.0">IIT Kharagpur</span>
+  <span class="n1 st" style="--i:5.5">Radboud University</span>
+  <span class="n2 st" style="--i:6.0">SRM</span>
+  <span class="n1 st" style="--i:6.5">IISER Thiruvananthapuram</span>
+  <span class="n2 st" style="--i:7.0">IIT Palakkad</span>
+  <span class="n1 st" style="--i:7.5">University of Galway</span>
+  <span class="n1 st" style="--i:8.0">Andhra University</span>
+  <span class="n2 st" style="--i:8.5">ISI Bangalore</span>
+  <span class="n1 st" style="--i:9.0">Tribhuvan University</span>
+  <span class="n1 st" style="--i:9.5">Madras Christian College</span>
+  <span class="n2 st" style="--i:10.0">CUSAT</span>
+  <span class="n1 st" style="--i:10.5">IIIT Kottayam</span>
+  <span class="n1 st" style="--i:11.0">Sathyabama</span>
+  <span class="n1 more st" style="--i:12">and many more</span>
 </div>
+</Stagger>
 
 <!--
-A third from IIT Madras, nearly as many from other colleges, and 48 from companies.
+About a third of us are from IIT Madras, and about as many from other colleges across the country. The rest are from companies, open source projects, and research labs.
 
-About 100 organisations in all. 153 people signed up for both days.
+A few have come a long way: CERN, Osaka, Galway, Radboud, Tribhuvan.
 -->
+
 ---
 
 # Around campus
@@ -342,20 +340,17 @@ layout: center
 
 <h1 class="text-center">The weekend in numbers</h1>
 
-<div class="grid grid-cols-3 gap-4 mt-8 w-[52rem]">
+<div class="nums mt-8 w-[52rem]">
   <div class="num strong"><CountUp :to="34" /><span>speakers and instructors</span></div>
   <div class="num"><CountUp :to="16" :delay="100" /><span>talks, in two tracks</span></div>
   <div class="num"><CountUp :to="5" :delay="200" /><span>workshops, in three rooms</span></div>
   <div class="num"><CountUp :to="3" :delay="300" /><span>keynotes</span></div>
   <div class="num"><CountUp :to="7" :delay="400" /><span>posters</span></div>
-  <div class="num"><CountUp :to="214" :delay="500" /><span>people registered</span></div>
 </div>
 
 
 <!--
 34 speakers and instructors. 16 talks in two tracks, 5 workshops, 3 keynotes, 7 posters.
-
-Registrations: read out the final count.
 -->
 
 ---
