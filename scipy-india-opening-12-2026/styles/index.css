@@ -258,3 +258,37 @@ a, .slidev-layout a {
 .nums { display: grid; grid-template-columns: repeat(6, 1fr); gap: 1rem; }
 .nums .num { grid-column: span 2; }
 .nums .num:nth-child(-n+2) { grid-column: span 3; }
+
+/* Schedule, in the style of the pretalx grid on scipy.in/2026/programme */
+.slot { display: flex; overflow: hidden; background: #fff; border: 1px solid #d5dde7; border-radius: 7px; }
+.slot .slot-t { flex: none; width: 3.7rem; display: flex; flex-direction: column; align-items: center; justify-content: center; background: var(--c); color: #fff; line-height: 1.25; }
+.slot .slot-t b { font-size: 1.05rem; font-weight: 900; }
+.slot .slot-t span { font-size: 0.75rem; }
+.slot .slot-b { flex: 1; min-width: 0; display: flex; flex-direction: column; justify-content: center; padding: 0.35rem 0.75rem; }
+.slot h3 { margin: 0; font-size: 1.05rem; line-height: 1.2; }
+.slot .slot-b p { margin: 0.15rem 0 0; color: var(--muted); font-size: 0.92rem; line-height: 1.25; }
+.rm { color: var(--brand); font-weight: 900; font-size: 1rem; text-align: center; }
+.brk { display: flex; align-items: center; justify-content: center; gap: 0.7rem; background: #e9edf2; border-radius: 7px; color: var(--muted); font-size: 0.95rem; font-weight: 700; }
+.sched { display: grid; grid-template-columns: 1fr 1fr; gap: 0.42rem 0.8rem; }
+.sched .wide { grid-column: 1 / -1; }
+.sched .slot:not(.wide) { min-height: 3.5rem; }
+.sched .brk { padding: 0.15rem; }
+.slot.wide .slot-b { flex-direction: row; align-items: center; justify-content: space-between; }
+.slot.wide h3 span { font-weight: 400; }
+.slot.wide em { font-style: normal; font-weight: 700; font-size: 0.9rem; color: var(--c); }
+.sched.tight { gap: 0.26rem 0.8rem; }
+.sched.tight .slot:not(.wide) { min-height: 2.75rem; }
+.sched.tight .slot-b { padding-top: 0.15rem; padding-bottom: 0.15rem; }
+.sched.tight h3 { font-size: 0.98rem; line-height: 1.15; }
+.sched.tight .slot-b p { margin-top: 0.05rem; font-size: 0.86rem; }
+.sched.tight .brk { font-size: 0.88rem; padding: 0.05rem; }
+.wsg { display: grid; grid-template-columns: 2.9rem 1.15fr 1fr 1fr; grid-template-rows: 1.6rem repeat(15, 21.5px); gap: 2px 0.7rem; margin-top: 0.7rem; }
+.wsg .hr { grid-column: 1; color: var(--faint); font-size: 0.85rem; font-weight: 700; line-height: 1; }
+.slot.invited { background: var(--brand); border-color: var(--brand); }
+.slot.invited .slot-t { justify-content: flex-start; padding-top: 1rem; }
+.slot.invited .slot-t .part-two { margin-top: 8.6rem; }
+.slot.invited .slot-b { padding: 1rem 1.1rem; }
+.slot.invited .kicker { color: #fff; margin: 0 0 0.5rem; font-size: 0.85rem; }
+.slot.invited h3 { color: #fff; font-size: 1.2rem; line-height: 1.28; }
+.slot.invited .slot-b p:not(.kicker) { color: var(--brand-soft); font-size: 1rem; margin-top: 0.8rem; }
+.slot.invited .slot-b p.with { font-weight: 700; color: #fff; }
