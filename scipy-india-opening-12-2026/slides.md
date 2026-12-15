@@ -425,23 +425,21 @@ Abstracts are on the schedule page.
 
 # Posters
 
-<p class="lede">Up all day in the poster area. The authors are at their posters from 17:30 to 18:15.</p>
-
 <Stagger>
-<div class="grid grid-cols-2 gap-x-4 gap-y-2.5 mt-5">
-  <div class="poster st" style="--i:0"><span>01</span>Train the readout: reservoir computing for scientific time series</div>
-  <div class="poster st" style="--i:1"><span>02</span>Graph Neural Networks for High-Resolution Weather Prediction: Inside Neural-LAM</div>
-  <div class="poster st" style="--i:2"><span>03</span>Exploring Inference-Time Techniques for Child Speech Recognition</div>
-  <div class="poster st" style="--i:3"><span>04</span>Rutuja: an R package for climate and health modelling</div>
-  <div class="poster st" style="--i:4"><span>05</span>Typing napari: from Any to certainty</div>
-  <div class="poster st" style="--i:5"><span>06</span>Megawatts and Magnitudes: what orbital AI data centres cost</div>
-  <div class="poster st" style="--i:6"><span>07</span>Testing Topological Claims in Single-Cell Perturbation Data</div>
+<div class="board">
+  <div class="st" style="--i:0"><div class="sheet" style="--c:#005994"><h3>Train the readout: reservoir computing for scientific time series</h3><p>Saswat Susmoy</p></div></div>
+  <div class="st" style="--i:1"><div class="sheet" style="--c:#0b7a6b"><h3>Graph Neural Networks for High-Resolution Weather Prediction: Inside Neural-LAM</h3><p>GiGi Koneti</p></div></div>
+  <div class="st" style="--i:2"><div class="sheet" style="--c:#b45309"><h3>Exploring Inference-Time Techniques for Child Speech Recognition</h3><p>Piyush Panwar, Anup Sharma</p></div></div>
+  <div class="st" style="--i:3"><div class="sheet" style="--c:#b83280"><h3>Rutuja: An R Package for Climate and Health Modelling</h3><p>Neegar Naushaba Iqbal</p></div></div>
+  <div class="st" style="--i:4"><div class="sheet" style="--c:#7c4dbd"><h3>Typing napari: from Any to certainty</h3><p>Aniket Singh Yadav</p></div></div>
+  <div class="st" style="--i:5"><div class="sheet" style="--c:#00406b"><h3>Megawatts and Magnitudes: What Orbital AI Data Centres Cost</h3><p>Ahanaf Aziz</p></div></div>
+  <div class="st" style="--i:6"><div class="sheet" style="--c:#2c75d2"><h3>Testing Topological Claims in Single-Cell Perturbation Data</h3><p>Aryaman Bahl, Tanisha Pal</p></div></div>
+  <div class="st" style="--i:7"><div class="meet"><b>17:30 to 18:15</b><p>Meet the authors in the poster area, next to the halls. The posters are up all day.</p></div></div>
 </div>
 </Stagger>
 
-
 <!--
-Seven posters, up all day in the poster area.
+Seven posters, up all day in the poster area next to the halls.
 
 The authors are at their posters from 17:30 to 18:15.
 -->
