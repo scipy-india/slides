@@ -11,7 +11,7 @@ npm install
 npm run dev
 ```
 
-The slides open at `http://localhost:3030`. Press `p` for presenter mode with notes.
+The slides open at `http://localhost:3030`. Presenter mode with notes is at `http://localhost:3030/#/presenter/`.
 
 ## Before the event
 
