@@ -77,60 +77,60 @@ Archive of past editions: scipy.in/past-editions.
 
 # How we got here
 
-<div class="relative mt-16">
-  <div class="absolute left-[9%] right-[9%] top-[6px] border-t-2 border-dotted border-[#cbd5e1]"></div>
-  <div class="grid grid-cols-[1.3fr_0.9fr_1.25fr_1.15fr_1fr] gap-3">
-    <div class="tl">
+<div class="road">
+  <div class="road-line"></div>
+  <div class="road-next"></div>
+  <div class="stops">
+    <div class="stop">
       <span class="dot"></span>
-      <div class="card">
-        <p class="year">2009</p>
-        <h3>Thiruvananthapuram</h3>
-        <p>The first SciPy India</p>
-      </div>
+      <p class="year">2009</p>
+      <h3>Thiruvananthapuram</h3>
+      <p>The first SciPy India</p>
     </div>
-    <div class="tl" v-click>
+    <div class="stop" v-click>
       <span class="dot"></span>
-      <div class="card">
-        <p class="year">2010</p>
-        <h3>Hyderabad</h3>
-        <p>At ISB</p>
-      </div>
+      <p class="year">2010</p>
+      <h3>Hyderabad</h3>
+      <p>ISB and IIIT Hyderabad</p>
     </div>
-    <div class="tl" v-click>
+    <div class="stop" v-click>
       <span class="dot"></span>
-      <div class="card">
-        <p class="year">2011 to 2021</p>
-        <h3>IIT Bombay</h3>
-        <p>Online in 2020</p>
-      </div>
+      <p class="year">2011 to 2021</p>
+      <h3>IIT Bombay</h3>
+      <p>Online in 2020</p>
     </div>
-    <div class="tl" v-click>
+    <div class="stop" v-click>
       <span class="dot"></span>
-      <div class="card">
-        <p class="year">2025</p>
-        <h3>Starting again</h3>
-        <p>Community calls and an IndiaFOSS devroom</p>
-      </div>
+      <p class="year">2025</p>
+      <h3>Starting again</h3>
+      <p>Community calls and an IndiaFOSS devroom</p>
     </div>
-    <div class="tl" v-click>
+    <div class="stop here-card" v-click>
+      <div class="here"><b>We're here!</b><span class="i-material-symbols-directions-walk-rounded"></span><svg viewBox="0 0 24 30" aria-hidden="true"><path d="M12 2 C7 10 17 14 12 26 M6 20 L12 27 L18 20" /></svg></div>
       <span class="dot"></span>
-      <div class="card strong">
-        <p class="year year-on-brand">2026</p>
-        <h3>IIT Madras, Chennai</h3>
-      </div>
+      <p class="year">2026</p>
+      <h3>IIT Madras</h3>
+      <p>Our first time in Chennai</p>
+    </div>
+    <div class="stop next" v-click>
+      <span class="dot">?</span>
+      <p class="year">Next</p>
+      <h3>Venue undecided</h3>
+      <p>We'd like to move around India, and not stay tied to one city or campus</p>
     </div>
   </div>
 </div>
 
-
 <!--
-Started in 2009 in Thiruvananthapuram. [click] 2010 at ISB, Hyderabad.
+Started in 2009 in Thiruvananthapuram. [click] 2010 in Hyderabad, at ISB and IIIT Hyderabad.
 
 [click] IIT Bombay after that, until 2021. 2020 was online.
 
 [click] Last year: community calls, and a FOSS in Science devroom at IndiaFOSS.
 
 [click] And now, IIT Madras.
+
+[click] Next year's venue is open. We'd like SciPy India to travel. If you'd want to host it in your city, come talk to us.
 -->
 
 ---
