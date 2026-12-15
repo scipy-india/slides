@@ -28,7 +28,7 @@ class: cover-slide
     <p class="text-[1.4rem] font-bold !mt-4 !mb-0"><a href="https://scipy.in/2026">scipy.in/2026</a></p>
     <div class="waiting">
       <span class="pulse"></span>
-      <p>We'll start in a few minutes. Grab a seat (the front rows are friendlier than they look) and say hi in <b>#2026 Conference</b> on <b>zulip.scipy.in</b> while you wait.</p>
+      <p>We'll start in a few minutes. Grab a seat (the front rows are friendlier than they look) and say hello on <b>zulip.scipy.in</b> while you wait.</p>
     </div>
   </div>
   <div class="relative w-[330px] h-[330px] justify-self-center">
@@ -211,7 +211,7 @@ Colours in the cloud match the bar.
 
 ---
 
-# Around campus
+# Campus navigation
 
 <div class="grid grid-cols-2 gap-5 mt-6">
   <div class="card !p-0 overflow-hidden">
@@ -430,8 +430,8 @@ The authors are at their posters from 17:30 to 18:15.
 <div class="grid grid-cols-[1.25fr_1fr] gap-5 mt-9">
   <div class="card strong !p-7 flex flex-col justify-center">
     <div class="i-material-symbols-person-pin-circle text-[2.6rem] mb-3"></div>
-    <h3 class="!text-[1.7rem] !leading-tight">Everything you need today is here in this building.</h3>
-    <p class="!text-[1.2rem] !mt-3">If you can't find something, ask a volunteer. They're at the front desk in the foyer, inside both auditoriums, and around the building.</p>
+    <h3 class="!text-[1.7rem] !leading-tight">Need a hand?</h3>
+    <p class="!text-[1.2rem] !mt-3">Find a volunteer at the front desk in the foyer, or inside either auditorium. Most of today happens in this building, so someone's usually close by.</p>
   </div>
   <div class="card !p-7">
     <div class="icon i-material-symbols-wifi !text-[2.4rem]"></div>
@@ -442,7 +442,7 @@ The authors are at their posters from 17:30 to 18:15.
 </div>
 
 <!--
-Everything today is in this building. If you can't find something, ask a volunteer: front desk in the foyer, inside both auditoriums, and around the building.
+Need a hand? Volunteers are at the front desk in the foyer and inside both auditoriums.
 
 Wi-Fi: read out the network name and password.
 -->
@@ -454,9 +454,9 @@ transition: fade
 
 <div class="coc">
   <p class="kicker">Code of conduct</p>
-  <h1>Be kind.</h1>
+  <h1><span v-mark.underline="{ at: 1, color: '#f0a020', strokeWidth: 4 }">Be kind.</span></h1>
   <p>Our code of conduct applies to everyone here, organisers included.<br><b>scipy.in/2026/coc</b></p>
-  <p v-click>Something not right? Talk to any organiser or volunteer, or email <b>info@scipy.in</b>.</p>
+  <p v-click="1">Something not right? Talk to any organiser or volunteer, or email <b>info@scipy.in</b>.</p>
 </div>
 
 <!--
@@ -538,18 +538,24 @@ JetBrains raffle: add when and how it happens.
 
 # The people behind it
 
-<div class="grid grid-cols-5 gap-3 mt-10">
-  <div class="person">Srihari Thyagarajan</div>
-  <div class="person">Agriya Khetarpal</div>
-  <div class="person">Sai Rahul Poruri</div>
-  <div class="person">Malayaja Chutani</div>
-  <div class="person">Shubham Sharma</div>
+<p class="kicker !mt-5 !mb-3">Connect with us</p>
+
+<div class="lead">
+  <div><img src="/team/srihari-thyagarajan.jpg" alt="Srihari Thyagarajan" /><div><h3>Srihari Thyagarajan</h3><p><span class="i-simple-icons-github"></span>Haleshot</p><p><span class="i-simple-icons-linkedin"></span>srihari-thyagarajan</p></div></div>
+  <div><img src="/team/agriya-khetarpal.jpg" alt="Agriya Khetarpal" /><div><h3>Agriya Khetarpal</h3><p><span class="i-simple-icons-github"></span>agriyakhetarpal</p><p><span class="i-simple-icons-linkedin"></span>agriyakhetarpal</p></div></div>
+</div>
+<div class="rest">
+  <div><img src="/team/shubham-sharma.jpg" alt="Shubham Sharma" /><h3>Shubham Sharma</h3></div>
+  <div><img src="/team/sai-rahul-poruri.jpg" alt="Sai Rahul Poruri" /><h3>Sai Rahul Poruri</h3></div>
+  <div><img src="/team/malayaja-chutani.jpg" alt="Malayaja Chutani" /><h3>Malayaja Chutani</h3></div>
 </div>
 
-<p class="text-[1.3rem] text-[#334155] !mt-9" v-click>A big thank you to Abel George Abraham, Swayam Singh, and all our volunteers, reviewers, speakers, and instructors, and to IIT Madras!!</p>
+<p class="text-[1.2rem] text-[#334155] !mt-6" v-click>A big thank you to Abel George Abraham, Swayam Singh, and all our volunteers, reviewers, speakers, and instructors, and to IIT Madras!!</p>
 
 <!--
-Organising team: Agriya and me, Rahul, Malayaja, and Shubham.
+Agriya and me. Shubham, who also taught the SAR workshop yesterday. Rahul and Malayaja, from the community.
+
+Find us today, or on LinkedIn and GitHub.
 
 [click] Abel and Swayam, our volunteers, reviewers, speakers, instructors, and IIT Madras. Thank you!!
 -->
