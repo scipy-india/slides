@@ -125,14 +125,6 @@ a, .slidev-layout a {
   0%, 100% { box-shadow: 0 0 0 0 rgba(0, 89, 148, 0.45); }
   50% { box-shadow: 0 0 0 7px rgba(0, 89, 148, 0); }
 }
-.tl { display: flex; flex-direction: column; align-items: center; gap: 0.9rem; }
-.tl .card { width: 100%; }
-.dot { width: 14px; height: 14px; border-radius: 999px; background: #005994; position: relative; z-index: 1; }
-.year { color: #005994 !important; font-weight: 900; font-size: 1.6rem !important; margin: 0 0 0.35rem !important; line-height: 1.1 !important; }
-.year-on-brand { color: #fff !important; }
-.note { margin-top: 0.7rem !important; padding: 0.4rem 0.5rem; border: 1px solid #bfdbfe; background: #eff6ff; border-radius: 6px; color: #005994 !important; font-size: 0.72rem !important; }
-.chip { display: inline-flex; align-items: center; gap: 0.5rem; padding: 0.5rem 0.95rem; border-radius: 999px; background: #f8fafc; border: 1px solid #e2e8f0; color: #0f172a; font-size: 0.92rem; font-weight: 700; }
-.chip::before { content: ''; width: 7px; height: 7px; border-radius: 999px; background: #005994; }
 
 .waiting { display: flex; align-items: flex-start; gap: 0.8rem; margin-top: 1.6rem; max-width: 30rem; padding: 0.8rem 1rem; background: var(--brand-soft); border-radius: 10px; }
 .waiting .pulse { margin-top: 0.45rem; }
@@ -144,8 +136,6 @@ a, .slidev-layout a {
 .edition span { color: var(--ink); font-size: 0.72rem; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; margin-top: 0.2rem; }
 .past-strip { position: absolute; top: 0; left: 0; right: 0; height: 46%; display: grid; grid-template-columns: repeat(5, 1fr); gap: 3px; }
 .past-strip img { width: 100%; height: 100%; object-fit: cover; }
-.tl .card { flex: 1; min-height: 10.5rem; padding: 0.9rem 0.85rem; }
-.tl .card h3 { font-size: 1.15rem; }
 .sib { display: flex; align-items: center; gap: 0.85rem; padding: 0.95rem 1.2rem; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 10px; color: #0066cc; font-size: 1.6rem; }
 .sib b { color: #0f172a; font-size: 1.4rem; }
 .sib span:last-child { margin-left: auto; color: #475569; font-size: 1.05rem; }
@@ -155,27 +145,6 @@ a, .slidev-layout a {
 .who-legend { margin-top: 1rem; display: grid; gap: 0.45rem; }
 .lg { display: flex; align-items: center; gap: 0.6rem; font-size: 1.1rem; font-weight: 700; color: var(--ink); }
 .lg i { width: 0.95rem; height: 0.95rem; border-radius: 4px; flex: none; }
-.lg b { margin-left: auto; font-weight: 900; color: var(--brand); }
-.seg { display: flex; gap: 3px; height: 3.4rem; margin-top: 0.5rem; border-radius: 10px; overflow: hidden; }
-.seg span { display: flex; align-items: center; justify-content: center; color: #fff; font-weight: 900; font-size: 1.3rem; min-width: 2.2rem; }
-.seg-sm { height: 2.2rem; }
-.seg-sm span { font-size: 0.95rem; }
-.seg-legend { display: flex; flex-wrap: wrap; gap: 0.4rem 1.4rem; margin-top: 0.7rem; }
-.seg-legend .lg { font-size: 1.02rem; }
-.chips { display: flex; flex-wrap: wrap; gap: 0.4rem; margin-top: 0.7rem; }
-.chips span { background: var(--brand-soft); color: var(--brand); font-weight: 700; font-size: 0.95rem; padding: 0.25rem 0.65rem; border-radius: 999px; }
-.days-big { margin: 0.3rem 0 0.5rem !important; font-size: 1.2rem; color: var(--muted); }
-.days-big b { font-size: 2.6rem; font-weight: 900; color: var(--brand); margin-right: 0.3rem; }
-.bus { display: flex; align-items: center; gap: 0.9rem; padding: 0.85rem 1.2rem; background: var(--brand-soft); border-radius: 10px; color: var(--brand); font-size: 1.8rem; }
-.bus p { margin: 0 !important; color: var(--ink); font-size: 1.12rem; font-weight: 700; }
-.ws-room-strong { font-size: 1.35rem; font-weight: 900; color: #fff; text-align: right; }
-.ws-room-strong span { display: block; font-size: 0.9rem; font-weight: 400; color: var(--brand-soft); margin-top: 0.2rem; }
-.ws-grid { display: grid; grid-template-columns: 5.6rem 1fr 1fr; gap: 0.6rem 0.75rem; align-items: stretch; }
-.ws-room { align-self: center; font-weight: 900; color: var(--ink); font-size: 1.05rem; }
-.ws { background: var(--card); border: 1px solid var(--card-line); border-radius: 10px; padding: 0.6rem 0.9rem; }
-.ws .time { color: var(--brand); font-weight: 900; margin-right: 0.5rem; }
-.ws h3 { margin: 0; font-size: 1.05rem; line-height: 1.25; color: var(--ink); }
-.ws p:last-child { margin: 0.25rem 0 0 !important; color: var(--muted); font-size: 0.92rem; }
 .keynote { display: flex; flex-direction: column; align-items: center; text-align: center; padding: 1rem 0.9rem 1.1rem; }
 .keynote .time { color: #005994 !important; font-weight: 900; font-size: 1.05rem !important; margin: 0 0 0.5rem !important; letter-spacing: 0.04em; }
 .keynote img { width: 112px; height: 112px; border-radius: 999px; object-fit: cover; border: 3px solid #fff; box-shadow: 0 0 0 2px #005994; margin-bottom: 0.6rem; }
@@ -187,15 +156,6 @@ a, .slidev-layout a {
 .num > span:last-child { margin-top: 0.5rem; color: #334155; font-size: 1.15rem; font-weight: 700; }
 .num.strong { background: var(--brand); border-color: var(--brand); }
 .num.strong > span { color: #fff !important; }
-.talks { display: grid; grid-template-columns: 2.9rem 1fr 1fr; gap: 0.4rem 0.6rem; }
-.talks-head { color: var(--brand); font-size: 0.85rem; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; }
-.talks-time { color: var(--brand); font-weight: 900; font-size: 1.05rem; padding-top: 0.5rem; }
-.tk { display: flex; flex-direction: column; gap: 0.1rem; background: var(--card); border: 1px solid var(--card-line); border-radius: 10px; padding: 0.32rem 0.75rem; }
-.tk b { color: var(--ink); font-size: 1rem; line-height: 1.25; }
-.tk span { color: var(--muted); font-size: 0.9rem; }
-.poster { display: flex; align-items: center; gap: 0.9rem; padding: 0.75rem 1.1rem; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 10px; font-weight: 700; font-size: 1.08rem; line-height: 1.3; color: #0f172a; min-height: 4.2rem; }
-.poster span { color: #005994; font-weight: 900; font-size: 1.3rem; }
-.slidev-layout.talks-slide h1 { font-size: 2.1rem; }
 .slidev-layout.coc-slide { background: #eef5fb !important; border-left: 14px solid var(--brand); }
 .coc { height: 100%; display: flex; flex-direction: column; justify-content: center; padding-left: 1.4rem; }
 .coc h1 { font-size: 4.2rem !important; line-height: 1 !important; color: var(--brand) !important; margin-top: 0.4rem; }
@@ -206,7 +166,8 @@ a, .slidev-layout a {
 .zulip { display: flex; align-items: center; gap: 1rem; padding: 0.9rem 1.2rem; background: var(--brand-soft); border-radius: 10px; color: var(--brand); font-size: 2rem; }
 .zulip div { display: flex; flex-direction: column; }
 .zulip b { color: var(--ink); font-size: 1.35rem; }
-.zulip span { color: var(--body); font-size: 1rem; }
+.zulip > span { flex: none; }
+.zulip div span { color: var(--body); font-size: 1rem; }
 .socials { display: flex; flex-wrap: wrap; gap: 0.4rem 1.2rem; color: var(--muted); font-size: 0.85rem; }
 .socials span { display: inline-flex; align-items: center; gap: 0.35rem; }
 .socials i { color: var(--brand-ink); font-size: 1rem; }
@@ -254,10 +215,12 @@ a, .slidev-layout a {
 .names .n4 { font-size: 2.6rem; color: var(--brand); font-weight: 900; }
 .names .more { color: var(--faint); font-style: italic; }
 
-/* Numbers: two wide tiles on top, three below */
-.nums { display: grid; grid-template-columns: repeat(6, 1fr); gap: 1rem; }
-.nums .num { grid-column: span 2; }
-.nums .num:nth-child(-n+2) { grid-column: span 3; }
+/* Campus bus */
+.bus { display: flex; align-items: center; gap: 1.1rem; padding: 0.6rem 0.7rem 0.6rem 1.2rem; background: var(--brand-soft); border-left: 6px solid var(--brand); border-radius: 10px; color: var(--brand); font-size: 2.3rem; }
+.bus div { flex: 1; }
+.bus p { margin: 0 !important; color: var(--ink); font-size: 1.15rem; line-height: 1.35; font-weight: 700; }
+.bus p.sub { font-weight: 400; font-size: 1.02rem; margin-top: 0.2rem !important; }
+.bus img { width: 78px; height: 78px; padding: 6px; background: #fff; border-radius: 6px; }
 
 /* Schedule, in the style of the pretalx grid on scipy.in/2026/programme */
 .slot { display: flex; overflow: hidden; background: #fff; border: 1px solid #d5dde7; border-radius: 7px; }
@@ -292,6 +255,11 @@ a, .slidev-layout a {
 .slot.invited h3 { color: #fff; font-size: 1.2rem; line-height: 1.28; }
 .slot.invited .slot-b p:not(.kicker) { color: var(--brand-soft); font-size: 1rem; margin-top: 0.8rem; }
 .slot.invited .slot-b p.with { font-weight: 700; color: #fff; }
+
+/* Numbers: two wide tiles on top, three below */
+.nums { display: grid; grid-template-columns: repeat(6, 1fr); gap: 1rem; }
+.nums .num { grid-column: span 2; }
+.nums .num:nth-child(-n+2) { grid-column: span 3; }
 
 /* Poster board */
 .board { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.1rem 1rem; margin-top: 1.1rem; }

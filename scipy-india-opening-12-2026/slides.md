@@ -28,7 +28,7 @@ class: cover-slide
     <p class="text-[1.4rem] font-bold !mt-4 !mb-0"><a href="https://scipy.in/2026">scipy.in/2026</a></p>
     <div class="waiting">
       <span class="pulse"></span>
-      <p>We'll start in a few minutes. Grab a seat (the front rows are friendlier than they look) and say hi on <b>zulip.scipy.in</b> while you wait.</p>
+      <p>We'll start in a few minutes. Grab a seat (the front rows are friendlier than they look) and say hi in <b>#2026 Conference</b> on <b>zulip.scipy.in</b> while you wait.</p>
     </div>
   </div>
   <div class="relative w-[330px] h-[330px] justify-self-center">
@@ -237,7 +237,7 @@ A few have come a long way: CERN, Osaka, Galway, Radboud, Tribhuvan.
 
 <div class="grid grid-cols-2 gap-5 mt-6">
   <div class="card !p-0 overflow-hidden">
-    <img src="/venue/physics.jpg" alt="Department of Physics, IIT Madras" class="w-full h-[9.6rem] object-cover" />
+    <img src="/venue/physics.jpg" alt="Department of Physics, IIT Madras" class="w-full h-[9.2rem] object-cover" />
     <div class="px-5 py-3.5">
       <p class="kicker">Saturday 19 December</p>
       <h3 class="!mt-1">Department of Physics</h3>
@@ -245,7 +245,7 @@ A few have come a long way: CERN, Osaka, Galway, Radboud, Tribhuvan.
     </div>
   </div>
   <div class="card !p-0 overflow-hidden">
-    <img src="/venue/icsr.jpg" alt="IC&SR Building, IIT Madras" class="w-full h-[9.6rem] object-cover" />
+    <img src="/venue/icsr.jpg" alt="IC&SR Building, IIT Madras" class="w-full h-[9.2rem] object-cover" />
     <div class="px-5 py-3.5">
       <p class="kicker">Today, Sunday 20 December</p>
       <h3 class="!mt-1">IC&SR Building</h3>
@@ -254,15 +254,19 @@ A few have come a long way: CERN, Osaka, Galway, Radboud, Tribhuvan.
   </div>
 </div>
 
-<div class="bus mt-5">
+<div class="bus mt-4">
   <span class="i-material-symbols-directions-bus"></span>
-  <p>Campus buses run from the main gate every 15 to 20 minutes. It's a long walk, so take the bus.</p>
+  <div>
+    <p>Take the campus bus. It runs every 15 to 20 minutes from the main gate.</p>
+    <p class="sub">See where the buses and e-carts are right now: <b><a href="https://mm.themint.space/">mm.themint.space</a></b>, on the web or as an app.</p>
+  </div>
+  <img src="/qr/campus-bus.svg" alt="QR code for the live campus bus map at mm.themint.space" />
 </div>
 
 <!--
 Workshops were at Physics yesterday. Today everything is here in IC&SR, both auditoriums.
 
-Going back to the main gate later? Take the campus bus, every 15 to 20 minutes.
+Going back to the main gate later? Take the campus bus, every 15 to 20 minutes. Scan the QR for the live map of buses and e-carts.
 -->
 
 ---
@@ -451,19 +455,19 @@ The authors are at their posters from 17:30 to 18:15.
 <div class="grid grid-cols-[1.25fr_1fr] gap-5 mt-9">
   <div class="card strong !p-7 flex flex-col justify-center">
     <div class="i-material-symbols-person-pin-circle text-[2.6rem] mb-3"></div>
-    <h3 class="!text-[1.7rem] !leading-tight">Nearly everything today is in this building.</h3>
-    <p class="!text-[1.2rem] !mt-3">Can't find something? Ask any volunteer.</p>
+    <h3 class="!text-[1.7rem] !leading-tight">Everything you need today is here in this building.</h3>
+    <p class="!text-[1.2rem] !mt-3">If you can't find something, ask a volunteer. They're at the front desk in the foyer, inside both auditoriums, and around the building.</p>
   </div>
   <div class="card !p-7">
     <div class="icon i-material-symbols-wifi !text-[2.4rem]"></div>
     <h3 class="!text-[1.5rem]">Wi-Fi</h3>
     <p class="!text-[1.15rem] !mt-3">Network: <span class="todo">add network name</span></p>
-    <p class="!text-[1.15rem] !mt-2">Password: ask any volunteer</p>
+    <p class="!text-[1.15rem] !mt-2">Ask any volunteer for the password.</p>
   </div>
 </div>
 
 <!--
-Nearly everything today is in this building. If you can't find something, ask any volunteer.
+Everything today is in this building. If you can't find something, ask a volunteer: front desk in the foyer, inside both auditoriums, and around the building.
 
 Wi-Fi: read out the network name and password.
 -->
@@ -500,7 +504,7 @@ Applies to everyone here, organisers included. scipy.in/2026/coc.
     <p class="!mt-2 !mb-0"><span class="todo">add feedback form link</span></p>
     <div class="zulip mt-6">
       <span class="i-simple-icons-zulip"></span>
-      <div><b>zulip.scipy.in</b><span>Our chat, during the conference and after it</span></div>
+      <div><b>#2026 Conference on zulip.scipy.in</b><span>Our channel for this weekend. Drop your messages and questions there.</span></div>
     </div>
     <div class="socials mt-4">
       <span><i class="i-simple-icons-bluesky"></i>scipy.in</span>
@@ -515,12 +519,12 @@ Applies to everyone here, organisers included. scipy.in/2026/coc.
 <!--
 Feedback form: scan it now, fill it in at the end of the day.
 
-Zulip for questions and chat. We're also on Bluesky, Mastodon, LinkedIn, YouTube, and GitHub.
+Zulip has a 2026 Conference channel. Drop your messages and questions there. We're also on Bluesky, Mastodon, LinkedIn, YouTube, and GitHub.
 -->
 
 ---
 
-# Thank you to our sponsors and partners
+# Thank you to our sponsors and partners!!
 
 <div class="pyr mt-5">
   <div class="pyr-row">
@@ -567,12 +571,12 @@ JetBrains raffle: add when and how it happens.
   <div class="person">Shubham Sharma</div>
 </div>
 
-<p class="text-[1.3rem] text-[#334155] !mt-9" v-click>Thanks also to our volunteers, reviewers, speakers, instructors, and IIT Madras.</p>
+<p class="text-[1.3rem] text-[#334155] !mt-9" v-click>A big thank you to Abel George Abraham, Swayam Singh, and all our volunteers, reviewers, speakers, and instructors, and to IIT Madras!!</p>
 
 <!--
 Organising team: Agriya and me, Rahul, Malayaja, and Shubham.
 
-[click] And our volunteers, reviewers, speakers, instructors, and IIT Madras. Thank you.
+[click] Abel and Swayam, our volunteers, reviewers, speakers, instructors, and IIT Madras. Thank you!!
 -->
 
 ---
@@ -584,10 +588,9 @@ transition: fade
 <div class="flex items-center justify-between gap-10">
   <div>
     <h1 class="!text-[4rem] !leading-none">Let's get started!</h1>
-    <p class="text-[1.5rem] text-[#e6f0f8] !mt-5">First up, Dharhas Pothina at 09:15.</p>
-    <div class="flex gap-8 mt-10 text-[1.25rem] font-bold">
+    <div class="flex flex-col gap-4 mt-10 text-[1.35rem] font-bold">
       <span class="flex items-center gap-2"><span class="i-material-symbols-language"></span>scipy.in/2026</span>
-      <span class="flex items-center gap-2"><span class="i-simple-icons-zulip"></span>zulip.scipy.in</span>
+      <span class="flex items-center gap-2"><span class="i-simple-icons-zulip"></span>zulip.scipy.in &gt; #2026 Conference</span>
     </div>
   </div>
   <div class="flex flex-col items-center gap-2 flex-none">
@@ -599,7 +602,7 @@ transition: fade
 </div>
 
 <!--
-Schedule QR on screen, or scipy.in/2026. Zulip for everything else.
+Schedule QR on screen, or scipy.in/2026. The 2026 Conference channel on Zulip for everything else.
 
 Hand over to Dharhas.
 -->
