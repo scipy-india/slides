@@ -261,15 +261,9 @@ Going back to the main gate later? Take the campus bus, every 15 to 20 minutes. 
   <span class="hr" style="grid-row:12">14:00</span>
   <span class="hr" style="grid-row:14">15:00</span>
   <span class="hr" style="grid-row:16">16:00</span>
-  <div class="slot invited" style="grid-row:2/span 13;grid-column:2;--c:#00406b">
-    <div class="slot-t"><b>09:00</b><span>Part 1</span><b class="part-two">13:00</b><span>Part 2</span></div>
-    <div class="slot-b">
-      <p class="kicker">Invited workshop</p>
-      <h3>Microwave Image Processing: Exploring realms of Earth through the lens of SAR Images, from Sentinel-1 to NISAR</h3>
-      <p>Shubham Sharma, Julia White, Alex Lewandowski</p>
-      <p class="with">With the Alaska Satellite Facility</p>
-    </div>
-  </div>
+  <div class="slot invited" style="grid-row:2/span 6;grid-column:2;--c:#00406b"><div class="slot-t"><b>09:00</b><span>3h</span></div><div class="slot-b"><p class="kicker">Invited workshop, part 1</p><h3>Microwave Image Processing: Exploring realms of Earth through the lens of SAR Images, from Sentinel-1 to NISAR</h3></div></div>
+  <div class="brk" style="grid-row:8/span 2;grid-column:2">Lunch</div>
+  <div class="slot invited" style="grid-row:10/span 5;grid-column:2;--c:#00406b"><div class="slot-t"><b>13:00</b><span>2h 30m</span></div><div class="slot-b"><p class="kicker">Part 2</p><h3>With the Alaska Satellite Facility</h3><p>Shubham Sharma, Julia White, Alex Lewandowski</p></div></div>
   <div class="slot" style="grid-row:2/span 6;grid-column:3;--c:#9456db"><div class="slot-t"><b>09:00</b><span>3h</span></div><div class="slot-b"><h3>Asking "What If?": Hands-on Causal Analysis with pgmpy</h3><p>Ankur Ankan</p></div></div>
   <div class="brk" style="grid-row:8/span 2;grid-column:3">Lunch</div>
   <div class="slot" style="grid-row:10/span 6;grid-column:3;--c:#c0268f"><div class="slot-t"><b>13:00</b><span>3h</span></div><div class="slot-b"><h3>From Sliders to Custom Widgets: Interactive Science in Jupyter</h3><p>Darshan Kumar Paudyal, Anuj Kumar Singh</p></div></div>
@@ -281,7 +275,7 @@ Going back to the main gate later? Take the campus bus, every 15 to 20 minutes. 
 <!--
 Five workshops yesterday, in three rooms at Physics.
 
-The invited one, with the Alaska Satellite Facility, ran through the day in two parts.
+The invited one, with the Alaska Satellite Facility, ran in two parts: SAR basics and Sentinel-1 before lunch, NISAR after.
 
 Thank you to all the instructors!!
 -->
@@ -351,17 +345,17 @@ class: sched-slide
 # This morning
 
 <div class="sched mt-4">
-  <span class="rm">T.T. Jagannathan Auditorium (Hall 1)</span><span class="rm">A.M.M. Arunachalam Auditorium (Hall 2)</span>
+  <span class="rm">T.T. Jagannathan Auditorium (Hall 1)</span><span class="rm two">A.M.M. Arunachalam Auditorium (Hall 2)</span>
   <div class="slot wide" style="--c:#7c4dbd"><div class="slot-t"><b>09:15</b></div><div class="slot-b"><h3>Dharhas Pothina: <span>18 years of SciPy</span></h3><em>Keynote, in TTJ</em></div></div>
   <div class="brk wide"><b>10:00</b>Tea and coffee</div>
   <div class="slot" style="--c:#005994"><div class="slot-t"><b>10:10</b><span>30 min</span></div><div class="slot-b"><h3>Bridging Variational Priors and Deep Networks</h3><p>G Pavithra</p></div></div>
-  <div class="slot" style="--c:#005994"><div class="slot-t"><b>10:10</b><span>30 min</span></div><div class="slot-b"><h3>cppjit: Accelerating Python using C++</h3><p>Vipul Cariappa, Aaron Jomy</p></div></div>
+  <div class="slot" style="--c:#0b7a6b"><div class="slot-t"><b>10:10</b><span>30 min</span></div><div class="slot-b"><h3>cppjit: Accelerating Python using C++</h3><p>Vipul Cariappa, Aaron Jomy</p></div></div>
   <div class="slot" style="--c:#005994"><div class="slot-t"><b>10:45</b><span>30 min</span></div><div class="slot-b"><h3>Inside NumPy's np.bitwise_count</h3><p>Ganesh Kathiresan</p></div></div>
-  <div class="slot" style="--c:#005994"><div class="slot-t"><b>10:45</b><span>30 min</span></div><div class="slot-b"><h3>Train in Your Tab</h3><p>Anutosh Bhat</p></div></div>
+  <div class="slot" style="--c:#0b7a6b"><div class="slot-t"><b>10:45</b><span>30 min</span></div><div class="slot-b"><h3>Train in Your Tab</h3><p>Anutosh Bhat</p></div></div>
   <div class="slot" style="--c:#005994"><div class="slot-t"><b>11:20</b><span>30 min</span></div><div class="slot-b"><h3>Research behind the walls</h3><p>Dr. Lakshmanan Nataraj, Sahas Vivek</p></div></div>
-  <div class="slot" style="--c:#005994"><div class="slot-t"><b>11:20</b><span>30 min</span></div><div class="slot-b"><h3>What Do Neural Networks Learn About Fluid Flow?</h3><p>Abel George Abraham</p></div></div>
+  <div class="slot" style="--c:#0b7a6b"><div class="slot-t"><b>11:20</b><span>30 min</span></div><div class="slot-b"><h3>What Do Neural Networks Learn About Fluid Flow?</h3><p>Abel George Abraham</p></div></div>
   <div class="slot wide" style="--c:#7c4dbd"><div class="slot-t"><b>11:55</b></div><div class="slot-b"><h3>Usha Rengaraju: <span>Beyond Deep Learning</span></h3><em>Keynote, in TTJ</em></div></div>
-  <div class="brk wide"><b>12:40</b>Lunch and group picture</div>
+  <div class="brk wide"><b>12:40</b>Group picture, then lunch</div>
 </div>
 
 <!--
@@ -369,7 +363,7 @@ Dharhas opens in this hall, then tea.
 
 Three talks in each hall, and everyone's back here for Usha's keynote.
 
-Lunch at 12:40. Please stay for the group picture.
+Group picture at 12:40, and then lunch.
 -->
 
 ---
@@ -379,19 +373,19 @@ class: sched-slide
 # This afternoon
 
 <div class="sched tight mt-3">
-  <span class="rm">T.T. Jagannathan Auditorium (Hall 1)</span><span class="rm">A.M.M. Arunachalam Auditorium (Hall 2)</span>
+  <span class="rm">T.T. Jagannathan Auditorium (Hall 1)</span><span class="rm two">A.M.M. Arunachalam Auditorium (Hall 2)</span>
   <div class="slot wide" style="--c:#7c4dbd"><div class="slot-t"><b>13:30</b></div><div class="slot-b"><h3>Venkatesh Raghavan: <span>Towards Predictive Geoinformatics</span></h3><em>Keynote, in TTJ</em></div></div>
   <div class="slot" style="--c:#005994"><div class="slot-t"><b>14:20</b><span>30 min</span></div><div class="slot-b"><h3>National surveys of India for one and all</h3><p>Saket Choudhary</p></div></div>
-  <div class="slot" style="--c:#005994"><div class="slot-t"><b>14:20</b><span>30 min</span></div><div class="slot-b"><h3>wgblas: A BLAS library on WebGPU</h3><p>Manit Roy</p></div></div>
+  <div class="slot" style="--c:#0b7a6b"><div class="slot-t"><b>14:20</b><span>30 min</span></div><div class="slot-b"><h3>wgblas: A BLAS library on WebGPU</h3><p>Manit Roy</p></div></div>
   <div class="slot" style="--c:#005994"><div class="slot-t"><b>14:55</b><span>30 min</span></div><div class="slot-b"><h3>Mirror, Mirror on the Wall, Who Wrote This Text After All</h3><p>Stuti Jain, Palak Jain</p></div></div>
-  <div class="slot" style="--c:#005994"><div class="slot-t"><b>14:55</b><span>30 min</span></div><div class="slot-b"><h3>Lazy Is Fast</h3><p>Sharat Gujamagadi</p></div></div>
+  <div class="slot" style="--c:#0b7a6b"><div class="slot-t"><b>14:55</b><span>30 min</span></div><div class="slot-b"><h3>Lazy Is Fast</h3><p>Sharat Gujamagadi</p></div></div>
   <div class="slot" style="--c:#005994"><div class="slot-t"><b>15:30</b><span>30 min</span></div><div class="slot-b"><h3>Beyond the First Minimum</h3><p>Anoop Ayyappan</p></div></div>
-  <div class="slot" style="--c:#005994"><div class="slot-t"><b>15:30</b><span>30 min</span></div><div class="slot-b"><h3>eSim: Open-Source Electronic Design Automation with Python and SciPy</h3><p>Sumanto Kar, Varadharam R S</p></div></div>
+  <div class="slot" style="--c:#0b7a6b"><div class="slot-t"><b>15:30</b><span>30 min</span></div><div class="slot-b"><h3>eSim: Open-Source Electronic Design Automation with Python and SciPy</h3><p>Sumanto Kar, Varadharam R S</p></div></div>
   <div class="brk wide"><b>16:00</b>Tea and coffee</div>
   <div class="slot" style="--c:#005994"><div class="slot-t"><b>16:10</b><span>30 min</span></div><div class="slot-b"><h3>Compiling Guardrails</h3><p>Aheli Poddar, Arkadip Maitra</p></div></div>
-  <div class="slot" style="--c:#005994"><div class="slot-t"><b>16:10</b><span>30 min</span></div><div class="slot-b"><h3>Aboard the Ship of Theseus</h3><p>Agriya Khetarpal</p></div></div>
+  <div class="slot" style="--c:#0b7a6b"><div class="slot-t"><b>16:10</b><span>30 min</span></div><div class="slot-b"><h3>Aboard the Ship of Theseus</h3><p>Agriya Khetarpal</p></div></div>
   <div class="slot" style="--c:#005994"><div class="slot-t"><b>16:45</b><span>30 min</span></div><div class="slot-b"><h3>NumPy-QuadDType: A cross-platform 128-bit floating point data-type for NumPy</h3><p>Swayam Singh</p></div></div>
-  <div class="slot" style="--c:#005994"><div class="slot-t"><b>16:45</b><span>30 min</span></div><div class="slot-b"><h3>Rethinking Scientific Computing with Python at Scale</h3><p>Gautam Ahuja</p></div></div>
+  <div class="slot" style="--c:#0b7a6b"><div class="slot-t"><b>16:45</b><span>30 min</span></div><div class="slot-b"><h3>Rethinking Scientific Computing with Python at Scale</h3><p>Gautam Ahuja</p></div></div>
   <div class="brk wide"><b>17:15</b>Closing remarks, then posters at 17:30</div>
 </div>
 
@@ -406,6 +400,9 @@ Abstracts are on the schedule page.
 ---
 
 # Posters
+
+<div class="stand" aria-hidden="true"><i></i><i></i></div>
+<div class="crowd" aria-hidden="true"><span class="i-material-symbols-man-rounded"></span></div>
 
 <Stagger>
 <div class="board">
