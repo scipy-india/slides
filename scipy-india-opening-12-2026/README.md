@@ -16,8 +16,7 @@ The slides open at `http://localhost:3030`. Press `p` for presenter mode with no
 ## Before the event
 
 1. On the "Help and Wi-Fi" slide, add the Wi-Fi network name.
-2. On the "Feedback, and where to find us" slide, add the feedback form QR code and link. Put the QR image in `public/qr/`.
-3. In the speaker notes of the sponsors slide, add when and how the JetBrains raffle happens.
+2. In the speaker notes of the sponsors slide, add when and how the JetBrains raffle happens.
 
 This repo and the hosted slides are public. Do not put the Wi-Fi password on the slides. Volunteers give it out at the venue.
 

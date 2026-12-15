@@ -471,12 +471,12 @@ Applies to everyone here, organisers included. scipy.in/2026/coc.
 
 <div class="grid grid-cols-[auto_1fr] gap-8 mt-8 items-center">
   <div class="qr-slot">
-    <p class="todo">feedback form QR code</p>
+    <img src="/qr/feedback.svg" alt="QR code for the feedback form" class="w-full h-full" />
   </div>
   <div>
     <p class="kicker">Feedback form</p>
     <p class="text-[1.5rem] font-bold text-[#0f172a] !mt-1 !mb-0 leading-snug">Scan it now, keep the tab open, and fill it in before you leave.</p>
-    <p class="!mt-2 !mb-0"><span class="todo">add feedback form link</span></p>
+    <p class="!mt-2 !mb-0"><a href="https://form.jotform.com/263483353184057" class="text-[1.1rem]">form.jotform.com/263483353184057</a></p>
     <div class="zulip mt-6">
       <span class="i-simple-icons-zulip"></span>
       <div><b>#2026 Conference on zulip.scipy.in</b><span>Our channel for this weekend. Drop your messages and questions there.</span></div>

@@ -162,7 +162,7 @@ a, .slidev-layout a {
 .coc p { font-size: 1.35rem; line-height: 1.5; color: var(--ink); margin: 1.6rem 0 0 !important; max-width: 44rem; }
 .coc p.kicker { font-size: 0.95rem; margin: 0 !important; }
 .coc b { color: var(--brand); }
-.qr-slot { width: 13rem; height: 13rem; display: flex; align-items: center; justify-content: center; border: 2px dashed #94a3b8; border-radius: 14px; background: #f8fafc; }
+.qr-slot { width: 13rem; height: 13rem; display: flex; align-items: center; justify-content: center; padding: 0.9rem; border: 2px solid #cbd5e1; border-radius: 14px; background: #fff; }
 .zulip { display: flex; align-items: center; gap: 1rem; padding: 0.9rem 1.2rem; background: var(--brand-soft); border-radius: 10px; color: var(--brand); font-size: 2rem; }
 .zulip div { display: flex; flex-direction: column; }
 .zulip b { color: var(--ink); font-size: 1.35rem; }
