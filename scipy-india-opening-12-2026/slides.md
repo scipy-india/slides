@@ -61,16 +61,14 @@ transition: fade
 
 <div class="absolute left-[2.6rem] right-[2.6rem] top-[52%]">
   <h1 class="!text-[3.4rem] !leading-none">It's been a while.</h1>
-  <p class="text-[1.45rem] text-white !mt-5 !mb-0 leading-snug">This is our first SciPy India since 2021,<br>and we're starting it back up here at IIT Madras.</p>
-  <p class="text-[1.1rem] text-[#e6f0f8] !mt-3 !mb-0">Earlier editions ran at IIT Bombay and a few other places. The archive is at <b class="text-white">scipy.in/past-editions</b>.</p>
+  <p class="text-[1.45rem] text-white !mt-5 !mb-0 leading-snug">This is our first SciPy India since 2021,<br>and we're starting it back up here at IIT Madras!!</p>
+  <p class="text-[1.1rem] text-[#e6f0f8] !mt-3 !mb-0">Earlier editions ran at IIT Bombay and a few other places.</p>
 </div>
 
 <!--
 First SciPy India since 2021. The photos are from earlier editions.
 
 We're starting it back up here, our first time at IIT Madras and in Chennai.
-
-Archive of past editions: scipy.in/past-editions.
 -->
 
 ---
@@ -102,7 +100,7 @@ Archive of past editions: scipy.in/past-editions.
       <span class="dot"></span>
       <p class="year">2011 to 2021</p>
       <h3>IIT Bombay</h3>
-      <p>Online in 2020</p>
+      <p><em>Online in 2020</em></p>
     </div>
     <div class="stop" v-click>
       <span class="dot"></span>
@@ -118,10 +116,13 @@ Archive of past editions: scipy.in/past-editions.
     </div>
     <div class="stop next" v-click>
       <span class="dot"></span>
-      <p class="year">???</p>
+      <p class="year">2027</p>
+      <h3>See you next year!!</h3>
     </div>
   </div>
 </div>
+
+<p class="archive">Websites of all the past editions: <b>scipy.in/past-editions</b></p>
 
 <!--
 Started in 2009 in Thiruvananthapuram. [click] 2010 in Hyderabad, at ISB and IIIT Hyderabad.
@@ -132,7 +133,9 @@ Started in 2009 in Thiruvananthapuram. [click] 2010 in Hyderabad, at ISB and III
 
 [click] And now, IIT Madras.
 
-[click] Next one: no venue yet. It could be anywhere in India, so if you have a place in mind, find us today.
+[click] And we'll be back next year. If you'd like to host us, come find us today.
+
+Archive of past editions: scipy.in/past-editions.
 -->
 
 ---
@@ -363,7 +366,7 @@ layout: center
 class: sched-slide
 ---
 
-# This morning
+# Morning agenda
 
 <div class="sched mt-4">
   <span class="rm">T.T. Jagannathan Auditorium (Hall 1)</span><span class="rm two">A.M.M. Arunachalam Auditorium (Hall 2)</span>
@@ -391,7 +394,7 @@ Group picture at 12:40, and then lunch.
 class: sched-slide
 ---
 
-# This afternoon
+# Afternoon agenda
 
 <div class="sched tight mt-3">
   <span class="rm">T.T. Jagannathan Auditorium (Hall 1)</span><span class="rm two">A.M.M. Arunachalam Auditorium (Hall 2)</span>
@@ -537,7 +540,7 @@ Zulip has a 2026 Conference channel. Drop your messages and questions there. We'
   </div>
   <div class="pyr-small" v-click>
     <div><span class="pyr-label">Venue host</span><div class="pyr-logos"><img src="/logos/iitm.svg" alt="IIT Madras" class="h-[2.6rem]" /></div></div>
-    <div><span class="pyr-label">Community partners</span><div class="pyr-logos gap-5"><img src="/logos/fossunited-dark.svg" alt="FOSS United Foundation" class="h-[1.4rem]" /><img src="/logos/psf.svg" alt="Python Software Foundation" class="h-[2rem]" /><img src="/logos/rse-asia.png" alt="RSE Asia Association" class="h-[2.2rem]" /><img src="/logos/jetbrains.svg" alt="JetBrains" class="h-[1.8rem]" /></div><p class="raffle">Raffle: four JetBrains IDE subscriptions for attendees</p></div>
+    <div><span class="pyr-label">Community partners</span><div class="pyr-logos gap-5"><img src="/logos/fossunited-dark.svg" alt="FOSS United Foundation" class="h-[1.4rem]" /><img src="/logos/psf.svg" alt="Python Software Foundation" class="h-[2rem]" /><img src="/logos/rse-asia.png" alt="RSE Asia Association" class="h-[2.2rem]" /><img src="/logos/jetbrains.svg" alt="JetBrains" class="h-[1.8rem]" /></div></div>
     <div><span class="pyr-label">Tooling</span><div class="pyr-logos"><img src="/logos/pretalx.svg" alt="pretalx" class="h-[1.5rem]" /></div></div>
     <div><span class="pyr-label">Institutional</span><div class="pyr-logos"><img src="/logos/afrost.svg" alt="Afrost" class="h-[2.2rem]" /></div></div>
   </div>
@@ -552,7 +555,7 @@ Gold: Quansight and M37Labs.
 
 [click] IIT Madras for hosting us. Community partners: FOSS United Foundation, the PSF, RSE Asia Association, and JetBrains. pretalx for tooling, Afrost as institutional sponsor.
 
-JetBrains raffle: add when and how it happens.
+JetBrains raffle, four IDE subscriptions for attendees: add when and how it happens.
 -->
 
 ---
