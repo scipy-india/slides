@@ -136,6 +136,27 @@ Started in 2009 in Thiruvananthapuram. [click] 2010 in Hyderabad, at ISB and III
 -->
 
 ---
+clicks: 2
+---
+
+# Is this your first SciPy?
+
+<div class="first-timers">
+  <b :class="{ on: $clicks === 1 }">Let's see those hands!!</b>
+  <p :class="{ on: $clicks >= 2 }"><b>Welcome!!</b> Look around, and say hi to someone new today.</p>
+</div>
+
+<ShowOfHands :step="$clicks" />
+
+<!--
+Quick show of hands: is this your first SciPy?
+
+[click] Let's see those hands, nice and high. Give it a few seconds and look around the room.
+
+[click] Welcome, we're really glad you came. If you've been to one before, say hello to someone with their hand up.
+-->
+
+---
 
 # Part of a global SciPy family
 

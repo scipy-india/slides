@@ -206,6 +206,14 @@ a, .slidev-layout a {
 .next .dot { background: #fff; box-shadow: 0 0 0 3px #94a3b8; }
 .stop.next .year { color: #94a3b8; font-size: 3rem; line-height: 1; letter-spacing: 0.06em; }
 
+/* Show of hands */
+.first-timers { position: relative; height: 3.6rem; margin-top: 0.9rem; }
+.first-timers > * { position: absolute; left: 0; top: 0; margin: 0 !important; opacity: 0; transform: scale(0.7); transform-origin: left center; transition: opacity 0.2s, transform 0.35s cubic-bezier(0.3, 1.6, 0.5, 1); }
+.first-timers > .on { opacity: 1; transform: none; }
+.first-timers > b { background: #e8590c; color: #fff; font-size: 1.9rem; line-height: 1; padding: 0.7rem 1.4rem; border-radius: 999px; }
+.first-timers > p { color: var(--ink); font-size: 1.7rem; line-height: 1.4; white-space: nowrap; }
+.first-timers > p b { color: #c2410c; }
+
 /* Where people are joining from */
 .seg { display: flex; gap: 3px; height: 2.2rem; border-radius: 8px; overflow: hidden; }
 .seg span { display: flex; align-items: center; justify-content: center; text-align: center; color: #fff; font-weight: 900; font-size: 1rem; line-height: 1; }
