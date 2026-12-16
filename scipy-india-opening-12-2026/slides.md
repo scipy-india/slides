@@ -538,7 +538,7 @@ JetBrains raffle: add when and how it happens.
 
 # The people behind it
 
-<p class="kicker !mt-5 !mb-3">Connect with us</p>
+<p class="kicker !mt-1 !mb-2">Connect with us</p>
 
 <div class="lead">
   <div><img src="/team/srihari-thyagarajan.jpg" alt="Srihari Thyagarajan" /><div><h3>Srihari Thyagarajan</h3><p><span class="i-simple-icons-github"></span>Haleshot</p><p><span class="i-simple-icons-linkedin"></span>srihari-thyagarajan</p></div></div>
@@ -550,14 +550,19 @@ JetBrains raffle: add when and how it happens.
   <div><img src="/team/malayaja-chutani.jpg" alt="Malayaja Chutani" /><h3>Malayaja Chutani</h3></div>
 </div>
 
-<p class="text-[1.2rem] text-[#334155] !mt-6" v-click>A big thank you to Abel George Abraham, Swayam Singh, and all our volunteers, reviewers, speakers, and instructors, and to IIT Madras!!</p>
+<div class="text-[1.2rem] text-[#334155] mt-4" v-click>
+  <p class="!m-0">A special thank you to <b>Dr. Pranay Patil</b>, who has been a huge help with everything on the IIT Madras campus!!</p>
+  <p class="!mt-2 !mb-0">A big thank you to Abel George Abraham, Swayam Singh, and all our volunteers, reviewers, speakers, and instructors, and to IIT Madras!!</p>
+</div>
 
 <!--
 Agriya and me. Shubham, who also taught the SAR workshop yesterday. Rahul and Malayaja, from the community.
 
 Find us today, or on LinkedIn and GitHub.
 
-[click] Abel and Swayam, our volunteers, reviewers, speakers, instructors, and IIT Madras. Thank you!!
+[click] Dr. Pranay Patil, who has really helped us with this conference from the IIT Madras side. Thank you!!
+
+Abel and Swayam, our volunteers, reviewers, speakers, instructors, and IIT Madras. Thank you!!
 -->
 
 ---
