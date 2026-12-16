@@ -20,30 +20,29 @@ logo: false
 class: cover-slide
 ---
 
-<div class="absolute inset-0 grid grid-cols-[1.15fr_1fr] items-center px-14">
+<div class="absolute inset-0 grid grid-cols-[1.15fr_1fr] items-center px-14 pb-6">
   <div>
-    <h1 class="!text-[3.1rem] !leading-[1.05]">Welcome to<br>SciPy India 2026</h1>
-    <p class="brand text-[1.55rem] !mt-3 !mb-7">Our fourteenth edition</p>
-    <p class="font-bold text-[1.1rem] !my-0 text-[#0f172a]">19 and 20 December 2026</p>
-    <p class="font-bold text-[1rem] !my-1 muted">Indian Institute of Technology Madras<br>Chennai, India</p>
-    <p class="text-[1.3rem] font-bold !mt-6"><a href="https://scipy.in/2026">scipy.in/2026</a></p>
+    <h1 class="!text-[3.4rem] !leading-[1.05]">Welcome to<br>SciPy India 2026</h1>
+    <p class="font-bold text-[1.4rem] !mt-7 !mb-0 text-[#0f172a]">19 and 20 December 2026</p>
+    <p class="font-bold text-[1.2rem] !mt-1 !mb-0 muted">IIT Madras, Chennai</p>
+    <p class="text-[1.4rem] font-bold !mt-4 !mb-0"><a href="https://scipy.in/2026">scipy.in/2026</a></p>
+    <div class="waiting">
+      <span class="pulse"></span>
+      <p>We'll start in a few minutes. Grab a seat (the front rows are friendlier than they look) and say hello on <b>zulip.scipy.in</b> while you wait.</p>
+    </div>
   </div>
   <div class="relative w-[330px] h-[330px] justify-self-center">
     <Orbit />
     <img src="/logos/scipy-india-mark.png" alt="SciPy India logo" class="absolute inset-[42px] w-[246px] h-[246px]" />
+    <div class="edition"><div><b>14th</b><span>edition</span></div></div>
   </div>
-</div>
-
-<div class="absolute left-14 right-14 bottom-7 flex items-center gap-3 text-[0.85rem] muted">
-  <span class="pulse"></span>
-  <span>We'll start in a few minutes. Find a seat, say hello to the person next to you, and join us on <a href="https://zulip.scipy.in">zulip.scipy.in</a>.</span>
 </div>
 
 
 <!--
-This one loops while people walk in, so nothing to say until we start.
+Loops while people walk in.
 
-When the room has filled up: "Good morning, everyone! Welcome to SciPy India 2026. I'm Srihari, this is Agriya, and we're two of the people who put this together. Thanks for being here so early on a Sunday." (Adjust for Saturday if we open on workshop day.)
+Once the room fills up: good morning, and welcome to SciPy India 2026. I'm Srihari, this is Agriya. Thanks for coming in early on a Sunday.
 -->
 
 ---
@@ -52,222 +51,241 @@ logo: false
 transition: fade
 ---
 
-<div class="absolute inset-0 grid grid-cols-4 gap-1 opacity-[0.16] pointer-events-none">
-  <img src="/past/past-1.jpg" class="w-full h-full object-cover" alt="" />
-  <img src="/past/past-2.jpg" class="w-full h-full object-cover" alt="" />
-  <img src="/past/past-3.jpg" class="w-full h-full object-cover" alt="" />
-  <img src="/past/past-4.jpg" class="w-full h-full object-cover" alt="" />
-  <img src="/past/past-5.jpg" class="w-full h-full object-cover" alt="" />
-  <img src="/past/past-6.jpg" class="w-full h-full object-cover" alt="" />
-  <img src="/past/past-7.jpg" class="w-full h-full object-cover" alt="" />
-  <img src="/past/past-2.jpg" class="w-full h-full object-cover" alt="" />
+<div class="past-strip">
+  <img src="/past/past-1.jpg" alt="" />
+  <img src="/past/past-2.jpg" alt="" />
+  <img src="/past/past-4.jpg" alt="" />
+  <img src="/past/past-5.jpg" alt="" />
+  <img src="/past/past-7.jpg" alt="" />
 </div>
-<div class="absolute inset-0 bg-[#005994]/60 pointer-events-none"></div>
 
-<div class="relative">
-  <p class="kicker !text-white/80 !mb-3">SciPy India, 2009 to 2026</p>
-  <h1 class="!text-[4rem] !leading-none">It's been a while.</h1>
-  <p class="text-[1.35rem] text-[#e6f0f8] !mt-6 max-w-[48rem] leading-snug" v-click>
-    This is the first SciPy India since 2021, and our first time at IIT Madras.
-  </p>
+<div class="absolute left-[2.6rem] right-[2.6rem] top-[52%]">
+  <h1 class="!text-[3.4rem] !leading-none">It's been a while.</h1>
+  <p class="text-[1.45rem] text-white !mt-5 !mb-0 leading-snug">This is our first SciPy India since 2021,<br>and we're starting it back up here at IIT Madras.</p>
+  <p class="text-[1.1rem] text-[#e6f0f8] !mt-3 !mb-0">Earlier editions ran at IIT Bombay and a few other places. The archive is at <b class="text-white">scipy.in/past-editions</b>.</p>
 </div>
 
 <!--
-Behind us are photos from earlier SciPy India conferences, most of them from IIT Bombay.
+First SciPy India since 2021. The photos are from earlier editions.
 
-The last edition was in 2021, so it really has been a while. Some of you might have been at those. If you were, wave. (Pause.) Nice.
+We're starting it back up here, our first time at IIT Madras and in Chennai.
 
-[click] And this year is a bunch of firsts for us: first time back after the break, first time at IIT Madras, first time in Chennai.
+Archive of past editions: scipy.in/past-editions.
 -->
 
 ---
 
 # How we got here
 
-<div class="relative mt-14">
-  <div class="absolute left-[9%] right-[9%] top-[6px] border-t-2 border-dotted border-[#cbd5e1]"></div>
-  <div class="grid grid-cols-5 gap-3">
-    <div class="tl">
+<div class="road">
+  <div class="road-line"></div>
+  <div class="road-next"></div>
+  <div class="walker" :class="{ arrived: $clicks >= 4 }" :style="{ left: [10, 183, 322, 471, 624][Math.min($clicks, 4)] + 'px' }">
+    <b>We're here!</b>
+    <span :key="$clicks" class="i-material-symbols-directions-walk-rounded"></span>
+    <svg viewBox="0 0 24 30" aria-hidden="true"><path d="M12 2 C7 10 17 14 12 26 M6 20 L12 27 L18 20" /></svg>
+  </div>
+  <div class="stops">
+    <div class="stop">
       <span class="dot"></span>
-      <div class="card h-[13.2rem]">
-        <p class="year">2009</p>
-        <h3>Kerala SPACE Park</h3>
-        <p>Thiruvananthapuram. The very first SciPy India.</p>
-      </div>
+      <p class="year">2009</p>
+      <h3>Thiruvananthapuram</h3>
+      <p>The first SciPy India</p>
     </div>
-    <div class="tl" v-click>
+    <div class="stop" v-click>
       <span class="dot"></span>
-      <div class="card h-[13.2rem]">
-        <p class="year">2010</p>
-        <h3>ISB Hyderabad</h3>
-        <p>Indian School of Business.</p>
-      </div>
+      <p class="year">2010</p>
+      <h3>Hyderabad</h3>
+      <p>ISB and IIIT Hyderabad</p>
     </div>
-    <div class="tl" v-click>
+    <div class="stop" v-click>
       <span class="dot"></span>
-      <div class="card h-[13.2rem]">
-        <p class="year">2011 to 2021</p>
-        <h3>IIT Bombay</h3>
-        <p>Home for a decade of conferences.</p>
-        <p class="note">2020: online, during the pandemic</p>
-      </div>
+      <p class="year">2011 to 2021</p>
+      <h3>IIT Bombay</h3>
+      <p>Online in 2020</p>
     </div>
-    <div class="tl" v-click>
+    <div class="stop" v-click>
       <span class="dot"></span>
-      <div class="card h-[13.2rem]">
-        <p class="year">2025</p>
-        <h3>The revival</h3>
-        <p>Four community calls, and a FOSS in Science devroom at IndiaFOSS 2025.</p>
-      </div>
+      <p class="year">2025</p>
+      <h3>Starting again</h3>
+      <p>Community calls and an IndiaFOSS devroom</p>
     </div>
-    <div class="tl" v-click>
+    <div class="stop here-card" v-click>
       <span class="dot"></span>
-      <div class="card strong h-[13.2rem]">
-        <p class="year year-on-brand">2026</p>
-        <h3>IIT Madras</h3>
-        <p>You are here.</p>
-      </div>
+      <p class="year">2026</p>
+      <h3>IIT Madras</h3>
+      <p>Our first time in Chennai!!</p>
+    </div>
+    <div class="stop next" v-click>
+      <span class="dot"></span>
+      <p class="year">???</p>
     </div>
   </div>
 </div>
 
-
 <!--
-Quick history, so you know what you've walked into.
+Started in 2009 in Thiruvananthapuram. [click] 2010 in Hyderabad, at ISB and IIIT Hyderabad.
 
-SciPy India started in 2009 at the Kerala SPACE Park in Thiruvananthapuram. [click] In 2010 it moved to ISB in Hyderabad. [click] Then IIT Bombay hosted it for about a decade, with 2020 going online like everything else that year.
+[click] IIT Bombay after that, until 2021. 2020 was online.
 
-[click] Last year a few of us started it back up: four community calls, and a FOSS in Science devroom at IndiaFOSS 2025. [click] And that brings us here, to IIT Madras.
+[click] Last year: community calls, and a FOSS in Science devroom at IndiaFOSS.
+
+[click] And now, IIT Madras.
+
+[click] Next one: no venue yet. It could be anywhere in India, so if you have a place in mind, find us today.
 -->
 
 ---
 
 # Part of a global SciPy family
 
-<p class="lede">Scientific Python conferences run all over the world, and we're the one in India.</p>
-
-<Stagger>
-<div class="grid grid-cols-[1fr_1.05fr] gap-6 mt-7">
-  <div class="card strong !p-6 flex flex-col justify-center st" style="--i:0">
+<div class="grid grid-cols-[1fr_1.05fr] gap-6 mt-9">
+  <div class="card strong !p-7 flex flex-col justify-center">
     <p class="kicker">SciPy India</p>
-    <h3 class="!text-[1.45rem] !mt-2">A community of practice for scientific computing in India</h3>
-    <p class="!text-[0.98rem] !mt-3 !leading-relaxed">Built around free and open source software and open science, for people who write code to do research, and people who write the code that research depends on.</p>
+    <h3 class="!text-[1.65rem] !mt-2 !leading-tight">Scientific computing with open source, in India</h3>
+    <p class="!text-[1.15rem] !mt-4 !leading-relaxed">For people who do research with code, and people who build the tools research runs on.</p>
   </div>
-  <div class="flex flex-col gap-2.5">
-    <div class="sib st" style="--i:1"><span class="i-material-symbols-public text-xl"></span><b>SciPy</b><span>United States</span></div>
-    <div class="sib st" style="--i:2"><span class="i-material-symbols-public text-xl"></span><b>EuroSciPy</b><span>Europe</span></div>
-    <div class="sib st" style="--i:3"><span class="i-material-symbols-public text-xl"></span><b>SciPy Japan</b><span>Japan</span></div>
-    <div class="sib st" style="--i:4"><span class="i-material-symbols-public text-xl"></span><b>SciPy Latam</b><span>Latin America</span></div>
-    <div class="sib st" style="--i:5"><span class="i-material-symbols-public text-xl"></span><b>PyData</b><span>Events in cities worldwide</span></div>
+  <Stagger>
+  <div class="flex flex-col gap-3">
+    <div class="sib st" style="--i:0"><span class="i-material-symbols-public"></span><b>SciPy</b><span>United States</span></div>
+    <div class="sib st" style="--i:1"><span class="i-material-symbols-public"></span><b>EuroSciPy</b><span>Europe</span></div>
+    <div class="sib st" style="--i:2"><span class="i-material-symbols-public"></span><b>PyData</b><span>Cities worldwide</span></div>
+    <p class="sib-quiet st" style="--i:3">Also SciPy Japan and SciPy Latam</p>
   </div>
+  </Stagger>
 </div>
-</Stagger>
 
 
 <!--
-We're not doing this on our own. There's a whole family of SciPy conferences: the original SciPy in the US, EuroSciPy, SciPy Japan, SciPy Latam, and PyData events all over the place.
+SciPy in the US, EuroSciPy, PyData events. SciPy Japan and SciPy Latam too.
 
-SciPy India is our corner of that. We think of it as a community of practice: people doing science with code, and people building the open source tools that science runs on. Free software and open science are the glue.
+SciPy India: people who do research with code, and people who build the tools it runs on.
 -->
 
 ---
 
-# Look around: you're in good company
+# Who's in the room
 
-<Stagger>
-<div class="grid grid-cols-3 gap-3.5 mt-6">
-  <div class="card st" style="--i:0"><div class="icon i-material-symbols-science"></div><h3>Researchers and scientists</h3><p>From academia, industry, and government labs</p></div>
-  <div class="card st" style="--i:1"><div class="icon i-material-symbols-code"></div><h3>Library builders</h3><p>The people who write and maintain the tools the rest of us import</p></div>
-  <div class="card st" style="--i:2"><div class="icon i-material-symbols-co-present"></div><h3>Educators and faculty</h3><p>Teaching computational work and FOSS in science and engineering</p></div>
-  <div class="card st" style="--i:3"><div class="icon i-material-symbols-dns"></div><h3>HPC specialists and sysadmins</h3><p>Keeping the clusters and computing facilities running</p></div>
-  <div class="card st" style="--i:4"><div class="icon i-material-symbols-school"></div><h3>Students</h3><p>At every stage, from first course to final thesis</p></div>
-  <div class="card st" style="--i:5"><div class="icon i-material-symbols-analytics"></div><h3>Data scientists and ML practitioners</h3><p>Building models and pulling insight out of messy data</p></div>
-</div>
+<Stagger class="who mt-7">
+  <div>
+    <div class="who-big st" style="--i:0"><CountUp :to="250" />+</div>
+    <div class="kicker st" style="--i:1">people this weekend</div>
+    <div class="who-legend">
+      <div class="lg st" style="--i:2"><i style="background:#005994"></i><span>Students</span></div>
+      <div class="lg st" style="--i:3"><i style="background:#f0a020"></i><span>Engineers and developers</span></div>
+      <div class="lg st" style="--i:4"><i style="background:#5aa9e6"></i><span>PhD and MS scholars</span></div>
+      <div class="lg st" style="--i:5"><i style="background:#d9534f"></i><span>Founders and maintainers</span></div>
+      <div class="lg st" style="--i:6"><i style="background:#0f9d8a"></i><span>Researchers and faculty</span></div>
+    </div>
+  </div>
+  <Waffle :cols="15" :groups="[{ label: 'Students', count: 45, color: '#005994' }, { label: 'Engineers and developers', count: 26, color: '#f0a020' }, { label: 'PhD and MS scholars', count: 18, color: '#5aa9e6' }, { label: 'Founders and maintainers', count: 16, color: '#d9534f' }, { label: 'Researchers and faculty', count: 15, color: '#0f9d8a' }]" />
 </Stagger>
 
-<p class="text-center brand font-bold text-[1.05rem] !mt-6" v-click>Someone next to you has probably already solved the thing you're stuck on.</p>
-
 <!--
-Take a second and look around the room. (Pause.)
+We're expecting more than 250 people this weekend.
 
-You've got researchers, people who build the libraries we all import, teachers, the folks who keep HPC clusters alive, a lot of students, and data and ML people.
-
-[click] Which means someone sitting near you has probably already hit the bug you're fighting. So talk to them. Lunch and tea are good for that.
+Students are the biggest group, then engineers and developers. Lots of PhD scholars and researchers too.
 -->
 
 ---
 
-# Two days, two buildings
+# Where people are joining us from
 
-<p class="lede">Both on the IIT Madras campus, about 400 metres apart.</p>
+<div class="seg mt-4">
+  <span style="flex:33;background:#005994">IIT Madras</span>
+  <span style="flex:28;background:#2f86c6">Other colleges</span>
+  <span style="flex:24;background:#b45309">Companies</span>
+  <span style="flex:15;background:#0b7a6b">Open source, labs</span>
+</div>
 
-<div class="grid grid-cols-[1fr_auto_1fr] items-center gap-4 mt-6">
+<WordCloud class="mt-3" />
+<p class="cloud-more">and many more...</p>
+
+<!--
+About a third of us are from IIT Madras, and about as many from other colleges across the country. The rest are from companies, open source projects, and research labs.
+
+A few have come a long way: CERN, Osaka, Galway, Radboud, Tribhuvan.
+
+Colours in the cloud match the bar.
+-->
+
+---
+
+# Campus navigation
+
+<div class="grid grid-cols-2 gap-5 mt-6">
   <div class="card !p-0 overflow-hidden">
-    <img src="/venue/physics.jpg" alt="Department of Physics, IIT Madras" class="w-full h-[11.5rem] object-cover" />
-    <div class="px-4 py-3">
+    <img src="/venue/physics.jpg" alt="Department of Physics, IIT Madras" class="w-full h-[9.2rem] object-cover" />
+    <div class="px-5 py-3.5">
       <p class="kicker">Saturday 19 December</p>
-      <h3 class="!mt-1">Workshops</h3>
-      <p>Seminar halls, Department of Physics</p>
+      <h3 class="!mt-1">Department of Physics</h3>
+      <p>Workshops in classrooms HSB 210, 226 and 310</p>
     </div>
   </div>
-  <div class="flex flex-col items-center gap-1 brand" v-click>
-    <span class="i-material-symbols-directions-walk text-3xl"></span>
-    <span class="font-bold text-sm whitespace-nowrap">~400 m</span>
-    <span class="i-material-symbols-arrow-right-alt text-3xl"></span>
-  </div>
-  <div class="card !p-0 overflow-hidden" v-after>
-    <img src="/venue/icsr.jpg" alt="IC&SR Building, IIT Madras" class="w-full h-[11.5rem] object-cover" />
-    <div class="px-4 py-3">
-      <p class="kicker">Sunday 20 December</p>
-      <h3 class="!mt-1">Conference</h3>
-      <p>IC&SR Building: T.T. Jagannathan and A.M.M. Arunachalam auditoriums</p>
+  <div class="card !p-0 overflow-hidden">
+    <img src="/venue/icsr.jpg" alt="IC&SR Building, IIT Madras" class="w-full h-[9.2rem] object-cover" />
+    <div class="px-5 py-3.5">
+      <p class="kicker">Today, Sunday 20 December</p>
+      <h3 class="!mt-1">IC&SR Building</h3>
+      <p>T.T. Jagannathan and A.M.M. Arunachalam auditoriums</p>
     </div>
   </div>
 </div>
 
+<div class="bus mt-4">
+  <span class="i-material-symbols-directions-bus"></span>
+  <div>
+    <p>Take the campus bus. It runs every 15 to 20 minutes from the main gate.</p>
+    <p class="sub">See where the buses and e-carts are right now: <b><a href="https://mm.themint.space/">mm.themint.space</a></b>, on the web or as an app.</p>
+  </div>
+  <img src="/qr/campus-bus.svg" alt="QR code for the live campus bus map at mm.themint.space" />
+</div>
+
 <!--
-Small bit of logistics. The two days are in two different buildings.
+Workshops were at Physics yesterday. Today everything is here in IC&SR, both auditoriums.
 
-Saturday's workshops are in the seminar halls of the Department of Physics. [click] Sunday, the conference day, is in the IC&SR Building, in the T.T. Jagannathan and A.M.M. Arunachalam auditoriums.
-
-They're about 400 metres apart, so a five minute walk. If you're lost, ask any volunteer.
+Going back to the main gate later? Take the campus bus, every 15 to 20 minutes. Scan the QR for the live map of buses and e-carts.
 -->
 
 ---
 
-# Saturday: five hands-on workshops
+# Saturday's workshops
 
-<p class="lede">Three hours each, so bring a laptop.</p>
-
-<Stagger>
-<div class="card strong mt-5 !py-3.5 st" style="--i:0">
-  <p class="kicker">Invited workshop, with the Alaska Satellite Facility</p>
-  <h3 class="!mt-1.5">Microwave Image Processing: Exploring realms of Earth through the lens of SAR Images, from Sentinel-1 to NISAR</h3>
-  <p class="!mt-1.5">Shubham Sharma, Julia White, Alex Lewandowski</p>
+<div class="wsg">
+  <span class="rm" style="grid-column:2">Room 210</span><span class="rm" style="grid-column:3">Room 310</span><span class="rm" style="grid-column:4">Room 226</span>
+  <span class="hr" style="grid-row:2">09:00</span>
+  <span class="hr" style="grid-row:4">10:00</span>
+  <span class="hr" style="grid-row:6">11:00</span>
+  <span class="hr" style="grid-row:8">12:00</span>
+  <span class="hr" style="grid-row:10">13:00</span>
+  <span class="hr" style="grid-row:12">14:00</span>
+  <span class="hr" style="grid-row:14">15:00</span>
+  <span class="hr" style="grid-row:16">16:00</span>
+  <div class="slot invited" style="grid-row:2/span 6;grid-column:2;--c:#00406b"><div class="slot-t"><b>09:00</b><span>3h</span></div><div class="slot-b"><p class="kicker">Invited workshop, part 1</p><h3>Microwave Image Processing: Exploring realms of Earth through the lens of SAR Images, from Sentinel-1 to NISAR</h3></div></div>
+  <div class="brk" style="grid-row:8/span 2;grid-column:2">Lunch</div>
+  <div class="slot invited" style="grid-row:10/span 5;grid-column:2;--c:#00406b"><div class="slot-t"><b>13:00</b><span>2h 30m</span></div><div class="slot-b"><p class="kicker">Part 2</p><h3>With the Alaska Satellite Facility</h3><p>Shubham Sharma, Julia White, Alex Lewandowski</p></div></div>
+  <div class="slot" style="grid-row:2/span 6;grid-column:3;--c:#9456db"><div class="slot-t"><b>09:00</b><span>3h</span></div><div class="slot-b"><h3>Asking "What If?": Hands-on Causal Analysis with pgmpy</h3><p>Ankur Ankan</p></div></div>
+  <div class="brk" style="grid-row:8/span 2;grid-column:3">Lunch</div>
+  <div class="slot" style="grid-row:10/span 6;grid-column:3;--c:#c0268f"><div class="slot-t"><b>13:00</b><span>3h</span></div><div class="slot-b"><h3>From Sliders to Custom Widgets: Interactive Science in Jupyter</h3><p>Darshan Kumar Paudyal, Anuj Kumar Singh</p></div></div>
+  <div class="slot" style="grid-row:3/span 6;grid-column:4;--c:#9456db"><div class="slot-t"><b>09:30</b><span>3h</span></div><div class="slot-b"><h3>Using LoRA-Tuned Teachers to Create Training Data for Edge-Ready Models</h3><p>Vivek Mittal, Karan Singh</p></div></div>
+  <div class="brk" style="grid-row:9/span 2;grid-column:4">Lunch</div>
+  <div class="slot" style="grid-row:11/span 6;grid-column:4;--c:#2c75d2"><div class="slot-t"><b>13:30</b><span>3h</span></div><div class="slot-b"><h3>Build, Automate &amp; Secure: IoT with CircuitPython</h3><p>Gajendra Deshpande, Prakash Karekar</p></div></div>
 </div>
-
-<div class="grid grid-cols-2 gap-3 mt-3">
-  <div class="card !py-3 st" style="--i:1"><h3>From Sliders to Custom Widgets: Interactive Science in Jupyter</h3><p>Darshan Kumar Paudyal, Anuj Kumar Singh</p></div>
-  <div class="card !py-3 st" style="--i:2"><h3>Using LoRA-Tuned Teachers to Create Training Data for Edge-Ready Models</h3><p>Vivek Mittal</p></div>
-  <div class="card !py-3 st" style="--i:3"><h3>Asking "What If?": Hands-on Causal Analysis with pgmpy</h3><p>Ankur Ankan</p></div>
-  <div class="card !py-3 st" style="--i:4"><h3>Build, Automate & Secure: IoT with CircuitPython</h3><p>Gajendra Deshpande, Prakash Karekar</p></div>
-</div>
-</Stagger>
 
 <!--
-Saturday is workshop day. Five of them, three hours each, all hands-on.
+Five workshops yesterday, in three rooms at Physics.
 
-The invited one is a collaboration with the Alaska Satellite Facility on SAR imagery, from Sentinel-1 all the way to NISAR, the NASA and ISRO mission. Shubham, Julia and Alex are running that.
+The invited one, with the Alaska Satellite Facility, ran in two parts: SAR basics and Sentinel-1 before lunch, NISAR after.
 
-Then four from the call for proposals: interactive widgets in Jupyter, LoRA-tuned teachers for edge models, causal analysis with pgmpy, and IoT with CircuitPython.
+Thank you to all the instructors!!
 -->
 
 ---
 
-# Three keynotes on Sunday
+# Today's keynotes, all in this hall
 
 <Stagger>
-<div class="grid grid-cols-3 gap-4 mt-7">
+<div class="grid grid-cols-3 gap-4 mt-6">
   <div class="card keynote st" style="--i:0">
     <p class="time">09:15</p>
     <img src="/keynotes/dharhas-pothina.jpg" alt="Dharhas Pothina" />
@@ -287,20 +305,18 @@ Then four from the call for proposals: interactive widgets in Jupyter, LoRA-tune
     <img src="/keynotes/venkatesh-raghavan.jpg" alt="Venkatesh Raghavan" />
     <h3>Venkatesh Raghavan</h3>
     <p class="role">Professor Emeritus, Osaka Metropolitan University</p>
-    <p class="talk">Towards Predictive Geoinformatics: SciPy and FOSS4G Synergies</p>
+    <p class="talk">Towards Predictive Geoinformatics: SciPy-FOSS4G Synergies</p>
   </div>
 </div>
 </Stagger>
 
 
 <!--
-Sunday has three keynotes.
+All three keynotes are here in TTJ.
 
-We open at 09:15 with Dharhas Pothina, CTO at OpenTeams, on eighteen years of SciPy and what trust and community mean now that AI is everywhere.
-
-At 11:55 it's Usha Rengaraju, Kaggle Grandmaster and JAX GDE, on using JAX for scientific computing, well beyond deep learning.
-
-And at 13:30, Venkatesh Raghavan, Professor Emeritus at Osaka Metropolitan University, on where SciPy and the FOSS4G geospatial world meet.
+09:15, Dharhas Pothina: 18 years of SciPy.
+11:55, Usha Rengaraju: JAX beyond deep learning.
+13:30, Venkatesh Raghavan: SciPy and FOSS4G for geoinformatics.
 -->
 
 ---
@@ -309,252 +325,244 @@ layout: center
 
 <h1 class="text-center">The weekend in numbers</h1>
 
-<div class="grid grid-cols-4 gap-5 mt-10 w-[48rem]">
-  <div class="num"><CountUp :to="5" /><span>workshops</span></div>
-  <div class="num"><CountUp :to="3" :delay="120" /><span>keynotes</span></div>
-  <div class="num"><CountUp :to="16" :delay="240" /><span>talks</span></div>
-  <div class="num"><CountUp :to="7" :delay="360" /><span>posters</span></div>
+<div class="nums mt-8 w-[52rem]">
+  <div class="num strong"><CountUp :to="34" /><span>speakers and instructors</span></div>
+  <div class="num"><CountUp :to="16" :delay="100" /><span>talks, in two tracks</span></div>
+  <div class="num"><CountUp :to="5" :delay="200" /><span>workshops, in three rooms</span></div>
+  <div class="num"><CountUp :to="3" :delay="300" /><span>keynotes</span></div>
+  <div class="num"><CountUp :to="7" :delay="400" /><span>posters</span></div>
 </div>
 
 
 <!--
-So, in numbers: five workshops, three keynotes, sixteen talks, and seven posters.
+34 speakers and instructors. 16 talks in two tracks, 5 workshops, 3 keynotes, 7 posters.
+-->
 
-That's a lot to fit into two days, and every one of those came from someone in this community who decided to share what they're working on.
+---
+class: sched-slide
+---
+
+# This morning
+
+<div class="sched mt-4">
+  <span class="rm">T.T. Jagannathan Auditorium (Hall 1)</span><span class="rm two">A.M.M. Arunachalam Auditorium (Hall 2)</span>
+  <div class="slot wide" style="--c:#7c4dbd"><div class="slot-t"><b>09:15</b></div><div class="slot-b"><h3>Dharhas Pothina: <span>18 years of SciPy</span></h3><em>Keynote, in TTJ</em></div></div>
+  <div class="brk wide"><b>10:00</b>Tea and coffee</div>
+  <div class="slot" style="--c:#005994"><div class="slot-t"><b>10:10</b><span>30 min</span></div><div class="slot-b"><h3>Bridging Variational Priors and Deep Networks</h3><p>G Pavithra</p></div></div>
+  <div class="slot" style="--c:#0b7a6b"><div class="slot-t"><b>10:10</b><span>30 min</span></div><div class="slot-b"><h3>cppjit: Accelerating Python using C++</h3><p>Vipul Cariappa, Aaron Jomy</p></div></div>
+  <div class="slot" style="--c:#005994"><div class="slot-t"><b>10:45</b><span>30 min</span></div><div class="slot-b"><h3>Inside NumPy's np.bitwise_count</h3><p>Ganesh Kathiresan</p></div></div>
+  <div class="slot" style="--c:#0b7a6b"><div class="slot-t"><b>10:45</b><span>30 min</span></div><div class="slot-b"><h3>Train in Your Tab</h3><p>Anutosh Bhat</p></div></div>
+  <div class="slot" style="--c:#005994"><div class="slot-t"><b>11:20</b><span>30 min</span></div><div class="slot-b"><h3>Research behind the walls</h3><p>Dr. Lakshmanan Nataraj, Sahas Vivek</p></div></div>
+  <div class="slot" style="--c:#0b7a6b"><div class="slot-t"><b>11:20</b><span>30 min</span></div><div class="slot-b"><h3>What Do Neural Networks Learn About Fluid Flow?</h3><p>Abel George Abraham</p></div></div>
+  <div class="slot wide" style="--c:#7c4dbd"><div class="slot-t"><b>11:55</b></div><div class="slot-b"><h3>Usha Rengaraju: <span>Beyond Deep Learning</span></h3><em>Keynote, in TTJ</em></div></div>
+  <div class="brk wide"><b>12:40</b>Group picture, then lunch</div>
+</div>
+
+<!--
+Dharhas opens in this hall, then tea.
+
+Three talks in each hall, and everyone's back here for Usha's keynote.
+
+Group picture at 12:40, and then lunch.
+-->
+
+---
+class: sched-slide
+---
+
+# This afternoon
+
+<div class="sched tight mt-3">
+  <span class="rm">T.T. Jagannathan Auditorium (Hall 1)</span><span class="rm two">A.M.M. Arunachalam Auditorium (Hall 2)</span>
+  <div class="slot wide" style="--c:#7c4dbd"><div class="slot-t"><b>13:30</b></div><div class="slot-b"><h3>Venkatesh Raghavan: <span>Towards Predictive Geoinformatics</span></h3><em>Keynote, in TTJ</em></div></div>
+  <div class="slot" style="--c:#005994"><div class="slot-t"><b>14:20</b><span>30 min</span></div><div class="slot-b"><h3>National surveys of India for one and all</h3><p>Saket Choudhary</p></div></div>
+  <div class="slot" style="--c:#0b7a6b"><div class="slot-t"><b>14:20</b><span>30 min</span></div><div class="slot-b"><h3>wgblas: A BLAS library on WebGPU</h3><p>Manit Roy</p></div></div>
+  <div class="slot" style="--c:#005994"><div class="slot-t"><b>14:55</b><span>30 min</span></div><div class="slot-b"><h3>Mirror, Mirror on the Wall, Who Wrote This Text After All</h3><p>Stuti Jain, Palak Jain</p></div></div>
+  <div class="slot" style="--c:#0b7a6b"><div class="slot-t"><b>14:55</b><span>30 min</span></div><div class="slot-b"><h3>Lazy Is Fast</h3><p>Sharat Gujamagadi</p></div></div>
+  <div class="slot" style="--c:#005994"><div class="slot-t"><b>15:30</b><span>30 min</span></div><div class="slot-b"><h3>Beyond the First Minimum</h3><p>Anoop Ayyappan</p></div></div>
+  <div class="slot" style="--c:#0b7a6b"><div class="slot-t"><b>15:30</b><span>30 min</span></div><div class="slot-b"><h3>eSim: Open-Source Electronic Design Automation with Python and SciPy</h3><p>Sumanto Kar, Varadharam R S</p></div></div>
+  <div class="brk wide"><b>16:00</b>Tea and coffee</div>
+  <div class="slot" style="--c:#005994"><div class="slot-t"><b>16:10</b><span>30 min</span></div><div class="slot-b"><h3>Compiling Guardrails</h3><p>Aheli Poddar, Arkadip Maitra</p></div></div>
+  <div class="slot" style="--c:#0b7a6b"><div class="slot-t"><b>16:10</b><span>30 min</span></div><div class="slot-b"><h3>Aboard the Ship of Theseus</h3><p>Agriya Khetarpal</p></div></div>
+  <div class="slot" style="--c:#005994"><div class="slot-t"><b>16:45</b><span>30 min</span></div><div class="slot-b"><h3>NumPy-QuadDType: A cross-platform 128-bit floating point data-type for NumPy</h3><p>Swayam Singh</p></div></div>
+  <div class="slot" style="--c:#0b7a6b"><div class="slot-t"><b>16:45</b><span>30 min</span></div><div class="slot-b"><h3>Rethinking Scientific Computing with Python at Scale</h3><p>Gautam Ahuja</p></div></div>
+  <div class="brk wide"><b>17:15</b>Closing remarks, then posters at 17:30</div>
+</div>
+
+<!--
+Venkatesh's keynote here after lunch, then five talks in each hall with tea in between.
+
+We close in this hall at 17:15, and posters are right after.
+
+Abstracts are on the schedule page.
 -->
 
 ---
 
-# Sixteen talks, a lot of range
+# Posters
 
-<p class="lede">From molecules to WebGPU, all on Sunday.</p>
+<div class="stand" aria-hidden="true"><i></i><i></i></div>
+<div class="crowd" aria-hidden="true"><span class="i-material-symbols-man-rounded"></span></div>
 
 <Stagger>
-<div class="flex flex-wrap gap-2.5 mt-6">
-  <span class="chip st" style="--i:0">Molecular structure search with PyAR</span>
-  <span class="chip st" style="--i:1">Registries and scoped caches for feature pipelines</span>
-  <span class="chip st" style="--i:2">wgblas: a BLAS library on WebGPU</span>
-  <span class="chip st" style="--i:3">What neural networks learn about fluid flow</span>
-  <span class="chip st" style="--i:4">Convex regularisation for image deblurring</span>
-  <span class="chip st" style="--i:5">India's survey data on a laptop</span>
-  <span class="chip st" style="--i:6">LLM safety checks with torch.compile</span>
-  <span class="chip st" style="--i:7">eSim: open-source EDA with Python and SciPy</span>
-  <span class="chip st" style="--i:8">Inside NumPy's np.bitwise_count</span>
-  <span class="chip st" style="--i:9">100 million cells with CyteArc</span>
-  <span class="chip st" style="--i:10">Inside LLM text watermarking</span>
-  <span class="chip st" style="--i:11">PyTorch, JAX and ML compilers in the browser</span>
-  <span class="chip st" style="--i:12">NumPy-QuadDType: 128-bit floats for NumPy</span>
-  <span class="chip st" style="--i:13">Democratising access to Indian research</span>
-  <span class="chip st" style="--i:14">cppjit: accelerating Python using C++</span>
-  <span class="chip st" style="--i:15">SciPy's voyage to WebAssembly</span>
+<div class="board">
+  <div class="st" style="--i:0"><div class="sheet" style="--c:#005994"><h3>Train the readout: reservoir computing for scientific time series</h3><p>Saswat Susmoy</p></div></div>
+  <div class="st" style="--i:1"><div class="sheet" style="--c:#0b7a6b"><h3>Graph Neural Networks for High-Resolution Weather Prediction: Inside Neural-LAM</h3><p>GiGi Koneti</p></div></div>
+  <div class="st" style="--i:2"><div class="sheet" style="--c:#b45309"><h3>Exploring Inference-Time Techniques for Child Speech Recognition</h3><p>Piyush Panwar, Anup Sharma</p></div></div>
+  <div class="st" style="--i:3"><div class="sheet" style="--c:#b83280"><h3>Rutuja: An R Package for Climate and Health Modelling</h3><p>Neegar Naushaba Iqbal</p></div></div>
+  <div class="st" style="--i:4"><div class="sheet" style="--c:#7c4dbd"><h3>Typing napari: from Any to certainty</h3><p>Aniket Singh Yadav</p></div></div>
+  <div class="st" style="--i:5"><div class="sheet" style="--c:#00406b"><h3>Megawatts and Magnitudes: What Orbital AI Data Centres Cost</h3><p>Ahanaf Aziz</p></div></div>
+  <div class="st" style="--i:6"><div class="sheet" style="--c:#2c75d2"><h3>Testing Topological Claims in Single-Cell Perturbation Data</h3><p>Aryaman Bahl, Tanisha Pal</p></div></div>
+  <div class="st" style="--i:7"><div class="meet"><b>17:30 to 18:15</b><p>Meet the authors in the poster area, next to the halls. The posters are up all day.</p></div></div>
 </div>
 </Stagger>
 
-
 <!--
-Here's what the sixteen talks cover. I'm not going to read all of these out.
+Seven posters, up all day in the poster area next to the halls.
 
-A few to give you the flavour: molecular structure search, a BLAS library running on WebGPU, 128-bit floats for NumPy, the story behind np.bitwise_count, watermarking LLM text, open-source chip design tools, a hundred million cells, and India's national survey data on a laptop.
-
-Full titles and speakers are on the programme page.
+The authors are at their posters from 17:30 to 18:15.
 -->
 
 ---
 
-# Seven posters worth stopping for
+# Help and Wi-Fi
 
-<p class="lede">The posters are up all day on Sunday. Meet the authors at the poster session, 17:30 to 18:15.</p>
-
-<Stagger>
-<div class="grid grid-cols-2 gap-x-4 gap-y-2.5 mt-5">
-  <div class="poster st" style="--i:0"><span>01</span>Train the readout: reservoir computing for scientific time series</div>
-  <div class="poster st" style="--i:1"><span>02</span>Graph Neural Networks for High-Resolution Weather Prediction: Inside Neural-LAM</div>
-  <div class="poster st" style="--i:2"><span>03</span>Exploring Inference-Time Techniques for Child Speech Recognition</div>
-  <div class="poster st" style="--i:3"><span>04</span>Rutuja: an R package for climate and health modelling</div>
-  <div class="poster st" style="--i:4"><span>05</span>Typing napari: from Any to certainty</div>
-  <div class="poster st" style="--i:5"><span>06</span>Megawatts and Magnitudes: what orbital AI data centres cost</div>
-  <div class="poster st" style="--i:6"><span>07</span>Testing Topological Claims in Single-Cell Perturbation Data</div>
-</div>
-</Stagger>
-
-
-<!--
-And seven posters. Please actually go and talk to the poster authors, it's the best way to get a proper conversation going.
-
-Reservoir computing, weather prediction with graph neural networks, child speech recognition, climate and health modelling in R, typing napari, what it would cost to put AI data centres in orbit, and single-cell perturbation data.
--->
-
----
-
-# The practical bits
-
-<p class="lede">Anything else, find someone with a volunteer badge.</p>
-
-<div class="grid grid-cols-2 gap-4 mt-6">
-  <div class="card flex gap-4 !p-5">
-    <div class="icon i-material-symbols-wifi !text-[2rem] !mb-0"></div>
-    <div><h3>Wi-Fi</h3><p>Network: <span class="todo">add network name</span></p><p>Password: <span class="todo">add password</span></p></div>
+<div class="grid grid-cols-[1.25fr_1fr] gap-5 mt-9">
+  <div class="card strong !p-7 flex flex-col justify-center">
+    <div class="i-material-symbols-person-pin-circle text-[2.6rem] mb-3"></div>
+    <h3 class="!text-[1.7rem] !leading-tight">Need a hand?</h3>
+    <p class="!text-[1.2rem] !mt-3">Find a volunteer at the front desk in the foyer, or inside either auditorium. Most of today happens in this building, so someone's usually close by.</p>
   </div>
-  <div class="card flex gap-4 !p-5">
-    <div class="icon i-material-symbols-local-cafe !text-[2rem] !mb-0"></div>
-    <div><h3>Food and tea</h3><p>Where: <span class="todo">add location</span></p><p>When: <span class="todo">add break times</span></p></div>
-  </div>
-  <div class="card flex gap-4 !p-5">
-    <div class="icon i-material-symbols-support-agent !text-[2rem] !mb-0"></div>
-    <div><h3>Help desk</h3><p>Where: <span class="todo">add help desk location</span></p></div>
-  </div>
-  <div class="card flex gap-4 !p-5">
-    <div class="icon i-material-symbols-wc !text-[2rem] !mb-0"></div>
-    <div><h3>Washrooms</h3><p>Where: <span class="todo">add directions</span></p></div>
+  <div class="card !p-7">
+    <div class="icon i-material-symbols-wifi !text-[2.4rem]"></div>
+    <h3 class="!text-[1.5rem]">Wi-Fi</h3>
+    <p class="!text-[1.15rem] !mt-3">Network: <span class="todo">add network name</span></p>
+    <p class="!text-[1.15rem] !mt-2">Ask any volunteer for the password.</p>
   </div>
 </div>
 
 <!--
-Practical bits before we get going.
+Need a hand? Volunteers are at the front desk in the foyer and inside both auditoriums.
 
-Wi-Fi: (read out network and password). Food and tea: (where and when). The help desk is (location), and the washrooms are (directions).
-
-If you need anything at all, look for a volunteer badge.
+Wi-Fi: read out the network name and password.
 -->
 
 ---
-layout: brand
-logo: false
+class: coc-slide
 transition: fade
 ---
 
-<p class="kicker !text-white/80 !mb-3">Code of conduct</p>
-<h1 class="!text-[4rem] !leading-none">Be kind.</h1>
-
-<div class="mt-8 max-w-[44rem] text-[1.25rem] leading-relaxed text-[#e6f0f8]">
-  <p class="!my-0">Our code of conduct covers everyone here this weekend, including us.</p>
-  <p class="!mt-2 font-bold text-white">scipy.in/2026/coc.html</p>
-  <p class="!mt-6" v-click>If something isn't right, find any organiser or volunteer, or write to <b class="text-white">info@scipy.in</b>. We'll listen, and we'll act on it.</p>
+<div class="coc">
+  <p class="kicker">Code of conduct</p>
+  <h1><span v-mark.underline="{ at: 1, color: '#f0a020', strokeWidth: 4 }">Be kind.</span></h1>
+  <p>Our code of conduct applies to everyone here, organisers included.<br><b>scipy.in/2026/coc</b></p>
+  <p v-click="1">Something not right? Talk to any organiser or volunteer, or email <b>info@scipy.in</b>.</p>
 </div>
 
 <!--
-This one's short, and it matters.
+Applies to everyone here, organisers included. scipy.in/2026/coc.
 
-We have a code of conduct, and it applies to everyone here: attendees, speakers, sponsors, volunteers, and us organisers too. It's at scipy.in/2026/coc.html.
-
-[click] If anything makes you uncomfortable, come find any of us or any volunteer, or email info@scipy.in. We'll take it seriously.
+[click] If something isn't right, find any organiser or volunteer, or write to info@scipy.in.
 -->
 
 ---
 
-# Keep the conversation going
+# Feedback, and where to find us
 
-<div class="grid grid-cols-[1fr_1.35fr] gap-5 mt-7">
-  <div class="card strong !p-6 flex flex-col justify-center">
-    <div class="i-simple-icons-zulip text-[2.4rem] mb-3"></div>
-    <p class="kicker">Our chat</p>
-    <h3 class="!text-[1.7rem] !mt-1">zulip.scipy.in</h3>
-    <p class="!text-[0.98rem] !mt-2 !leading-relaxed">Ask questions during the talks, and keep chatting with speakers and each other after the weekend.</p>
+<div class="grid grid-cols-[auto_1fr] gap-8 mt-8 items-center">
+  <div class="qr-slot">
+    <img src="/qr/feedback.svg" alt="QR code for the feedback form" class="w-full h-full" />
   </div>
-  <Stagger>
-  <div class="grid grid-cols-1 gap-2">
-    <div class="soc st" style="--i:0"><span class="i-simple-icons-bluesky"></span><b>Bluesky</b><span>bsky.app/profile/scipy.in</span></div>
-    <div class="soc st" style="--i:1"><span class="i-simple-icons-mastodon"></span><b>Mastodon</b><span>@scipyindia@fosstodon.org</span></div>
-    <div class="soc st" style="--i:2"><span class="i-simple-icons-linkedin"></span><b>LinkedIn</b><span>linkedin.com/company/scipyindia</span></div>
-    <div class="soc st" style="--i:3"><span class="i-simple-icons-youtube"></span><b>YouTube</b><span>youtube.com/@scipy-india</span></div>
-    <div class="soc st" style="--i:4"><span class="i-simple-icons-github"></span><b>GitHub</b><span>github.com/scipy-india</span></div>
+  <div>
+    <p class="kicker">Feedback form</p>
+    <p class="text-[1.5rem] font-bold text-[#0f172a] !mt-1 !mb-0 leading-snug">Scan it now, keep the tab open, and fill it in before you leave.</p>
+    <p class="!mt-2 !mb-0"><a href="https://form.jotform.com/263483353184057" class="text-[1.1rem]">form.jotform.com/263483353184057</a></p>
+    <div class="zulip mt-6">
+      <span class="i-simple-icons-zulip"></span>
+      <div><b>#2026 Conference on zulip.scipy.in</b><span>Our channel for this weekend. Drop your messages and questions there.</span></div>
+    </div>
+    <div class="socials mt-4">
+      <span><i class="i-simple-icons-bluesky"></i>scipy.in</span>
+      <span><i class="i-simple-icons-mastodon"></i>@scipyindia@fosstodon.org</span>
+      <span><i class="i-simple-icons-linkedin"></i>scipyindia</span>
+      <span><i class="i-simple-icons-youtube"></i>@scipy-india</span>
+      <span><i class="i-simple-icons-github"></i>scipy-india</span>
+    </div>
   </div>
-  </Stagger>
 </div>
 
-<p class="text-sm muted !mt-3 text-right">Talk recordings go up on YouTube after the event.</p>
-
-
 <!--
-The best place to talk to us, and to each other, is Zulip at zulip.scipy.in. If you have a question during a talk, drop it in there and we'll pass it on to the speaker.
+Feedback form: scan it now, fill it in at the end of the day.
 
-We're also on Bluesky, Mastodon and LinkedIn. Recordings of the talks will go up on our YouTube channel after the event, and our code lives on GitHub.
+Zulip has a 2026 Conference channel. Drop your messages and questions there. We're also on Bluesky, Mastodon, LinkedIn, YouTube, and GitHub.
 -->
 
 ---
 
-# Thank you to our sponsors
+# Thank you to our sponsors and partners!!
 
-<div class="flex flex-col gap-3 mt-6">
-  <div class="tier">
-    <span class="label">Venue host</span>
-    <div class="logos"><img src="/logos/iitm.svg" alt="IIT Madras" class="h-[3.4rem]" /><span class="name">Indian Institute of Technology Madras</span></div>
+<div class="pyr mt-5">
+  <div class="pyr-row">
+    <span class="pyr-label">Gold</span>
+    <div class="pyr-logos gap-14"><img src="/logos/quansight.svg" alt="Quansight" class="h-[4rem]" /><img src="/logos/m37labs.svg" alt="M37Labs" class="h-[2.1rem]" /></div>
   </div>
-  <div class="tier" v-click>
-    <span class="label">Gold</span>
-    <div class="logos"><img src="/logos/quansight.svg" alt="Quansight" class="h-[4rem]" /><img src="/logos/m37labs.svg" alt="M37Labs" class="h-[1.6rem]" /></div>
-  </div>
-  <div class="tier" v-click>
-    <span class="label">Silver</span>
-    <div class="logos">
-      <span class="flex items-center gap-2"><img src="/logos/essentia.png" alt="" class="h-[2.2rem]" /><span class="name">Essentia.dev</span></span>
+  <div class="pyr-row" v-click>
+    <span class="pyr-label">Silver</span>
+    <div class="pyr-logos gap-10">
+      <span class="flex items-center gap-2"><img src="/logos/essentia.png" alt="" class="h-[2.3rem]" /><span class="name">Essentia.dev</span></span>
       <img src="/logos/openteams.svg" alt="OpenTeams" class="h-[1.9rem]" />
       <span class="flex items-center gap-2"><img src="/logos/fossunited-dark.svg" alt="FOSS United" class="h-[1.9rem]" /><span class="tag">Event Grant</span></span>
     </div>
   </div>
-  <div class="grid grid-cols-2 gap-3" v-click>
-    <div class="tier"><span class="label">Tooling</span><div class="logos"><img src="/logos/pretalx.svg" alt="pretalx" class="h-[2rem]" /></div></div>
-    <div class="tier"><span class="label">Institutional</span><div class="logos"><img src="/logos/afrost.svg" alt="Afrost" class="h-[2.8rem]" /></div></div>
+  <div class="pyr-small" v-click>
+    <div><span class="pyr-label">Venue host</span><div class="pyr-logos"><img src="/logos/iitm.svg" alt="IIT Madras" class="h-[2.6rem]" /></div></div>
+    <div><span class="pyr-label">Community partners</span><div class="pyr-logos gap-5"><img src="/logos/fossunited-dark.svg" alt="FOSS United Foundation" class="h-[1.4rem]" /><img src="/logos/psf.svg" alt="Python Software Foundation" class="h-[2rem]" /><img src="/logos/rse-asia.png" alt="RSE Asia Association" class="h-[2.2rem]" /><img src="/logos/jetbrains.svg" alt="JetBrains" class="h-[1.8rem]" /></div><p class="raffle">Raffle: four JetBrains IDE subscriptions for attendees</p></div>
+    <div><span class="pyr-label">Tooling</span><div class="pyr-logos"><img src="/logos/pretalx.svg" alt="pretalx" class="h-[1.5rem]" /></div></div>
+    <div><span class="pyr-label">Institutional</span><div class="pyr-logos"><img src="/logos/afrost.svg" alt="Afrost" class="h-[2.2rem]" /></div></div>
   </div>
 </div>
 
+<p class="absolute right-8 bottom-3 text-[0.55rem] text-[#94a3b8] !m-0">JetBrains and the JetBrains logo are trademarks of JetBrains s.r.o.</p>
 
 <!--
-None of this happens without our sponsors, so a proper thank you.
+Gold: Quansight and M37Labs.
 
-IIT Madras, for hosting us on this campus. [click] Our Gold sponsors, Quansight and M37Labs. [click] Our Silver sponsors, Essentia.dev and OpenTeams, and FOSS United for the event grant. [click] pretalx, whose open source software runs our call for proposals and schedule, and Afrost, our institutional sponsor.
+[click] Silver: Essentia.dev and OpenTeams, and FOSS United for the event grant.
 
-If you see anyone from these folks around, say thanks.
--->
+[click] IIT Madras for hosting us. Community partners: FOSS United Foundation, the PSF, RSE Asia Association, and JetBrains. pretalx for tooling, Afrost as institutional sponsor.
 
----
-
-# Community partners
-
-<Stagger>
-<div class="grid grid-cols-2 gap-4 mt-7">
-  <div class="card partner st" style="--i:0"><img src="/logos/fossunited-dark.svg" alt="FOSS United Foundation" class="h-[3.4rem]" /><p>Incubates and supports SciPy India</p></div>
-  <div class="card partner st" style="--i:1"><img src="/logos/psf.svg" alt="Python Software Foundation" class="h-[3.8rem]" /><p>SciPy India is an official PSF community partner</p></div>
-  <div class="card partner st" style="--i:2"><span class="flex items-center gap-3"><img src="/logos/rse-asia.png" alt="" class="h-[3.8rem]" /><span class="font-bold text-[1.05rem] text-[#0f172a]">RSE Asia Association</span></span><p>Supporting research software engineers across Asia</p></div>
-  <div class="card partner st" style="--i:3"><img src="/logos/jetbrains.svg" alt="JetBrains" class="h-[3rem]" /><p>Four annual IDE subscriptions, raffled among attendees</p></div>
-</div>
-</Stagger>
-
-
-<!--
-And our community partners.
-
-The FOSS United Foundation, which incubates SciPy India. The Python Software Foundation, we're an official community partner. The RSE Asia Association, who support research software engineers across the region.
-
-And JetBrains, who've given us four annual IDE subscriptions to raffle among you. (Add how and when the raffle happens.)
+JetBrains raffle: add when and how it happens.
 -->
 
 ---
 
 # The people behind it
 
-<p class="lede">The organising team for SciPy India 2026.</p>
+<p class="kicker !mt-1 !mb-2">Connect with us</p>
 
-<Stagger>
-<div class="grid grid-cols-5 gap-3 mt-10">
-  <div class="person st" style="--i:0">Srihari Thyagarajan</div>
-  <div class="person st" style="--i:1">Agriya Khetarpal</div>
-  <div class="person st" style="--i:2">Sai Rahul Poruri</div>
-  <div class="person st" style="--i:3">Malayaja Chutani</div>
-  <div class="person st" style="--i:4">Shubham Sharma</div>
+<div class="lead">
+  <div><img src="/team/srihari-thyagarajan.jpg" alt="Srihari Thyagarajan" /><div><h3>Srihari Thyagarajan</h3><p><span class="i-simple-icons-github"></span>Haleshot</p><p><span class="i-simple-icons-linkedin"></span>srihari-thyagarajan</p></div></div>
+  <div><img src="/team/agriya-khetarpal.jpg" alt="Agriya Khetarpal" /><div><h3>Agriya Khetarpal</h3><p><span class="i-simple-icons-github"></span>agriyakhetarpal</p><p><span class="i-simple-icons-linkedin"></span>agriyakhetarpal</p></div></div>
 </div>
-</Stagger>
-
-<div class="card strong mt-8 !p-6" v-click>
-  <p class="kicker">And a big thank you to</p>
-  <p class="!text-[1.12rem] !text-white !mt-2 font-bold">our volunteers, proposal reviewers, speakers, workshop instructors, and IIT Madras.</p>
+<div class="rest">
+  <div><img src="/team/shubham-sharma.jpg" alt="Shubham Sharma" /><h3>Shubham Sharma</h3></div>
+  <div><img src="/team/sai-rahul-poruri.jpg" alt="Sai Rahul Poruri" /><h3>Sai Rahul Poruri</h3></div>
+  <div><img src="/team/malayaja-chutani.jpg" alt="Malayaja Chutani" /><h3>Malayaja Chutani</h3></div>
 </div>
 
+<div class="text-[1.2rem] text-[#334155] mt-4" v-click>
+  <p class="!m-0">A special thank you to <b>Dr. Pranay Patil</b>, who has been a huge help with everything on the IIT Madras campus!!</p>
+  <p class="!mt-2 !mb-0">A big thank you to Abel George Abraham, Swayam Singh, and all our volunteers, reviewers, speakers, and instructors, and to IIT Madras!!</p>
+</div>
 
 <!--
-Quick word on who's behind this. The organising team is Agriya and me, Rahul, Malayaja, and Shubham.
+Agriya and me. Shubham, who also taught the SAR workshop yesterday. Rahul and Malayaja, from the community.
 
-[click] But the list of people who made this happen is much longer: the volunteers you'll see all weekend, everyone who reviewed proposals, our speakers and workshop instructors, and IIT Madras. Thank you, all of you.
+Find us today, or on LinkedIn and GitHub.
+
+[click] Dr. Pranay Patil, who has really helped us with this conference from the IIT Madras side. Thank you!!
+
+Abel and Swayam, our volunteers, reviewers, speakers, instructors, and IIT Madras. Thank you!!
 -->
 
 ---
@@ -565,20 +573,22 @@ transition: fade
 
 <div class="flex items-center justify-between gap-10">
   <div>
-    <h1 class="!text-[4.2rem] !leading-none">Let's get started!</h1>
-    <p class="text-[1.5rem] text-[#e6f0f8] !mt-5">Enjoy SciPy India 2026.</p>
-    <div class="flex gap-8 mt-10 text-[1.15rem] font-bold">
+    <h1 class="!text-[4rem] !leading-none">Let's get started!</h1>
+    <div class="flex flex-col gap-4 mt-10 text-[1.35rem] font-bold">
       <span class="flex items-center gap-2"><span class="i-material-symbols-language"></span>scipy.in/2026</span>
-      <span class="flex items-center gap-2"><span class="i-simple-icons-zulip"></span>zulip.scipy.in</span>
+      <span class="flex items-center gap-2"><span class="i-simple-icons-zulip"></span>zulip.scipy.in &gt; #2026 Conference</span>
     </div>
   </div>
-  <div class="w-[200px] h-[200px] rounded-full bg-white p-[14px] flex-none">
-    <img src="/logos/scipy-india-mark.png" alt="SciPy India logo" class="w-full h-full" />
+  <div class="flex flex-col items-center gap-2 flex-none">
+    <div class="w-[190px] h-[190px] rounded-xl bg-white p-[10px]">
+      <img src="/qr/schedule.svg" alt="QR code for the schedule at scipy.in/2026/programme" class="w-full h-full" />
+    </div>
+    <span class="text-[1rem] font-bold">Today's schedule</span>
   </div>
 </div>
 
 <!--
-That's it from us. The full schedule is on scipy.in/2026, and Zulip is where the conversation happens.
+Schedule QR on screen, or scipy.in/2026. The 2026 Conference channel on Zulip for everything else.
 
-Enjoy the weekend, and let's get started! (Hand over to the first session.)
+Hand over to Dharhas.
 -->

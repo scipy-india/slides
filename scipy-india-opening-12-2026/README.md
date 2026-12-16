@@ -11,14 +11,14 @@ npm install
 npm run dev
 ```
 
-The slides open at `http://localhost:3030`. Press `p` for presenter mode with notes.
+The slides open at `http://localhost:3030`. Presenter mode with notes is at `http://localhost:3030/#/presenter/`.
 
 ## Before the event
 
-1. Fill in the Wi-Fi, food, help desk, and washroom details on "The practical bits" slide.
-2. Add the raffle details to the speaker notes on the "Community partners" slide.
+1. On the "Help and Wi-Fi" slide, add the Wi-Fi network name.
+2. In the speaker notes of the sponsors slide, add when and how the JetBrains raffle happens.
 
-This repo and the hosted slides are public, so leave the Wi-Fi password off the slides.
+This repo and the hosted slides are public. Do not put the Wi-Fi password on the slides. Volunteers give it out at the venue.
 
 ## Export a PDF
 
