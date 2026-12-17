@@ -78,6 +78,11 @@ We're starting it back up here, our first time at IIT Madras and in Chennai.
 <div class="road">
   <div class="road-line"></div>
   <div class="road-next"></div>
+  <svg class="founder-tie" :class="{ off: $clicks >= 1 }" viewBox="0 0 80 74" aria-hidden="true"><path d="M12 70 L74 8" /></svg>
+  <div class="founder" :class="{ pinned: $clicks >= 1 }">
+    <img src="/team/prabhu-ramachandran.jpg" alt="Dr. Prabhu Ramachandran" />
+    <div><b>Dr. Prabhu Ramachandran</b><span>helped start SciPy India, and he's here with us today!!</span></div>
+  </div>
   <div class="walker" :class="{ arrived: $clicks >= 4 }" :style="{ left: [10, 183, 322, 471, 624][Math.min($clicks, 4)] + 'px' }">
     <b>We're here!</b>
     <span :key="$clicks" class="i-material-symbols-directions-walk-rounded"></span>
@@ -125,7 +130,9 @@ We're starting it back up here, our first time at IIT Madras and in Chennai.
 <p class="archive">Websites of all the past editions: <b>scipy.in/past-editions</b></p>
 
 <!--
-Started in 2009 in Thiruvananthapuram. [click] 2010 in Hyderabad, at ISB and IIIT Hyderabad.
+Started in 2009 in Thiruvananthapuram. Dr. Prabhu Ramachandran helped start SciPy India, and he's here with us today. A big hand for him!
+
+[click] 2010 in Hyderabad, at ISB and IIIT Hyderabad.
 
 [click] IIT Bombay after that, until 2021. 2020 was online.
 
