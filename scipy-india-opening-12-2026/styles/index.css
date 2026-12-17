@@ -296,3 +296,6 @@ a, .slidev-layout a {
 .rest > div { display: flex; align-items: center; gap: 1rem; }
 .rest img { width: 76px; height: 76px; border-radius: 999px; object-fit: cover; flex: none; }
 .rest h3 { margin: 0; font-size: 1.3rem; line-height: 1.2; }
+.jobs { display: flex; align-items: center; justify-content: center; gap: 0.5rem; margin: 1.1rem 0 0 !important; color: var(--body); font-size: 1.2rem; }
+.jobs span { color: var(--brand); font-size: 1.4rem; }
+.jobs a { font-weight: 700; }

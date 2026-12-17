@@ -546,6 +546,8 @@ Zulip has a 2026 Conference channel. Drop your messages and questions there. We'
   </div>
 </div>
 
+<p class="jobs" v-after><span class="i-material-symbols-work-outline"></span>Looking for a role? Our sponsors are hiring: <a href="https://scipy.in/2026/jobs">scipy.in/2026/jobs</a></p>
+
 <p class="absolute right-8 bottom-3 text-[0.55rem] text-[#94a3b8] !m-0">JetBrains and the JetBrains logo are trademarks of JetBrains s.r.o.</p>
 
 <!--
@@ -554,6 +556,8 @@ Gold: Quansight and M37Labs.
 [click] Silver: Essentia.dev and OpenTeams, and FOSS United for the event grant.
 
 [click] IIT Madras for hosting us. Community partners: FOSS United Foundation, the PSF, RSE Asia Association, and JetBrains. pretalx for tooling, Afrost as institutional sponsor.
+
+Job openings from our sponsors are on scipy.in/2026/jobs.
 
 JetBrains raffle, four IDE subscriptions for attendees: add when and how it happens.
 -->
