@@ -525,10 +525,14 @@ Zulip has a 2026 Conference channel. Drop your messages and questions there. We'
 
 # Thank you to our sponsors and partners!!
 
-<div class="pyr mt-5">
+<div class="pyr mt-3">
+  <div class="pyr-row title">
+    <span class="pyr-label">Title sponsor</span>
+    <div class="pyr-logos"><img src="/logos/psf.svg" alt="Python Software Foundation" class="h-[4.1rem]" /></div>
+  </div>
   <div class="pyr-row">
     <span class="pyr-label">Gold</span>
-    <div class="pyr-logos gap-14"><img src="/logos/quansight.svg" alt="Quansight" class="h-[4rem]" /><img src="/logos/m37labs.svg" alt="M37Labs" class="h-[2.1rem]" /></div>
+    <div class="pyr-logos gap-14"><img src="/logos/quansight.svg" alt="Quansight" class="h-[3.6rem]" /><img src="/logos/m37labs.svg" alt="M37Labs" class="h-[2rem]" /></div>
   </div>
   <div class="pyr-row" v-click>
     <span class="pyr-label">Silver</span>
@@ -551,7 +555,7 @@ Zulip has a 2026 Conference channel. Drop your messages and questions there. We'
 <p class="absolute right-8 bottom-3 text-[0.55rem] text-[#94a3b8] !m-0">JetBrains and the JetBrains logo are trademarks of JetBrains s.r.o.</p>
 
 <!--
-Gold: Quansight and M37Labs.
+Our title sponsor, the Python Software Foundation. Gold: Quansight and M37Labs.
 
 [click] Silver: Essentia.dev and OpenTeams, and FOSS United for the event grant.
 
