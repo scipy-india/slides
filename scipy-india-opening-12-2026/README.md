@@ -15,10 +15,10 @@ The slides open at `http://localhost:3030`. Presenter mode with notes is at `htt
 
 ## Before the event
 
-1. On the "Help and Wi-Fi" slide, add the Wi-Fi network name.
+1. On the "Help and Wi-Fi" slide, replace `WIFI_NETWORK_NAME` and `WIFI_PASSWORD` with the real values.
 2. In the speaker notes of the sponsors slide, add when and how the JetBrains raffle happens.
 
-This repo and the hosted slides are public. Do not put the Wi-Fi password on the slides. Volunteers give it out at the venue.
+This repo and the hosted slides are public, and the Wi-Fi details are on the slides. Use the guest network only.
 
 ## Export a PDF
 

@@ -458,17 +458,18 @@ The authors are at their posters from 17:30 to 18:15.
 
 # Help and Wi-Fi
 
-<div class="grid grid-cols-[1.25fr_1fr] gap-5 mt-9">
-  <div class="card strong !p-7 flex flex-col justify-center">
-    <div class="i-material-symbols-person-pin-circle text-[2.6rem] mb-3"></div>
-    <h3 class="!text-[1.7rem] !leading-tight">Need a hand?</h3>
-    <p class="!text-[1.2rem] !mt-3">Find a volunteer at the front desk in the foyer, or inside either auditorium. Most of today happens in this building, so someone's usually close by.</p>
+<div class="grid grid-cols-[1fr_1.35fr] gap-5 mt-9">
+  <div class="card !p-7 flex flex-col justify-center">
+    <div class="icon i-material-symbols-person-pin-circle !text-[2.4rem]"></div>
+    <h3 class="!text-[1.5rem] !leading-tight">Need a hand?</h3>
+    <p class="!text-[1.15rem] !mt-3">Find a volunteer at the front desk in the foyer, or inside either auditorium. Most of today happens in this building, so someone's usually close by.</p>
   </div>
-  <div class="card !p-7">
-    <div class="icon i-material-symbols-wifi !text-[2.4rem]"></div>
-    <h3 class="!text-[1.5rem]">Wi-Fi</h3>
-    <p class="!text-[1.15rem] !mt-3">Network: <span class="todo">add network name</span></p>
-    <p class="!text-[1.15rem] !mt-2">Ask any volunteer for the password.</p>
+  <div class="card strong !p-7">
+    <div class="flex items-center gap-3"><div class="i-material-symbols-wifi text-[2.4rem]"></div><h3 class="!text-[1.7rem] !m-0">Wi-Fi</h3></div>
+    <p class="kicker !mt-6 !mb-0">Network</p>
+    <p class="!text-[2.6rem] !text-white !font-black !leading-tight !mt-1">WIFI_NETWORK_NAME</p>
+    <p class="kicker !mt-5 !mb-0">Password</p>
+    <p class="!text-[2.6rem] !text-white !font-black !leading-tight !mt-1">WIFI_PASSWORD</p>
   </div>
 </div>
 
