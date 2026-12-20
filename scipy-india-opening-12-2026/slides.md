@@ -370,7 +370,7 @@ layout: center
   <div class="num strong"><CountUp :to="34" /><span>speakers and instructors</span></div>
   <div class="num"><CountUp :to="16" :delay="100" /><span>talks, in two tracks</span></div>
   <div class="num"><CountUp :to="5" :delay="200" /><span>workshops, in three rooms</span></div>
-  <div class="num"><CountUp :to="3" :delay="300" /><span>keynotes</span></div>
+  <div class="num strong"><CountUp :to="3" :delay="300" /><span>keynotes</span></div>
   <div class="num"><CountUp :to="7" :delay="400" /><span>posters</span></div>
 </div>
 
