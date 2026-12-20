@@ -482,17 +482,13 @@ The authors are at their posters from 17:30 to 18:15.
       <p class="kicker !mt-5 !mb-0">Password</p>
       <p class="!text-[2.6rem] !text-white !font-black !leading-tight !mt-1">zi892h</p>
     </div>
-    <div class="flex flex-col items-center gap-2 flex-none">
-      <div class="w-[190px] h-[190px] rounded-xl bg-white p-[14px]"><img src="/qr/wifi.svg" alt="QR code with the Wi-Fi username and password" class="w-full h-full" /></div>
-      <span class="text-[1.05rem] font-bold text-white">Scan to copy</span>
-    </div>
   </div>
 </div>
 
 <!--
 Need a hand? Volunteers are at the front desk in the foyer and inside both auditoriums.
 
-Wi-Fi: say which network to pick, then the username and password. The QR gives you both to copy, it doesn't join the network for you.
+Wi-Fi: say which network to pick, then the username and password.
 -->
 
 ---
