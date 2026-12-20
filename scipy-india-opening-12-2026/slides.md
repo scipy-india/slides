@@ -674,3 +674,36 @@ Schedule QR on screen, or scipy.in/2026. The 2026 Conference channel on Zulip fo
 
 Hand over to Dharhas.
 -->
+
+---
+layout: brand
+logo: false
+transition: fade
+---
+
+<div class="flex items-center justify-between gap-12">
+  <div>
+    <h1 class="!text-[4rem] !leading-[1.05]">How was it<br>for you?</h1>
+    <div class="flex flex-col gap-5 mt-10 text-[1.7rem] font-bold leading-tight">
+      <span class="flex items-center gap-4"><span class="i-material-symbols-favorite-outline-rounded flex-none"></span>What did you enjoy?</span>
+      <span class="flex items-center gap-4"><span class="i-material-symbols-build-outline-rounded flex-none"></span>What could we do better?</span>
+      <span class="flex items-center gap-4"><span class="i-material-symbols-lightbulb-outline-rounded flex-none"></span>What would you like next year?</span>
+    </div>
+  </div>
+  <div class="flex flex-col items-center gap-3 flex-none">
+    <div class="w-[290px] h-[290px] rounded-2xl bg-white p-[18px]">
+      <img src="/qr/feedback.svg" alt="QR code for the feedback form" class="w-full h-full" />
+    </div>
+    <span class="text-[1.3rem] font-bold">Prefer to write? Scan this</span>
+  </div>
+</div>
+
+<!--
+Backdrop for the feedback chat in the main hall. Not part of the opening.
+
+Check that the recording is off first, and tell the room it's off.
+
+Ask one question at a time and pass the mic around. Anyone who'd rather write can scan the code.
+
+Form link: form.jotform.com/263483353184057
+-->
