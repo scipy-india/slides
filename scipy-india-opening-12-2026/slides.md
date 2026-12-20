@@ -61,7 +61,7 @@ transition: fade
 
 <div class="absolute left-[2.6rem] right-[2.6rem] top-[52%]">
   <h1 class="!text-[3.4rem] !leading-none">It's been a while.</h1>
-  <p class="text-[1.45rem] text-white !mt-5 !mb-0 leading-snug">This is our first SciPy India since 2021,<br>and we're starting it back up here at IIT Madras!!</p>
+  <p class="text-[1.45rem] text-white !mt-5 !mb-0 leading-snug">This is our first SciPy India since 2021,<br>and we're starting it back up here at IIT Madras!</p>
   <p class="text-[1.1rem] text-[#e6f0f8] !mt-3 !mb-0">Earlier editions ran at IIT Bombay and a few other places.</p>
 </div>
 
@@ -127,12 +127,12 @@ We're starting it back up here, our first time at IIT Madras and in Chennai.
       <span class="dot"></span>
       <p class="year">2026</p>
       <h3>IIT Madras</h3>
-      <p>Our first time in Chennai!!</p>
+      <p>Our first time in Chennai!</p>
     </div>
     <div class="stop next" v-click>
       <span class="dot"></span>
       <p class="year">2027</p>
-      <h3>See you next year!!</h3>
+      <h3>See you next year!</h3>
     </div>
   </div>
 </div>
@@ -162,8 +162,8 @@ clicks: 2
 # Is this your first SciPy?
 
 <div class="first-timers">
-  <b :class="{ on: $clicks === 1 }">Let's see those hands!!</b>
-  <p :class="{ on: $clicks >= 2 }"><b>Welcome!!</b> Look around, and say hi to someone new today.</p>
+  <b :class="{ on: $clicks === 1 }">Let's see those hands!</b>
+  <p :class="{ on: $clicks >= 2 }"><b>Welcome!</b> Look around, and say hi to someone new today.</p>
 </div>
 
 <ShowOfHands :step="$clicks" />
@@ -318,7 +318,7 @@ Five workshops yesterday, in three rooms at Physics.
 
 The invited one, with the Alaska Satellite Facility, ran in two parts: SAR basics and Sentinel-1 before lunch, NISAR after.
 
-Thank you to all the instructors!!
+Thank you to all the instructors!
 -->
 
 ---
@@ -547,7 +547,7 @@ Zulip has a 2026 Conference channel. Drop your messages and questions there. We'
 
 ---
 
-# Thank you to our sponsors and partners!!
+# Thank you to our sponsors and partners!
 
 <div class="pyr mt-3">
   <div class="pyr-row title">
@@ -607,8 +607,8 @@ JetBrains raffle, four IDE subscriptions for attendees: add when and how it happ
 </div>
 
 <div class="text-[1.2rem] text-[#334155] mt-8" v-click>
-  <p class="!m-0">A special thank you to <b>Dr. Pranay Patil</b>, who has been a huge help with everything on the IIT Madras campus!!</p>
-  <p class="!mt-2 !mb-0">A big thank you to Abel George Abraham, Swayam Singh, Vivek Yadav, Shalini, Snigdha, and all our volunteers, reviewers, speakers, and instructors, and to IIT Madras!!</p>
+  <p class="!m-0">A special thank you to <b>Dr. Pranay Patil</b>, who has been a huge help with everything on the IIT Madras campus!</p>
+  <p class="!mt-2 !mb-0">A big thank you to Abel George Abraham, Swayam Singh, Vivek Yadav, Shalini, Snigdha, and all our volunteers, reviewers, speakers, and instructors, and to IIT Madras!</p>
 </div>
 
 <!--
@@ -616,9 +616,9 @@ Agriya and me. Shubham, who also taught the SAR workshop yesterday. Rahul and Ma
 
 Find us today, or on LinkedIn and GitHub.
 
-[click] Dr. Pranay Patil, who has really helped us with this conference from the IIT Madras side. Thank you!!
+[click] Dr. Pranay Patil, who has really helped us with this conference from the IIT Madras side. Thank you!
 
-Abel, Swayam, Vivek, Shalini, and Snigdha, our volunteers, reviewers, speakers, instructors, and IIT Madras. Thank you!!
+Abel, Swayam, Vivek, Shalini, and Snigdha, our volunteers, reviewers, speakers, instructors, and IIT Madras. Thank you!
 -->
 
 ---
@@ -640,8 +640,8 @@ hide: true
 </div>
 
 <div class="text-[1.2rem] text-[#334155] mt-4" v-click>
-  <p class="!m-0">A special thank you to <b>Dr. Pranay Patil</b>, who has been a huge help with everything on the IIT Madras campus!!</p>
-  <p class="!mt-2 !mb-0">A big thank you to Abel George Abraham, Swayam Singh, and all our volunteers, reviewers, speakers, and instructors, and to IIT Madras!!</p>
+  <p class="!m-0">A special thank you to <b>Dr. Pranay Patil</b>, who has been a huge help with everything on the IIT Madras campus!</p>
+  <p class="!mt-2 !mb-0">A big thank you to Abel George Abraham, Swayam Singh, and all our volunteers, reviewers, speakers, and instructors, and to IIT Madras!</p>
 </div>
 
 <!--
@@ -649,9 +649,9 @@ Agriya and me. Shubham, who also taught the SAR workshop yesterday. Rahul and Ma
 
 Find us today, or on LinkedIn and GitHub.
 
-[click] Dr. Pranay Patil, who has really helped us with this conference from the IIT Madras side. Thank you!!
+[click] Dr. Pranay Patil, who has really helped us with this conference from the IIT Madras side. Thank you!
 
-Abel and Swayam, our volunteers, reviewers, speakers, instructors, and IIT Madras. Thank you!!
+Abel and Swayam, our volunteers, reviewers, speakers, instructors, and IIT Madras. Thank you!
 -->
 
 ---
