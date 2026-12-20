@@ -209,8 +209,8 @@ SciPy India: people who do research with code, and people who build the tools it
 
 <Stagger class="who mt-7">
   <div>
-    <div class="who-big st" style="--i:0"><CountUp :to="250" />+</div>
-    <div class="kicker st" style="--i:1">people this weekend</div>
+    <div class="who-big st" style="--i:0"><CountUp :to="240" />+</div>
+    <div class="kicker st" style="--i:1">People this weekend</div>
     <div class="who-legend">
       <div class="lg st" style="--i:2"><i style="background:#005994"></i><span>Students</span></div>
       <div class="lg st" style="--i:3"><i style="background:#f0a020"></i><span>Engineers and developers</span></div>
@@ -223,7 +223,7 @@ SciPy India: people who do research with code, and people who build the tools it
 </Stagger>
 
 <!--
-We're expecting more than 250 people this weekend.
+We're expecting more than 240 people this weekend.
 
 Students are the biggest group, then engineers and developers. Lots of PhD scholars and researchers too.
 -->
