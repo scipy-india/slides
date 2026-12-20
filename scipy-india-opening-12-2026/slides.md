@@ -276,7 +276,7 @@ Colours in the cloud match the bar.
 <div class="bus mt-4">
   <span class="i-material-symbols-directions-bus"></span>
   <div>
-    <p>Take the campus bus. It runs every 15 to 20 minutes from the main gate.</p>
+    <p>Take the campus bus, a taxi, or an auto. The bus runs every 15 to 20 minutes from the main gate.</p>
     <p class="sub">See where the buses and e-carts are right now: <b><a href="https://mm.themint.space/">mm.themint.space</a></b>, on the web or as an app.</p>
   </div>
   <img src="/qr/campus-bus.svg" alt="QR code for the live campus bus map at mm.themint.space" />
@@ -285,7 +285,7 @@ Colours in the cloud match the bar.
 <!--
 Workshops were at Physics yesterday. Today everything is here in IC&SR, both auditoriums.
 
-Going back to the main gate later? Take the campus bus, every 15 to 20 minutes. Scan the QR for the live map of buses and e-carts.
+Going back to the main gate later? Take the campus bus, every 15 to 20 minutes, or a taxi or an auto. Scan the QR for the live map of buses and e-carts.
 -->
 
 ---
