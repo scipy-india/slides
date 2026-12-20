@@ -325,3 +325,9 @@ a, .slidev-layout a {
 .jobs { display: flex; align-items: center; justify-content: center; gap: 0.5rem; margin: 0.8rem 0 0 !important; color: var(--body); font-size: 1.2rem; }
 .jobs span { color: var(--brand); font-size: 1.4rem; }
 .jobs a { font-weight: 700; }
+
+/* Where people are joining from, with the cloud inside the logo */
+.from-bars { display: flex; flex-direction: column; gap: 0.5rem; width: 23.5rem; margin-top: 2.6rem; }
+.from-bars span { display: flex; align-items: center; height: 2.5rem; padding: 0 0.9rem; border-radius: 8px; color: #fff; font-weight: 900; font-size: 1.1rem; line-height: 1; white-space: nowrap; }
+.from-more { margin: 1.4rem 0 0 !important; color: var(--faint); font-size: 1.1rem; font-style: italic; }
+.logo-cloud { position: absolute; right: 12px; top: 10px; width: 532px; height: 532px; }

@@ -230,24 +230,25 @@ Students are the biggest group, then engineers and developers. Lots of PhD schol
 
 ---
 
-# Where people are joining us from
+# Where people are<br>joining us from
 
-<div class="seg mt-4">
-  <span style="flex:33;background:#005994">IIT Madras</span>
-  <span style="flex:28;background:#2f86c6">Other colleges</span>
-  <span style="flex:24;background:#b45309">Companies</span>
-  <span style="flex:15;background:#0b7a6b">Open source, labs</span>
+<div class="from-bars">
+  <span style="width:100%;background:#005994">IIT Madras</span>
+  <span style="width:85%;background:#2f86c6">Other colleges</span>
+  <span style="width:73%;background:#b45309">Companies</span>
+  <span style="width:46%;background:#0b7a6b">Open source, labs</span>
 </div>
 
-<WordCloud class="mt-3" />
-<p class="cloud-more">and many more...</p>
+<p class="from-more">and many more...</p>
+
+<LogoCloud />
 
 <!--
 About a third of us are from IIT Madras, and about as many from other colleges across the country. The rest are from companies, open source projects, and research labs.
 
 A few have come a long way: CERN, Osaka, Galway, Radboud, Tribhuvan.
 
-Colours in the cloud match the bar.
+Colours in the cloud match the bars.
 -->
 
 ---
