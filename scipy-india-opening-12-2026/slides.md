@@ -78,10 +78,20 @@ We're starting it back up here, our first time at IIT Madras and in Chennai.
 <div class="road">
   <div class="road-line"></div>
   <div class="road-next"></div>
-  <svg class="founder-tie" :class="{ off: $clicks >= 1 }" viewBox="0 0 80 74" aria-hidden="true"><path d="M12 70 L74 8" /></svg>
+  <svg class="founder-tie" :class="{ off: $clicks >= 1 }" viewBox="0 0 67 37" aria-hidden="true"><path d="M5 35 L64 4" /></svg>
   <div class="founder" :class="{ pinned: $clicks >= 1 }">
-    <img src="/team/prabhu-ramachandran.jpg" alt="Dr. Prabhu Ramachandran" />
-    <div><b>Dr. Prabhu Ramachandran</b><span>helped start SciPy India, and he's here with us today!!</span></div>
+    <p class="founder-top">The first SciPy India, in 2009, was co-chaired by</p>
+    <div class="chairs">
+      <div class="chair">
+        <img src="/team/prabhu-ramachandran.jpg" alt="Dr. Prabhu Ramachandran" />
+        <div><b>Dr. Prabhu Ramachandran</b><span>Aerospace Engineering and FOSSEE, IIT Bombay</span></div>
+      </div>
+      <div class="chair">
+        <img src="/founders/jarrod-millman.jpg" alt="Jarrod Millman" />
+        <div><b>Jarrod Millman</b><span>UC Berkeley and Scientific Python</span></div>
+      </div>
+    </div>
+    <p class="founder-more">Organised by the FOSSEE team at IIT Bombay, Vimal Joseph and SPACE-Kerala, Kerala State IT Mission, and SIG-FOSS of CSI</p>
   </div>
   <div class="walker" :class="{ arrived: $clicks >= 4 }" :style="{ left: [10, 183, 322, 471, 624][Math.min($clicks, 4)] + 'px' }">
     <b>We're here!</b>
@@ -130,7 +140,7 @@ We're starting it back up here, our first time at IIT Madras and in Chennai.
 <p class="archive">Websites of all the past editions: <b>scipy.in/past-editions</b></p>
 
 <!--
-Started in 2009 in Thiruvananthapuram. Dr. Prabhu Ramachandran helped start SciPy India, and he's here with us today. A big hand for him!
+Started in 2009 in Thiruvananthapuram. Dr. Prabhu Ramachandran of IIT Bombay and Jarrod Millman of UC Berkeley co-chaired it, with the FOSSEE team, Vimal Joseph and SPACE-Kerala, Kerala State IT Mission, and SIG-FOSS of CSI.
 
 [click] 2010 in Hyderabad, at ISB and IIIT Hyderabad.
 

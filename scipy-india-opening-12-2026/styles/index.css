@@ -185,7 +185,7 @@ a, .slidev-layout a {
 .tag { font-size: 0.8rem; font-weight: 700; color: #005994; background: #e6f0f8; border-radius: 999px; padding: 0.15rem 0.55rem; }
 
 /* Timeline */
-.road { position: relative; margin-top: 9.4rem; }
+.road { position: relative; margin-top: 10.4rem; }
 .road-line, .road-next { position: absolute; top: 8px; border-top: 4px solid var(--brand); }
 .road-line { left: 0.5rem; right: 21%; }
 .road-next { left: 79%; right: 0; border-top: 4px dotted #94a3b8; }
@@ -206,14 +206,24 @@ a, .slidev-layout a {
 @keyframes walk { from { transform: rotate(-7deg); } to { transform: rotate(7deg) translateY(-4px); } }
 .next .dot { background: #fff; box-shadow: 0 0 0 3px #94a3b8; }
 .stop.next .year, .stop.next h3 { color: var(--faint); }
-.founder { position: absolute; left: 4.6rem; top: -8.7rem; display: flex; align-items: center; gap: 0.9rem; padding: 0.6rem 1.1rem 0.6rem 0.6rem; background: var(--brand-soft); border: 2px solid var(--brand); border-radius: 999px; max-width: 27rem; transition: left 0.6s ease-in-out, top 0.6s ease-in-out, max-width 0.6s ease-in-out, padding 0.6s; overflow: hidden; }
-.founder > div { transition: opacity 0.25s; white-space: normal; min-width: 18rem; }
-.founder.pinned { left: -1.9rem; top: -5.7rem; max-width: 5.2rem; padding: 0.4rem; }
-.founder.pinned > div { opacity: 0; }
-.founder img { width: 4.2rem; height: 4.2rem; border-radius: 999px; object-fit: cover; flex: none; }
-.founder b { display: block; color: var(--ink); font-size: 1.15rem; line-height: 1.2; }
-.founder span { display: block; color: var(--body); font-size: 1rem; line-height: 1.3; margin-top: 0.15rem; }
-.founder-tie { position: absolute; left: 0.1rem; top: -4.4rem; width: 5rem; height: 4.6rem; overflow: visible; }
+/* The 2009 co-chairs. The card shrinks to the two photos once the walk starts. */
+.founder { position: absolute; left: 4.4rem; top: -9.75rem; width: 52.2rem; height: 8.25rem; background: var(--brand-soft); border: 2px solid var(--brand); border-radius: 1.4rem; overflow: hidden; transition: left 0.6s ease-in-out, top 0.6s ease-in-out, width 0.6s ease-in-out, height 0.6s ease-in-out, border-radius 0.6s; }
+.founder.pinned { left: -1.9rem; top: -5.3rem; width: 7.55rem; height: 4.4rem; border-radius: 2.2rem; }
+.founder p { position: absolute; left: 1.1rem; margin: 0 !important; white-space: nowrap; line-height: 1.3; transition: opacity 0.25s; }
+.founder-top { top: 0.5rem; color: var(--brand); font-weight: 700; font-size: 1rem; }
+.founder-more { bottom: 0.55rem; color: var(--body); font-size: 0.9rem; }
+.founder.pinned p { opacity: 0; }
+.chairs { position: absolute; left: 1rem; top: 2.15rem; display: flex; gap: 1.8rem; transition: left 0.6s ease-in-out, top 0.6s ease-in-out, gap 0.6s ease-in-out; }
+.founder.pinned .chairs { left: 0.3rem; top: 0.28rem; gap: 0; }
+.chair { display: flex; align-items: center; gap: 0.75rem; transition: gap 0.6s ease-in-out; }
+.founder.pinned .chair { gap: 0; }
+.chair img { width: 3.6rem; height: 3.6rem; border-radius: 999px; object-fit: cover; flex: none; border: 2px solid #fff; transition: margin 0.6s ease-in-out; }
+.founder.pinned .chair + .chair img { margin-left: -0.5rem; }
+.chair > div { max-width: 24rem; overflow: hidden; white-space: nowrap; transition: opacity 0.25s, max-width 0.6s ease-in-out; }
+.founder.pinned .chair > div { max-width: 0; opacity: 0; }
+.chair b { display: block; color: var(--ink); font-size: 1.12rem; line-height: 1.2; }
+.chair span { display: block; color: var(--body); font-size: 0.95rem; line-height: 1.3; }
+.founder-tie { position: absolute; left: 0.55rem; top: -2.5rem; width: 4.2rem; height: 2.3rem; overflow: visible; }
 .founder-tie { transition: opacity 0.3s; }
 .founder-tie.off { opacity: 0; }
 .founder-tie path { fill: none; stroke: var(--brand); stroke-width: 2.5; stroke-dasharray: 5 5; }
