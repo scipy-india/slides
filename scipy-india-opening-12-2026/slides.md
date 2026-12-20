@@ -1,7 +1,7 @@
 ---
 theme: seriph
 title: Welcome to SciPy India 2026
-info: Opening slides for SciPy India 2026, IIT Madras, Chennai.
+info: Opening slides for SciPy India 2026, Indian Institute of Technology Madras, Chennai, Tamil Nadu, India.
 routerMode: hash
 colorSchema: light
 aspectRatio: 16/9
@@ -24,7 +24,7 @@ class: cover-slide
   <div>
     <h1 class="!text-[3.4rem] !leading-[1.05]">Welcome to<br>SciPy India 2026</h1>
     <p class="font-bold text-[1.4rem] !mt-7 !mb-0 text-[#0f172a]">19 and 20 December 2026</p>
-    <p class="font-bold text-[1.2rem] !mt-1 !mb-0 muted">IIT Madras, Chennai</p>
+    <p class="font-bold text-[1.2rem] !mt-1 !mb-0 muted leading-snug">Indian Institute of Technology Madras,<br>Chennai, Tamil Nadu, India</p>
     <p class="text-[1.4rem] font-bold !mt-4 !mb-0"><a href="https://scipy.in/2026">scipy.in/2026</a></p>
     <div class="waiting">
       <span class="pulse"></span>
