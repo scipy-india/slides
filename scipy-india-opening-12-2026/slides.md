@@ -594,11 +594,9 @@ JetBrains raffle, four IDE subscriptions for attendees: add when and how it happ
 
 # The people behind it
 
-<p class="kicker !mt-4 !mb-3">Connect with us</p>
-
-<div class="lead lead-names">
-  <div><div><h3>Srihari Thyagarajan</h3><p><span class="i-simple-icons-github"></span>Haleshot</p><p><span class="i-simple-icons-linkedin"></span>srihari-thyagarajan</p></div></div>
-  <div><div><h3>Agriya Khetarpal</h3><p><span class="i-simple-icons-github"></span>agriyakhetarpal</p><p><span class="i-simple-icons-linkedin"></span>agriyakhetarpal</p></div></div>
+<div class="lead lead-names mt-8">
+  <div><h3>Srihari Thyagarajan</h3></div>
+  <div><h3>Agriya Khetarpal</h3></div>
 </div>
 <div class="rest rest-names">
   <div><h3>Shubham Sharma</h3></div>
@@ -614,7 +612,7 @@ JetBrains raffle, four IDE subscriptions for attendees: add when and how it happ
 <!--
 Agriya and me. Shubham, who also taught the SAR workshop yesterday. Rahul and Malayaja, from the community.
 
-Find us today, or on LinkedIn and GitHub.
+Come and find us today.
 
 [click] Dr. Pranay Patil, who has really helped us with this conference from the IIT Madras side. Thank you!
 
@@ -627,11 +625,9 @@ hide: true
 
 # The people behind it
 
-<p class="kicker !mt-1 !mb-2">Connect with us</p>
-
-<div class="lead">
-  <div><img src="/team/srihari-thyagarajan.jpg" alt="Srihari Thyagarajan" /><div><h3>Srihari Thyagarajan</h3><p><span class="i-simple-icons-github"></span>Haleshot</p><p><span class="i-simple-icons-linkedin"></span>srihari-thyagarajan</p></div></div>
-  <div><img src="/team/agriya-khetarpal.jpg" alt="Agriya Khetarpal" /><div><h3>Agriya Khetarpal</h3><p><span class="i-simple-icons-github"></span>agriyakhetarpal</p><p><span class="i-simple-icons-linkedin"></span>agriyakhetarpal</p></div></div>
+<div class="lead lead-photos mt-5">
+  <div><img src="/team/srihari-thyagarajan.jpg" alt="Srihari Thyagarajan" /><h3>Srihari Thyagarajan</h3></div>
+  <div><img src="/team/agriya-khetarpal.jpg" alt="Agriya Khetarpal" /><h3>Agriya Khetarpal</h3></div>
 </div>
 <div class="rest">
   <div><img src="/team/shubham-sharma.jpg" alt="Shubham Sharma" /><h3>Shubham Sharma</h3></div>
@@ -647,7 +643,7 @@ hide: true
 <!--
 Agriya and me. Shubham, who also taught the SAR workshop yesterday. Rahul and Malayaja, from the community.
 
-Find us today, or on LinkedIn and GitHub.
+Come and find us today.
 
 [click] Dr. Pranay Patil, who has really helped us with this conference from the IIT Madras side. Thank you!
 
