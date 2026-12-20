@@ -464,19 +464,25 @@ The authors are at their posters from 17:30 to 18:15.
     <h3 class="!text-[1.5rem] !leading-tight">Need a hand?</h3>
     <p class="!text-[1.15rem] !mt-3">Find a volunteer at the front desk in the foyer, or inside either auditorium. Most of today happens in this building, so someone's usually close by.</p>
   </div>
-  <div class="card strong !p-7">
-    <div class="flex items-center gap-3"><div class="i-material-symbols-wifi text-[2.4rem]"></div><h3 class="!text-[1.7rem] !m-0">Wi-Fi</h3></div>
-    <p class="kicker !mt-6 !mb-0">Network</p>
-    <p class="!text-[2.6rem] !text-white !font-black !leading-tight !mt-1">WIFI_NETWORK_NAME</p>
-    <p class="kicker !mt-5 !mb-0">Password</p>
-    <p class="!text-[2.6rem] !text-white !font-black !leading-tight !mt-1">WIFI_PASSWORD</p>
+  <div class="card strong !p-7 flex items-center justify-between gap-5">
+    <div>
+      <div class="flex items-center gap-3"><div class="i-material-symbols-wifi text-[2.4rem]"></div><h3 class="!text-[1.7rem] !m-0">Wi-Fi</h3></div>
+      <p class="kicker !mt-6 !mb-0">Username</p>
+      <p class="!text-[2.6rem] !text-white !font-black !leading-tight !mt-1">ttj</p>
+      <p class="kicker !mt-5 !mb-0">Password</p>
+      <p class="!text-[2.6rem] !text-white !font-black !leading-tight !mt-1">zi892h</p>
+    </div>
+    <div class="flex flex-col items-center gap-2 flex-none">
+      <div class="w-[190px] h-[190px] rounded-xl bg-white p-[14px]"><img src="/qr/wifi.svg" alt="QR code with the Wi-Fi username and password" class="w-full h-full" /></div>
+      <span class="text-[1.05rem] font-bold text-white">Scan to copy</span>
+    </div>
   </div>
 </div>
 
 <!--
 Need a hand? Volunteers are at the front desk in the foyer and inside both auditoriums.
 
-Wi-Fi: read out the network name and password.
+Wi-Fi: say which network to pick, then the username and password. The QR gives you both to copy, it doesn't join the network for you.
 -->
 
 ---
